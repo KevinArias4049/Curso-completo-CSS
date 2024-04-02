@@ -1,0 +1,122 @@
+
+
+
+/*contenedor de la caja */
+.content-home1{
+	display: flex;
+	flex-direction:column;
+	height: 100vh;
+
+
+}
+
+
+
+
+
+
+/*caracteristica general de las propiedades*/
+
+.header1, .main1 , .aside1 , .footer1{
+	padding: 20px;
+
+}
+
+/*propiedades individuales */
+
+
+/*header*/
+.header1{
+	background: lightblue;
+	flex-basis:60px; /*este le gana al width osea que define el tamaño inicial del elemento*/
+
+}
+
+
+
+/*main */
+.main1
+{
+	background: slateblue;
+	flex-basis: 300px;
+	flex-grow:2; /*toma espacio sobrante y lo distribuye*/
+	flex-shrink: 0;
+}
+
+
+
+/*aside */
+
+.aside1
+{
+	background: darkslateblue ;
+	flex-basis: 200px;
+	flex-grow:1;
+	flex-shrink: 0;
+}
+
+
+
+/*footer*/
+
+.footer1
+{
+	background: violet ;
+	flex-grow:1;
+}
+
+
+
+
+
+
+
+/*configuracion propiedades por resolucion */
+
+@media screen and (min-width: 700px) {
+	/*contenido*/
+	.content-home1
+	{
+		display: grid;
+		grid-template-rows: 80px 1fr 1fr 1fr 1fr 80px ; /*minimo 300px y el resto flexible*/
+		grid-template-columns: repeat(3,1fr);
+
+	}
+
+	/*header */
+	.header1
+	{
+		grid-column: 1 /span 3 ;
+	}
+
+
+	/*mmain y aside*/
+	.main1, .aside1{
+		
+
+	}
+
+	/*main */
+	.main1{
+			grid-row:  2/ span 4 ;
+			grid-column: 1/3 ;
+
+	}
+	/*aside */
+	.aside1{
+		grid-row: 2/ 6  ;
+		grid-column: ;
+	}
+
+
+	/*footer*/
+	.footer1{
+		grid-row:6/7;
+		grid-column: 1/span 3;
+	}
+
+
+
+
+
+}
