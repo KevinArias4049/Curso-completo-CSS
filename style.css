@@ -1,26 +1,35 @@
- 
+.imagenes-tuto{
+	width:400px; 
+	height:400px; 
+	position:relative;
+	left:26%;
+	margin:20px 10px;
+	display:block;
+}
+/* estilos */
+.propiedades_caja li{
+	font-size:25px;
+	padding: 10px 0px;
+
+}
+
+/*selectores y tipos  */
 .blue{
 	color:blue;
 }
-
 *{ 
 	font-family: 'Edu TAS Beginner', cursive;
 }
 h2{
 	color: blueviolet;
 }
-
-
-
 .second{
-	color: violet;
+	color: #950;
 }
-
 p{
 	color: black;
 	font-size: 20px;
 }
-
 #hola{
 	color: green;
 }
@@ -28,8 +37,7 @@ p{
 	color: orange;
 
 }
-
-
+/* mas especifico para entrar a un elementos*/
 [flor="frances"]{
 	color: red;
 }
@@ -43,7 +51,6 @@ h3 b small{
 p b{
 	color: yellow;
 }
-
 .second span{
 	color: gray;
 }
@@ -78,9 +85,6 @@ h1{
 	color: green !important
 }
 
-
-
-
 /*ejemplo con inputs*/
 
 .contact-form__input--active {
@@ -99,21 +103,19 @@ h1{
 
 
 
-
 /*teorias de las medidas*/
 .contact-form{
 	font-size: 20px;
 }
-
-
 /*main title*/
 .contact-form__h2--titulo{
 	font-size: 1em;
 	color: blue;
+	padding:10px;
 	background-color: violet;
 	border: 2px solid red;
 	border-radius: 20px;
-	margin: 20px;
+	margin: 20px auto;
 	box-shadow: 12px 12px 13px 0px #000;
 	height:70px;
 	width: 250px;
@@ -136,10 +138,7 @@ font-size: 1em;
 	height: 50px;
 }
 
-
-
 /*PROPIEDADES DE TEXTO */
-
 .contact-form__div--parra{
 	font-size: 2em;
 	font-family: 'Raleway', sans-serif;
@@ -148,20 +147,17 @@ font-size: 1em;
 	line-height: 2;
 	color: green;
 }
-
 .contact-form__div--linea{
 	display: inline;
 	height: 200px;
 	width: 100px;
-	color:silver;
-
+	color:golden;
 }
 .contact-form__div--pardo{
 	height: 50px;
-	width: 100px
+	width: 100px;
 	color:green;
 }
-
 .contact-form__div--padding{
 	padding: 20px 40px 30px 30px ;
 	background-color: orange;
@@ -178,7 +174,6 @@ font-size: 1em;
 	box-shadow: 10px 7px 15px 8px #000;
 	text-shadow: 2px 2px 7px #fff;
 	transform:rotate(190deg);
-
 }
 .contact-form__h3--pmargin{
 	background-color: blue;
@@ -245,7 +240,7 @@ font-size: 1em;
 	height: 200px;
 	outline: 2px solid red;
 }
-
+/* trabajndo con medidas relativas */
 .CAJA1{
 	background-color: lightblue;
 	width: 100px;
@@ -298,22 +293,15 @@ font-size: 1em;
 
 }
 
-
 /*trabajamos con absolute*/
-
 .contenedores{
 	margin: 100px;
-
 }
-
-
-
 .Box1{
 	background:brown;
 	width: 150px;
 	height:150px;
 	display: block;
-
 }
 .Box2{
 	background:green;
@@ -322,11 +310,9 @@ font-size: 1em;
 	display:block;
 	position: absolute;
 	opacity: 1;
-	
-	
 }
 
- /*the box is hidden due to opacity*/
+/*the box is hidden due to opacity*/
 .Box3{
 	background:gold;
 	width: 160px;
@@ -334,14 +320,7 @@ font-size: 1em;
 	display: block;
 }
 
-
-
-
-
-
-
 /*position relative and absolute*/
-
 .contenedor2{
 	position: relative;
 	border:4px solid red;
@@ -352,7 +331,6 @@ font-size: 1em;
 	background: green;
 	margin-left: 43px
 }
-
 /*el mismo con position-absolute*/
 .Boxes1{
 	height: 74px;
@@ -368,8 +346,6 @@ font-size: 1em;
 	background:yellow;
 	position: absolute;
 	right: 0;
-
-
 }
 .Boxes3{
 	height: 74px;
@@ -398,9 +374,6 @@ font-size: 1em;
 	bottom: 0;
 	margin: auto;
 }
-
-
-
 
 
 /*trabajamos con fixed*/
@@ -518,12 +491,10 @@ font-size: 1em;
 	background: red;
 
 }
-
 .secundario{
 	background: lightblue;
 
 }
-
 
 .imgscrolle{
 	margin: 40px ;
@@ -570,17 +541,11 @@ font-size: 1em;
 	background: violet;
 
 }
-
-
-
 #contact-form-input__id--pseudoinput::selection{
 	color: white;
 	background: black;
 
 }
-
-
-
 p::selection{
 	color: white;
 	background: black;
@@ -594,12 +559,6 @@ p::selection{
 }
 
 
-
-
-
-
-
-
 .antes{
 	color:red;
 	margin: 10% auto;
@@ -611,16 +570,11 @@ p::selection{
 	color: blue;
 	background: black;
 
-
 }
 .antes::after{
 	content: "pero esto tampoco ";
 	color: green;
 }
-
-
-
-
 
 
 .divprueba{
@@ -901,12 +855,6 @@ p::selection{
 
 
 
-
-
-
-
-
-
 /*titulo del  tema flex*/
 
 .sobreflexbox h3{
@@ -951,7 +899,6 @@ p::selection{
 
 
 /*primer propiedad que se aplica al contenedor column reverse */
-
 .flexgrown{
 	display: flex;
 	flex-direction: column-reverse;/*columnas y reversa el sentido */
@@ -973,19 +920,12 @@ p::selection{
 
 
 
-
-
-/**/
 hr{
 	margin:32px .3px ;
 	padding: 5px;
 	height: 30px;
 	color: blue;
 }
-
-/**/
-
-
 
 /*utilizamos flex-wrap:wrap*/
 .flexgrown1{
@@ -1017,14 +957,8 @@ hr{
 }
 
 
-
-
-
-
-
 /*utilizamos flex-flow*/
 /*es la mezcla de flex-direction y flex-wrap*/
-
 .flexgrown2{
 	display: flex;
 	flex-flow: column wrap; /*columna y wrap*/
@@ -1086,14 +1020,6 @@ hr{
 	color: #fff;
 	min-width: 120px;
 }
-
-
-
-
-
-
-
-
 
 
 /* utilizamos align-items:flex-start*/
@@ -1172,14 +1098,7 @@ hr{
 	min-width: 120px;
 }
 
-
-
-
-
-
-
 /*aqui solo manpulamos una caja*/
-
 .propiedadesitem-contenedor{
 	display: flex;
 	justify-content: center;
@@ -1209,11 +1128,6 @@ hr{
 }
 
 
-
-
-
-
-
 /*mencionamos como se comporta con un margin solo una caja*/
 .propiedadesitem-contenedo1{
 	display: flex;
@@ -1235,10 +1149,6 @@ hr{
 
 
 
-
-
-
-
 /*flex grow*/
 .flex-grow1-contenedor{
 	display:flex;
@@ -1246,9 +1156,7 @@ hr{
 	align-content: center;
 	height: 100vh;
 	flex-wrap: wrap;
-
 }
-
 .flex-grow1-items-green{
 	background: lightgreen;
 	color: #fff;
@@ -1318,10 +1226,6 @@ hr{
 
 }
 
-
-
-
-
 /*caja shrink*/
 .flex-shrink-contenedor{
 	display:flex;
@@ -1376,7 +1280,7 @@ hr{
 	color: #fff;
 }
 
-}
+
 
 .flex1-item{
 	background-color: #123;
@@ -1434,11 +1338,6 @@ hr{
 
 
 
-
-
-
-
-
 /*pratica formulario*/
 
 
@@ -1456,8 +1355,6 @@ hr{
 
 
 }
-
-
 
 .form{
 	min-width: 400px;
@@ -1767,13 +1664,6 @@ body{
 
 
 
-
-
-
-
-
-
-
 /*utilizamos repeat */
 .grid-container7{
 	display: grid;
@@ -1795,10 +1685,6 @@ body{
 	grid-column: 3/span 5;
 	grid-row: 1/span 3;
 }
-
-
-
-
 
 
 
@@ -1835,9 +1721,7 @@ body{
 	grid-auto-columns: 100px;
 	grid-auto-rows: 250px ;/*no funciona*/
 	background: #000;
-
 }
-
 .gridimplicito-item1 {
 	border:2px solid #000;
 	background: #999;
@@ -1872,7 +1756,6 @@ body{
 	grid-column:5/7;
 	
 }
-
 
 
 
@@ -1936,16 +1819,7 @@ body{
 	border:1px solid #000;
 	background: #999;
 }
-.gridinamico-item:first-child{
 
-}
-.gridinamico-item:nth-child(3){
-
-}
-
-.gridinamico-item:nth-child(5){
-
-}
 
 
 
@@ -1971,7 +1845,7 @@ body{
 	border:1px solid #000;
 	background: #999;
 }
-.gridinamico-item1:first-child{
+/* .gridinamico-item1:first-child{
 
 }
 .gridinamico-item1:nth-child(3){
@@ -1981,7 +1855,7 @@ body{
 .gridinamico-item1:nth-child(5){
 
 }
-
+ */
 
 
 
@@ -2008,7 +1882,7 @@ body{
 	border:1px solid #000;
 	background: #999;
 }
-.gridinamico-item2:first-child{
+/* .gridinamico-item2:first-child{
 
 }
 .gridinamico-item2:nth-child(3){
@@ -2018,7 +1892,7 @@ body{
 .gridinamico-item2:nth-child(5){
 
 }
-
+ */
 
 
 
@@ -2042,7 +1916,7 @@ body{
 	border:1px solid #000;
 	background: #999;
 }
-.gridinamico-item3:first-child{
+/* .gridinamico-item3:first-child{
 
 }
 .gridinamico-item3:nth-child(3){
@@ -2051,7 +1925,7 @@ body{
 
 .gridinamico-item3:nth-child(5){
 
-}
+} */
 
 
 /*titulo tema*/
@@ -2505,7 +2379,7 @@ body{
 .gridself-container{
 	display: grid;
 	grid-template-columns: repeat(3,230px);
-	grid-template-row:repeat(3,230px) ;
+	grid-template-rows:repeat(3,230px) ;
 	grid-auto-flow: dense;
 
 	align-content: center;
@@ -2552,7 +2426,7 @@ body{
 .gridself-container1{
 	display: grid;
 	grid-template-columns: repeat(3,1fr) ;
-	grid-template-row:repeat(3,1fr)  ;
+	grid-template-rows:repeat(3,1fr)  ;
 	grid-auto-flow: dense;
 	
 	align-content: center;
@@ -2595,7 +2469,7 @@ body{
 .gridself-container2{
 	display: grid;
 	grid-template-columns: repeat(3,1fr) ;
-	grid-template-row:repeat(3,1fr)  ;
+	grid-template-rows:repeat(3,1fr)  ;
 	grid-auto-flow: dense;
 	align-content: center;
 	justify-content:center;
@@ -2639,7 +2513,7 @@ body{
 .gridself-container3{
 	display: grid;
 	grid-template-columns: repeat(3,1fr) ;
-	grid-template-row:repeat(3,1fr)  ;
+	grid-template-rows:repeat(3,1fr)  ;
 	grid-auto-flow: dense;
 	align-content: center;
 	justify-content:center;
@@ -2745,7 +2619,7 @@ body{
 .gridself-container4{
 	display: grid;
 	grid-template-columns: repeat(3,1fr) ;
-	grid-template-row:repeat(3,1fr)  ;
+	grid-template-rows:repeat(3,1fr)  ;
 	grid-auto-flow: dense;
 	align-content: center;
 	justify-content:center;
@@ -2850,7 +2724,7 @@ body{
 .gridself-container51{
 	display: grid;
 	grid-template-columns: repeat(3,1fr) ;
-	grid-template-row:repeat(3,1fr)  ;
+	grid-template-rows:repeat(3,1fr)  ;
 	grid-auto-flow: dense;
 	align-content: center;
 	justify-content:center;
@@ -2995,9 +2869,9 @@ body{
 
 
 
-.gridarea-item{
+/* .gridarea-item{
 
-}
+} */
 
 
 
@@ -3092,10 +2966,6 @@ body{
 
 
 
-
-
-
-
 /*definir nombrecito de lineas  */
 .grid-container-linea{
 	display: grid;
@@ -3103,10 +2973,7 @@ body{
 	grid-template-rows: 250px  250px  250px;
 	background: #333;
 	border: 1px solid black,
-
-
 }
-
 .grid-item-linea{
 	background: #999;
 	border: 1px solid black;
@@ -3134,9 +3001,6 @@ body{
 	;
 
 
-
-
-
 	grid-template-rows: 
 	[first-line]
 	 250px 
@@ -3157,19 +3021,12 @@ body{
 	border: 1px solid black;
 
 }
-
 .grid-item-linea1:first-child{
 	background: lightgreen;
 	grid-row: first-line / third-line;
 	grid-column: linea-izquierda / fin-main; /*es lo mismo que poner 1/4*/
 
-
-	
 }
-
-
-
-
 
 
 
@@ -3294,9 +3151,6 @@ body{
 
 
 
-
-
-
 /*transition-delay*/
 /*contenedor  */
 .container-transition1{
@@ -3325,16 +3179,6 @@ body{
 
 	background: lightgreen;
 } 
-
-
-
-
-
-
-
-
-
-
 
 
 /*transition-timing*/
@@ -3926,16 +3770,15 @@ transition-timing-function: ease-in-out ;
 	background: lightgreen;
 
 }
-40%{
+40% {
 	left: 50%
 	background:green;
 }
 
-80%{
+80% {
 	left: 80%;
 	background: black;
-
-}
+	}
 }
 
 
@@ -4510,7 +4353,7 @@ transition-timing-function: ease-in-out ;
 
 }
 .container-variable2{
-	 padding:30px; 
+	padding:30px; 
  	height: 150px;
  	width: 150px;
  	margin: 30px;

@@ -1,21 +1,20 @@
-<figure></figure>DOCTYPE html>
+<DOCTYPE html>
 <html>
 <head>
-	<title>Aprende Css right now</title>
+	<title>TUTORIAL COMPLETO CSS</title>
 	<link rel="stylesheet" type="text/css" href="style.css">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<style type="text/css"></style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@1,100&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" type="text/css" href="normalize.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@1,100&display=swap" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@500&display=swap" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="normalize.css">
+	<script src="https://kit.fontawesome.com/24ce6da039.js" crossorigin="anonymous"></script>
 
-<script src="https://kit.fontawesome.com/24ce6da039.js" crossorigin="anonymous"></script>
 
- 
 </head>
 <header>
 	<nav class="nav">
@@ -34,56 +33,151 @@
 			<li class="nav__responsive-li"><i class="fa-solid fa-person"></i><a href="#">Sobre Nosotros</a></li>
 			<li class="nav__responsive-li"><i class="fa-brands fa-cc-diners-club"></i><a href="#">GANA DINERO</a></li>
 			<li class="nav__responsive-li"><i class="fa-solid fa-question"></i><a href="#">Ayuda</a></li>
+
 		</ul>
 	</nav>
 </header>
+<!--Es importante entrar por medio de un archivo separado a css porque tenemos el tag css o en linea css= style=””-->
 
 
-<!--li{
+<!--maneras 1 para estilizar -->
+
+<!--<style type="text/css">
+li{
 	list-style-type: circle;
 	color: orange;
-	margin-left: 32px;
-}-->
-
-
+	margin-left: 32px;	
+}
+</style>-->
 
 
 <body>
 	<div>
-		<h1 style="text-align: center;color: #564;">TUTORIAL CSS</h1>
-		<h2 id="vuelve" style="margin-top: 40%" >TITULO PRINCIPAL</h2>
-		<h2 id="title">OTRO TITULE</h2>
+		<h1  style="text-align: center;color: #564;">TUTORIAL CSS</h1>
+		<p>Es una cascada de estilos que se utilzia para agarrar cada componente de HTMLy darle un estilo para que el conjunto combinado nois de como resultado una pagina web estetica y estatica,tenemos que entender como funcionan y relacionan las combianciones.Modifica elementos HTML  </p>
+
+		<h3>Con rel="stylesheet" incluimos una hoja de estilos </h3>
+		<!--<figure></figure>-->
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/css-rule_declaration_property_value.jpeg" alt="concepto">
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/css-rules_graphic-concept.jpeg" alt="concepto">
+		<h2 id="vuelve" style="margin-top: 10%" >TITULO PRINCIPAL</h2>
+		
+		<h2 id="title">SUBTITULO CON ID</h2>
+
 		<p id="VEALO"> Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
 		tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
 		quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
-		consequat. <span class="blue">Esto sera un split en linea y en bloque es el parrafo</span> dolor in reprehenderit in voluptate velit esse
+
+		consequat. <span class="blue">Esto sera un display en linea y en bloque es el parrafo sin resaltar</span> 
+		dolor in reprehenderit in voluptate velit esse
 		cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
+		proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+		</p>
+		<!--mostrando input -->
 		<input type="text" value="HELLO">
+		<hr>
+		<!--Elementos en lineas y bloque -->
+		<h2>ELEMENTOS EN LINEA Y BLOQUE</h2>
+		<p>SELECTOR DE ATRIBUTO= podemos colocar cualquier nombre y valor de atributo a la etiqueta que vas a modificar. </p>
 		<button> MI CREACION XD </button> <!--esto es un elemento en linea-->
-		<h3 class="second">VAMOS A CREAR UNA CLASE<span> AHORA MISMO</span></h3>
+		<br>
+		<h2>SELECTORES</h2>
+		<ol style="list-style-type:circle;margin-left:21px; ">
+			<li>universal (*): el selector universal selecciona todos los elementos.</li>
+			<li>tipo (h1,button,p,span,etc): los que seleccionamos por etiquetas.</li>
+			<li>clases(.nombre): colocamos el punto y después el nombre de la clase.</li>
+			<li>id(#nombre): los identificadores colocamos la almohadilla y después el nombre del identificador.</li>
+			<li>atributo: es el ejemplo anterior</li>
+			<li>p{} = es un selector por elemento</li>
+			<li>descendientes(h2  p, .miclase h2, etc): </li>
+			<li>Atributo= funcion dentro de etiqueta html</li>
+			<li>Propiedad: text-align,color,margin </li>
+		</ol>
+		<!-- imagnes de los selectores -->
+		<img class="imagenes-tuto"  src="/IMAGENES_SOLOLEARN_CSS/css-rule_separate_multiselector_comma_same_style_code.jpeg" alt="">
+		<img class="imagenes-tuto"  src="/IMAGENES_SOLOLEARN_CSS/css-rule_target_elements_class.jpeg" alt="">
+		<img class="imagenes-tuto"  src="/IMAGENES_SOLOLEARN_CSS/descend-selector_p b_css-rule.jpeg" alt="">
+		<img class="imagenes-tuto"  src="/IMAGENES_SOLOLEARN_CSS/Form_input[type=text].jpeg" alt="">
+		<h2>PSEUDOELEMENTOS</h2>
+		<ul style="font-weight:800;"> 
+			<li><mark>::after</mark></li>
+			<li><mark>::before</mark></li>
+			<li><mark>::first-letter</mark></li>
+			<li><mark>::first-line</mark></li>
+			<li>::selection</li>
+			<li>::backdrop</li>
+			<li><mark>::placeholder</mark></li>
+			<li>::marker </li>
+			<li>::spelling-error </li>
+		</ul>
 
+		
+		<h2>PSEUDOCLASES[h2:hover]</h2>
+		<p> cada vez que el usuario pase el mouse por encima lo que va a hacer es que va a tomar los estilos</p>
+		<ul style="font-weight:800;" >
+			<li><mark>:active</mark></li>
+			<li><mark>:checked</mark></li>
+			<li><mark>:focus</mark></li>
+			<li><mark>:hover</mark></li>
+			<li><mark>:link</mark></li>
+			<li><mark>:visited</mark></li>
+			<li><mark>:first-child</mark></li>
+			<li><mark>:last-child</mark></li>
+			<li><mark>nth-child()</mark></li>
+			<li>:nth-last-child()</li>
+			<li>:nth-last-of-type()</li>
+			<li>:nth-of-type()</li>
+			<li>:only-child</li>
+			<li>:only-of-type</li>
+			<li>:default</li>
+			<li>:disabled</li>
+			<li>:empty</li>
+			<li>:enabled</li>
+			<li>:first</li>
+			<li>:first-of-type</li>
+			<li>:fullscreen</li>
+			<li>:indeterminate</li>
+			<li>:in-range</li>
+			<li>:invalid</li>
+			<li>:lang()</li>
+			<li>:last-of-type</li>
+			<li>:left</li>
+			<li>:not()</li>
+			<li>:dicr()</li>
+			<li>:optional</li>
+			<li>:out-of-range</li>
+			<li>:read-only</li>
+			<li>:read-write</li>
+			<li>:required</li>
+			<li>:right</li>
+			<li>:scope (en-US)</li>
+			<li>:target</li>
+			<li>:valid</li>
+		</ul>
+	<h2>MAS USADOS </h2>
+	<img style="height:240px;" class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/pseudo_selector_active.jpeg">
+	<img style="height:240px;" class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/pseudo_selector_link_code.jpeg">
+	<img  class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/pseudo_selector_visited.jpeg">
+	
+
+
+
+<!-- aplicando algunos selectores -->
+		<h3 class="second">VAMOS A CREAR UNA CLASE<span> AHORA MISMO</span></h3>
 		<p class="second">Vamos a cambiar los elementos que tienen la misma clase do you get me?.</p>
-		<hr>
 		<p id="hola">ESTE VA A SER UN ID MAN </p><!-- un id es unico uselo con cuidado-->
-		<hr>
-		<h3 flor="frances"  >ESTO SERA UN ATRIBUTO o cualquiera que quiera   con esta estructura en css [rancio="frances"] </h3>
+		<h3 flor="frances">ESTO SERA UN ATRIBUTO o cualquiera que quiera   con esta estructura en css [rancio="frances"] </h3>
 		<hr>
 		<h3>OTRO TEMA sobre contenedores <b>para <small>solo</small> cambiar</b> una parte </h3>
 		<p>VAMOS A UTIZAR THIS </p>
 		<p> La bonificacion <b>BONIFICACION</b> o no puede serlo nose</p>
 		<hr>
 
+<!-- hover -->
 		<h2 class="colores">VAMOS A TRABAJAR CON HOVER PARA QUE AL PASAR EL MOUSE SE PONGA DE COLORES</h2>
 		<p class="colores">como esto</p>
-
-
-
-
-
-
 	</div>
+
 <div>
 	<table style="border:1px solid blue;">
 	<tr style="border:1px solid blue;">
@@ -96,99 +190,111 @@
 		<td>ARIAS</td>
 		<td>32</td>
 	</tr>
-
-
 	</table>
 </div>
 
-
-
+<hr>
 	<div>
-		<h1 style="color: black" class="titulito" id="ALTO">VAMOS A HABLAR SOBRE ESPECIFIDAD COMO ESTE Y TOMA IMPORTANCIA LA CLASE PORQUE TIENE MAYOR JERARQUIA PERO EL ID ES EL MAS IMPORTANTE ,PERO EL ESTILO EN LINEA STYLE LE GANA EL ESTILO EN LINE:STYLE</h1>
-
-
-		<p>Sin embargo el mas importante es important </p>
+		<h1 style="color: black" class="titulito" id="ALTO">ESPECIFIDAD</h1>
+		<p>Aparte de los selectores ID,class,[] el mas importante es  es important! </p>
+		<img  src="/IMAGENES_SOLOLEARN_CSS/CSS_RULE-ESPECIFICIDAD_2.jpeg">
+		<img src="/IMAGENES_SOLOLEARN_CSS/CSS_RULE-ESPECIFICIDAD.jpeg">
 		<p class="ESPECIFIDAD">CAMBIAMOS DE COLOR TRES VECES EL ULTIMO CUENTA YA QUE ES CASCADA</p>
-
-
 	</div>
 
-
+	<hr>
+	<h2>Metodologia BEM</h2>
+	<p>podemos referirnos a los elementos que queremos modificar de esta manera es una buena practica</p>
+	<img style="margin:0 30%;" src="METODOLOGIA_BEM.png">
+<!-- aplicando metodo bem -->
 	<div class="form1">
 		<input type="text" class="contact-form__input--active"><!--form_input -- significa que uno va ser especial con dos -- ,despues de eso podemos poner cualquier nobre para llamar a clase ---->
 		<input type=" password" class="contact-form__input" >
 	</div> <!-- asi llama mas de una clase-->
-
-
-
-
-
-	<div ><!--you can modifique the contact without issue, the most important thing is this -form -->
-
-
+	<div><!--you can modifique the contact without issue, the most important thing is this -form -->
 		<p class="contact-form__p"><!--despues del form especificamos que es si por ejemplo si es p en este caso-->
-			<h2 class="contact-form__p-h2"> tUN tiulo dentro de un parrafo mofificado </h2>
+			<h2 class="contact-form__p-h2">Un titulo dentro de un parrafo modificado </h2>
 		</p>
-
 	</div>
 
-
-
+<!-- teorias de las medidas absolute y relative  -->
 	<div class="contact-form">
 		<hr>
 		<br>
 		<h2 class="contact-form__h2--titulo">VAMOS A VER LAS TEORIAS DE LAS MEDIDAS </h2>
 		<hr>
+		<h3 class="contact-form__h2--segundo">Relativas(rem,em,vw,vh)</h3>
+		<p>con las medidas relativas al momento de estar en diferentes dispositivos el contenido se va a adaptar.</p>
+		<p>Un “em” es el equivalente a 16px por defecto pero en caso de que el contenedor padre tenga un valor de 20 px el hijo por defecto ya no será 16 sino 20.</p>
+		
 
-		<h2 class="contact-form__h2--segundo">MEDIDAS RELATIVAS TAMBIEN QUE ESTAS SE ADAPTAN A LA PANTALLA A MOVILES Y TABLETS </h2>
+
 		<hr>
+		<h3>Absolutas: (px, pt, mm,cm): </h3>
+		<p>como el navegador por defecto coloca un valor de 16 px a em en este ejemplo para cambiar el valor de em que trae el navegador por defecto colocaremos un  valor a la fuente de una caja contenedora padre de 20px en este caso si em es hijo de esa caja contenedora el valor de em ya no es 16px sino más bien 20px.
+		</p>
+		<img style="height:250px ;" class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_absolute-concepto.jpeg">
+		<img style="height:150px ;" class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/Position_px_concept.jpeg">
 
-		<h4>(numero)EM es un px multiplicado <h4>
-			<hr>
-		<h4>EM ES IGUAL AL VALOR QUE LE DEMOS A LA CAJA CONTENEDORA, 1E= ES IGUAL A 16pX, 1em es igual al valor que le damos a la caja contendora en este caso contact-form  </h4>
-		<h4>Se utiliza para todas las propiedades de medidas</h4>
+		<hr>
+		<h4>REM es igual al px que le coloquemos a los font-size generales</h4>
+		<br>
 		<p class="contact-form__p--parrafo">ESTE SERA LA MEDIDA QUE LE DEMOS AL VIEMPORT (VW) si es 100vw de width es  la anchura de toda la pantalla</p>
 	</div>
 
+
 	<hr>
-
-
-
 	<div class="contact-form__div--Texto">
-		<h2>VAMOS HABLAR SOBRE PROPIEDADES DE TEXTO AHORA </h2>
+		<h2>propiedades de fuente o texto </h2>
 		<hr>
 		<p class="contact-form__div--parra">COMO ESTE TEXTO AHORA </p>
+		<h3>font-size: tamaño de fuente</h3>
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-size_values.jpeg">
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-size_values_child_parent_code.jpeg">
+		<h3>font-family: tipo de letra</h3>
+		<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-family_values_concept_graphic.jpeg">
+		<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-familiy_values_condition.jpeg">
+		<h3>line-height: 1:  un line height es igual al valor de la letra si colocamos un valor de 2 la caja que contiene el texto sería el doble del tamaño de la letra hacia arriba y abajo.</h3>
+		<h3>font-weight: peso de fuente.</h3>
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-weight_values_code_graphic.jpeg">
+		<h3>font-style: italic;</h3>
+		<h3>text-decoration:  underline overline #FF3028</h3>
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-decoration_multiple_values_shorthand_code.jpeg">
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-decoration_values.jpeg">
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-decoration-line-through_code.jpeg">
+		<h3>Text-shadow es lo mismo que box shadow solo que no tiene grosor de sombra con , y copia y pega se hace mas intenso el tono </h3>
+		<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-shadow_property-graphic_concept.jpeg">
+		<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-shadow_values_code.jpeg">
+		<h3>Text-Trnasform</h3>
+		<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/Text-transform_capitalize.jpeg">
+		<h3>list-style: url('/media/examples/rocket.svg');  square etc..</h3>
+</div>
 
-		<p>LINE WEIGH OCUPA 1 LETRA DE ESPACIO NORMAL DE LA MITAD DE LA LETRA PARA ARRIBA Y ABAJO, PERO SI LE DAMOS 2 SE DUPLICA, OCUPA MAS ESPACIO</p>
-		<br>
-		<p>FONT WEIGHT ES EL GROSOR DE LA LETRA</p>
-	</div>
-
-
-
-
-
+<!-- NORMALIZE -->
 
 	<hr>
 	<div>
-
-		<h1>hablaremos ahora del normalize xd</h1><!--primero pues comentarios-->
-		<p>Este normalize es utilizado para reiniciar los estilos, nos adentramos y configuramos la ima|1gen </p>
-		<!--box-sizing: border-box; utilizado para ajustar simetricamente desde el mismo tamaño , este lo utilizamos en normalize-->
+		<h1>hablaremos ahora del normalize</h1><!--primero pues comentarios-->
+		<p>descargamos el archivo y lo guardamos en la carpeta en la que estamos trabajando. normalize es una pequeña parte de código css que lo que hace es quitar todos los estilos con los que viene por defecto el navegador ejemplo: padding, margin etc.
+			para agregarlo al proyecto tenemos que crear una etiqueta link en el html y le colocamos la ruta donde esta el archivo
+		</p>
+		<img style="height:150px;" class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/normalize_1.jpeg">
+		<img style="height:150px;"  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/normalize_2.jpeg">
 	</div>
 
+<hr>
 	<div>
 		<h2>AHORA VEMOS TEORIA DE CAJAS</h2>
 		<p>Existen dos tipos de cajas linea y en bloque </p>
+		<img class="imagenes-tuto"  src="IMAGENES_SOLOLEARN_CSS/elements_block-inline.png" alt="inline-block">
 		<h2>Los de bloques son los mas importantes, este tiene un ancho total  </h2>
-
 		<h2>EN linea el ancho es en base al contenido </h2>
 		<p class="contact-form__div--pardo" >PRIMERO </p>
-		<p>segundo jasjj</p>
+		<p>SEGUNDO</p>
 		<b></b>
 		<h2 class="contact-form__div--linea">si un elemento esta en bloque con display lo podemos cambiar a linea </h2>
+		<h2>Inline-block: se queda como un elemento en linea pero lo podemos modificar y mover</h2>
 		<b></b>
-
 
 
 	</div>
@@ -199,56 +305,98 @@
 		<li>padding = padding</li>
 		<li>border= border</li>
 		<li>margin= margin </li>
-		<img src="margin.png">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelos_cajas_sindimensiones.jpeg" alt="modelo_cajas">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelo_cajas_dimensiones.jpeg" alt="modelo_cajas_dimension">
+		
 	</ul>
-	<div class="contact-form__div--padding">
-		<h4>VAMOS A VER LOS PADDING UNA PROPIEDAD QUE PODEMOS FORMAR DE VARIAS MANERAS si el padding es de 20 px estamos aplicando a todo , pero si es de :20 px 20px se divide en top y button el primer , y el segundo es rigth and left, pero si es individual el orden es asi 10px 20px 30 px 20 px , entonces seria el orden top right, botton , left  </h4>
+<hr>
+	<div>
+		<h2>Propiedades de caja</h2>
+	<ul  class="propiedades_caja">
+		<li>resize: y le colocas un valor none, se usa para que el textarea no se pueda estirar y nos dañe el diseño</li>
+		<li>background-color: color de fondo.</li>
+		<li>display: inline-block; para que se comporte como si fuese un elemento en línea y el bloque es para que pueda tomar las dimensiones.</li>
+		<li>heigth: alto.</li>
+		<li>width: ancho, se recomienda usar % o rem para buena practica </li>
+		<li>padding: esta porpiedad es el espacio del contanido al border, puede tomar cuatro valores ,arriba,derecha,abajo,izquierda .</li>
+		<li>box-sizing: border-box: si tenemos un padding en la parte de arriba y abajo de 5px y en los lados de 10px y un height y width de 200px tendríamos un total en el alto de 210px y de ancho de 220px pero con la propiedad box-sizing: border-box se acomoda todo el contenido de manera que la caja contenedora tenga un ancho y alto de 200px de modo que 200 es el 100% de la caja, e</li>
+		<li>text-align: centra el texto horizontalmente</li>
+		<li>margin: auto; se centra en los elementos.</li>
+		<li>border-radius: redondea el borde.</li>
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_ concept_graphic.jpeg" alt="modelo_cajas_dimension">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_values_code.jpeg" alt="modelo_cajas_dimension">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-percentage_concept_graphic.jpeg" alt="modelo_cajas_dimension">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-values_concept-graphic.jpeg" alt="modelo_cajas_dimension">
+		
 
+
+
+
+		<li>z-index: -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición en el elemento esta propiedad no va a funcionar.  </h3>
+		<li>outline: tamaño de borde, estilo, color; la diferencia de outline a border es que border aumenta el tamaño de la caja contenedora en cambio outline no solo muestra el borde</h3>
+		<li>box-shadow: x, y, desenfoque, tamaño de borde, color.</li>
+		<li>border: tamaño de borde, estilo, color;
+			en el apartado de estilo tenemos los siguientes: solid, dashed,double,groove,ridge,inset,outset.
+		</li>
+		<li>position:    relative; </li>
+		<li>position: absolute; </li>
+		<li>position: fixed;  la caja se ajusta al contenido igual que absolute y el contenido no ocupa espacio en pantalla </li>
+		<li>position: sticky; ocupa el espacio en pantalla y es una mezcla de position relative y position fixed ya que position relative ocupa espacio en pantalla y para que se comporte como position fixed debemos colocarle la alguna de las propiedades, top,left </li>
+		<li>Overflow y x : puede colocar en una caja para que este se desplace a lo largo del contenido </li>
+		<li>Float : podemos combianarlo con texto y imagen para crear algo intereasante </li>
+	</ul>	
 	</div>
+<hr>
+<!-- ejemplos de las propiedades -->
+	<div class="contact-form__div--padding">
+		<h3>VAMOS A VER LOS PADDING UNA PROPIEDAD QUE PODEMOS FORMAR DE VARIAS MANERAS </h3>
+		<ul>
+			<li>si el padding es de 20 px estamos aplicando a todo , </li>
+			<li>pero si es de :20 px 20px se divide en top y button el primer valor ,y el segundo valor es rigth and left,</li>
+			<li>pero si es individual el orden es asi 10px 20px 30px 20px , entonces seria el orden top right, botton , left</li>
+		</ul>
+	</div>
+
+<!-- margin -->
 <hr>
 <div>
 	<h3 class="contact-form__h3--pmargin">VAMOS A VER MARGIN AHORA MISMO </h3><h3 class="contact-form__h3--margin">Le aplicare margin aqui que separa la caja contenedora del resto de estas, si las colocamos juntas no habra espacio de margin  </h3>
-	
+	<!-- box shadow -->
 	<p> box shadow : eje x ,eje y , tamaño de la sombra , cual va a ser el border , el color </p>
-	<p>Text-shadow es lo mismo solo que no tiene grosor de sombra con , y copia y pega se hace mas intenso el tono  </p>
 	<p class="contact-form__p--marginone">transform:rotate(90deg); este hace que rote 90 grados</p>
 </div>
-
 <div>
-
-	<h2 class="contact-form__h2--outline">OUTLINE:BORDE QUE NO AFECTA A LAS DEMAS CAJAS </h2>
-	<ul class="lista2">
+<hr>
+<h2 style="margin:20px 2px;" class="contact-form__h2--outline">OUTLINE:BORDE QUE NO AFECTA A LAS DEMAS CAJAS </h2>
+<ul class="lista2" style="font-size:18px;">
+	<li>
+		<h4>CON MARGIN AUTO CENTRAMOS LAS CAJAS CON UN 50% DE LOS DOS LADOS DE LA PAGINA </h4>
+	</li>
+	<li>el box-sizing: content-box; hace que el tamaño del borde cuente y ese agrege  en la caja y nos mueve la caja de abajo </li>
+	<h3>margin: auto; se centra en los elementos. Podemos decir que la cantidad de valores que se le pueden colocar es igual a padding, y recuerda que este es el espaciado entre cajas</h3>
+	<hr>
 		<li>
-			<h4>CON MARGIN AUTO CENTRAMOS LAS CAJAS CON UN 50% DE LOS DOS LADOS DE LA PAGINA </h4>
+			<h4>PERO CON OUTLINE COMO BORDE  ES DIFERENTE, NO MUEVE LA CAJA DE ALREDEDOR  </h4>
 		</li>
-		<li> 
-
-	<h4>el box-sizing: content-box; hace que el tamaño del borde cuente y ese agrege  en la caja y nos mueve la caja de abajo </h4>
-</li>
-		<li>
-				<h4>PERO CON OUTLINE COMO BORDE  ES DIFERENTE, NO MUEVE LA CAJA DE ALREDEDOR  </h4>
-		</li>
-
 	</ul>
-	<br>
-
-
 </div>
+
 <div class="caja1"></div>
 <div class="caja2"></div>
-
-<br>
 <hr>
+<!-- inline block -->
 <h3 style="font-size: 25px "><mark>display: inline-block;</mark> hace que se alinien como bloque, border ocupa un lugar real  </h3>
 <div class="caja3"></div><div class="caja4"></div><div class="caja5"></div><div class="caja6"></div>
-
-<br>
 <hr>
 
+
 <div>
+	<!-- PROPIEDAD POSITION-->
 	<h2>AHORA VEREMOS POSITION </h2>
 	<p>Posiciona los elementos adquiere nuevas propiedades, y afecta el flujo de html  </p>
 	<p>top se mueve hacia abajo o arriba pero con negativas, botton no es tan importante, top y left las mas importantes </p>
+	<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_concepto.jpeg">
+	
 <hr>
 	<ul style="margin-left:25px;color: green;font-size: 21px;">
 		<li><h3>STATIC</h3></li>
@@ -258,15 +406,25 @@
 		<li><h3>STICKY</h3></li>
 	</ul>
 	<hr>
+	<h2>POSITION:RELATIVE</h2
+	<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative-concepto.jpeg">
+	<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative-concepto_graphic.jpeg">
+
+	
+
+<hr>
 	<h3 style="font-size: 21px;"><mark>En el z index </mark> es la forma como colocamos un elemento encima de otro, en el eje z los ordena , el que tenga un valor mayor se coloca por delante de la pantalla o una capa adelante </h3>
 	<h4>SEGUN LA JERARQUIA O EL ORDEN EN EL QUE GENERAMOS ELEMENTOS DETERMINARA EL ESPACIO O POSICON DEL ELEMENTO </h4>
 	<h3>El z index predeterminado es 0 si otro tiene 1 se va a superponer</h3>
 <hr>
+<h3>TRABAJANDO CON POSITION-RELATIVE Y  Z-INDEX</h3>
 	<div class="CAJA1"><h3>CAJA1</h3></div>
 	<div class="CAJA2"><h3>CAJA2</h3></div>
 	<div class="CAJA3"><h3>CAJA3</h3></div>
 	<div class="CAJA4"><h3>CAJA4</h3></div>
 </div>
+
+
 <br>
 <hr>
 <div><h3>VAMOS A VE CONTENEDOR Y HIJO (Z-INDEX) </h3>
@@ -277,14 +435,20 @@
 </div>
 
 <hr>
+<!-- position:absolute -->
 <div>
 	<h2>VEREMOS POSITION ABSOLUTE</h2>
 	<p>En position absolute las cajas que tienen un espacio reservado ya no vuelve estar y lo toma otra caja </p>
-	<p><mark>La opacidad va de 0 a 1</mark> </p>
-	<p style="font-weight: 700">El punto de referecia es el viewport si el top es cero pero si no seria el de la caja</p>
-	<p style="font-weight: 700">El left top es a partir del viemport si esto esta dentro de otra caja contenedora</p>
+	<img style="height:220px ;" class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_absolute-concepto.jpeg">
+	<img style="height:220px ;" class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/absolute.jpg">
+
+	<p><mark>La opacidad va de 0 a 1 con la propiedad = opacity </mark></p>
+	<p style="font-weight: 700">El punto de referecia es el viewport si el top es cero pero si no, seria el de la caja</p>
+	<p style="font-weight: 700">El left top es a partir del viewport si esto esta dentro de otra caja contenedora</p>
 	<p style="font-weight: 700">el absolute se ajusta al tamaño de la caja contenedora si no colocamos height ni wigth</p>
 </div>
+
+
 <div class="contenedores">
 	<div class="Box1"><h2>Box1</h2></div>
 	<div class="Box2"><h2>Box2</h2></div>
@@ -306,20 +470,23 @@
 
 </div>
 <h3>El punto de referencia el cual va a ser top left botton va ser el viewport o el contenedor si este esta posicionado osea con position, el tamaño del bloque se ajusta al tamaño del contenido </h3>
+<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/parent_child_concept.jpeg">
+<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative-posicionamiento-hijos.jpeg">
+<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative-posicionamiento-hijos_2.jpeg">
+<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative_y_absolute-posicionamiento-hijos.jpeg">
 
+<p>En la ultima afirmacion si solo tomamos un hijo y el padre no esta posicionado tomara las medidas con respecto al origen </p>
 
 </div>
-<br>
 <hr>
 <div>
-	<h3 style="color: blue;font-size:30px;">AHORA HABLAREMOS SOBRE LA POSICION FIXED</h3>
-	<h4>Se aplica normalmente en publicidad es estatico </h4>
-</div>
+	<h3 style="color: blue;font-size:30px;">POSICION FIXED</h3>
+	<h4>Se aplica normalmente en publicidad, es estatico </h4>
 
+</div>
 	<div class="caja-fixed">	
 		ESTA ES UNA POSICION FIJA XD 
 	</div>
-
 </div>
 <hr>
 
@@ -327,7 +494,6 @@
 	<div class="box-sticky">
 		<h3>AHORA SERA STIQUY</h3>
 	</div>
-
 	<h2>SE MOVERA A LO LARGO DE LA CAJA QUE LA COLOQUEMOS</h2>
 	<hr>
 	<div class="texto">
@@ -337,19 +503,31 @@
 			<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
 			<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
 			<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
-			<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
-			
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>	
 	</div>		
-	</div>
+</div>
 
+<!-- DISPLAY -->
 <div>
 	<hr>
 	<h2>HABLAREMOS DE LA PROPIEDAD DISPLAY</h2>
+<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/display_propiedad.jpeg">
+<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/display_block.jpeg">
+
+	
 	<h3>Modifica el comportamiento de una caja </h3>
 	<ul style="border:3px solid green; font-size: 21px;font-weight: bolder;">
-		<li>BLOCK</li>
-		<li>IN LINE </li>
-		<li>FLEX</li>
+		<li>BLOCK : se comporta como un elemento en bloque ocupando todo el ancho de la página. si  quieres puedes hacer que el elemento sea en línea con la propiedad inline.</li>
+		<li>IN LINE : no me deja dimensiones como alto o ancho y todo elemento que le coloquemos esta propiedad se ajustará respecto su contenido. Para colocarle dimensiones debemos convertir el elemento en bloque. </li>
+		<li>IN LINE-BLOCK: todo elemento en bloque se comporta como un elemento en línea y modifica las dimensiones del En cambio si a un elemento en línea se le aplicará esta propiedad, al elemento se podría modificar las dimensiones pero se sigue comportando como un elemento en línea elemento. </li>
+		<li>FLEX  </li>
+		<li>VISIBLE: es la propiedad que trae por defecto por ende si tenemos un contenedor mas pequeño que el contenido, el contenido se va a desbordar. </li>
+		<li>AUTO: detecta si el contenido sobrepasa el tamaño de la caja coloca un scroll.
+		</li>
+		<li>SCROLL:coloca un escroll en la caja contenedora tanto horizontal como vertical.</li>
+		<li>  HIDDEN: oculto, oculta todo el contenido que se esta desbordando. </li>
+		<li> FLOAT: solo se recomienda usar si queremos que un parrafo envuelva una imagen.
+		</li>
 		<li>GRID</li>
 		<li>IN LINE FLEX</li>
 		<li>IN LINE GRID</li>
@@ -494,6 +672,7 @@
 
 	<br>
 	<hr>
+	<!-- transition -->
 	<h3>Transition nos permite cambiar la velocidad en la que ocurren las trnasiciones principalmente en hover uno puede ir mas rapido que otro </h3>
 	<p>si queremos colocarle todo un segundo es: all 1s</p>
 	<div class="divprueba">
@@ -505,24 +684,28 @@
 
 
 	<hr>
+	<!-- PSEUDOELEMENTOS -->
+
 	<div class="psudolink">
-		<h2>AHORA VEREMOS PSEUDOELEMNTO LINK</h2>
+		<h2>PSEUDOELEMENTOS</h2>
+		<h2>AHORA VEREMOS PSEUDOELEMENTO LINK</h2>
+		<!-- ya visitiada -->
+		<h3>YA VISITIADO :VISITED</h3>
 		<a class="linkpseudo" href="https://www.youtube.com" target="blank">div de prueba visitado</a>
-
+		<!-- sin visitar  -->
+		<h3>SIN VISITAR :link</h3>
 		<a class="linkpseudo" href="//https.steamm.com" target="blank">div de prueba</a>
-
-
-
 	</div>
+
 	<div>
 		<h3>Da un color rojo si no esta visitado si es :link, SI NO EXISTE NO VA A CAMBIAR </h3>
 		<h3>Siguiente paso es cambiar el estilo de los que ya estan visitados</h3>
 		<h3>tambien estos pseudo tienen mas prioridad que un a </h3>
 	</div>
-	<br>
 	<hr>
 	<div>
-		<h2>VEREMOS OTRO PSEUDO LLAMADO ACTIVE </h2>
+		<!-- ACTIVE -->
+		<h2>VEREMOS OTRO PSEUDOCLASE LLAMADO ACTIVE </h2>
 		<h4 style="color: blue" >TAMBIEN SI ESCRIBIMOS P::selection cambiamos el estilo de las cosas que seleccionamos</h4 >
 		<p>al dejar apretado un boton cambian los estilos </p>
 		<div class="cajita">
@@ -530,6 +713,7 @@
 		</div>
 	</div>
 	<div>
+		<!-- CUS -->
 		<h2>AHORA VEREMOS FOCUS </h2>
 		<h4>El elemento focus es para cuando presionemos cambia de estilo</h4>
 		<div>
@@ -537,6 +721,7 @@
 		</div>
 	</div>
 	<div>
+		<!-- LANG -->
 		<h3>VEREMOS LANG AHORA</h3>
 		<h5>es usado para cambiar la funcion, en que lenguaje lo quiere, tiene que tener la misma funcion </h5>
 
@@ -546,7 +731,10 @@
 		</div>
 	</div>
 	<br style="color: red">
-	<div>
+	<hr>
+
+	<div><!-- PORPIEDADES A IMAGENES -->
+		<h2>PROPIEDADES A IMAGEN</h2>
 		<h3>WE WILL WORK WITH OBJECT FIX : </h3>
 		<p>Se aplica a las imagenes ,arregla la resolucion</p>
 		<ul>
@@ -558,7 +746,6 @@
 		</ul>
 		<div class="imagenfix">
 		<img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
-
 		</div>	
 	</div>
 	<div class="imagenfix1">
@@ -571,6 +758,7 @@
 		<img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
 	</div>
 
+	<!-- VALOR OBJECT POSITION -->
 	<div>
 		<div>
 			<h3>PROPIEDAD OBJECT POSITION</h3>
@@ -582,27 +770,30 @@
 		</div>
 	</div>
 	<br>
+	<!-- TIPOS DE CURSOR: POINTER -->
 	<div>
 		<h2>SOBRE EL CURSOR</h2>
 		<p>vamos a cambiarlo(hay muchos tipos)</p>
 		<div class="cambiocursor"></div>
 	</div>
+	<!-- VEREMOS COMO APLICAR CORRECTAMENTE COLORES A UNA CAJA  -->
 	<div>
-		<h3>SOBRE LOS COLORES </h3>
+		<h2>SOBRE LOS COLORES </h2>
 		<p>PODEMOS BUSCAR COMO lista de colores css</p>
-		<p>utlizar el siguiente metodo #f00</p>
+		<p>Por el otro lado podemos usar rgb o #fff para crear nuestros propios colores</p>
 		<br>
-		<ul >
+		<ul>
 			<li id="yoy">hexadecimal #f00 </li>
 			<li id="yoy">rgb () </li>
 			<li id="yoy">rgba () </li>
 		</ul>
 		<div>
 			<br>
+			<h3>Este boton esta conectado con id y href</h3>
 			<button>
-
 				<a href="#vuelve"><i><b>VOLVER A INICIO</b></i></a> 
 			</button>
+			<h3>RGB(Red,Greenn,Blue)</h3>
 			<p>Los colores primarios son :verde , rojo y azul </p>
 			<p>de hecho rgb es(red,green,blue) casi lo mismo que hrf</p>
 
@@ -623,6 +814,7 @@
 		<div class="contact-form__div--colores1">
 	</div>
 	<div>
+		<!-- HEXAMDECIMAL HEX -->
 		<h2>HEXADECIMAL </h2>
 		<p>Es un sistema de 16 unidades como el sistema binario pero se utiliza letras </p>
 		<p>a b c d e f</p>
@@ -630,35 +822,29 @@
 		<div class="newcolor"></div>
 	</div>
 
-
-
-
-
-
-
+<!-- RESPONSIVE DESIGN -->
 	<h2>AHORA TRABAJAMOS CON RESPONSIVE DESIGN-mobile firts</h2>
 	<p>trabaja con distintas resoluciones , adapta un diseño a varias resoluciones, en diferentes dispositivos</p>
 	<p>detectar una resolucion y cambiar etiquetas</p>
 	<p>cambiamos el comportamiento cuando la resolucion sea menor o mayor</p>
 	<p>meta viwport se adapta a la resolucion de dispositivo</p>
 	<div class="adaptacion">
-		<br>
-		</div>
- 	<div class="cajaone">
- 		<h3>Primer titulo xd</h3>
- 		<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. In, fugiat, ut. Cumque fuga illum iure ipsam, assumenda autem rem maiores omnis labore dolor, quos, error vitae exercitationem incidunt reiciendis deleniti?</p>
- 	</div>
- 	<div class="cajatwo">
+	</div>
+<div class="cajaone">
+	<h3>Primer titulo xd</h3>
+	<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. In, fugiat, ut. Cumque fuga illum iure ipsam, assumenda autem rem maiores omnis labore dolor, quos, error vitae exercitationem incidunt reiciendis deleniti?</p>
+	</div>
+	<div class="cajatwo">
  		<h3>SEGUNDO TITULAZO</h3>
  		<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit commodi porro perspiciatis consequatur nisi, est, accusamus consectetur asperiores, animi eum ex eos illum aliquid eveniet aperiam fugiat architecto earum qui.</p>
- 	</div>
+	</div>
  	
- 		<h2>Haremos un menu responsive sin javascript</h2>
+ 	<h2>Haremos un menu responsive sin javascript</h2>
 
 <hr>
 
- 		<div class="nuevo">
- 			<a href="#VEALO" style="font-size: 22px" >NAVEGACION</a>
+ 	<div class="nuevo">
+ 		<a href="#VEALO" style="font-size: 22px" >NAVEGACION</a>
  		</div>
  		<div>
  			<h4>El elemento de icono es a entonces para cmabiar el color llama a nav_li a, y colocamos en display block para colocar uno al lado de otro </h4>
