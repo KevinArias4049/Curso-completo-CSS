@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilosCss/selectores.css">
+    <title>SELECTORES</title>
+</head>
+<body>
+    <h1>Selectores Combinados en css</h1>
+    <h2>Selector descendiente</h2>
+    <p>Una vez seleccionado el elemento se aplicara el estilo para todos los elementos descendientes sin importar si son elementos hijos  </p>
+    <br>
+    <p>Ejemplo = Todos los elemento dentro de div se van a seleccionar sin importar la jerarquia en la que se encuentran=></p>
+
+    <div class="Contenedor-selector descendiente">
+        Selectores descendientes en cualquier nivel interno 
+        <p>Primer Renglon</p>
+        <p>Segundo Renglon</p>
+        <section>
+            <p>Tercer renglo</p>
+        </section>
+    </div>
+
+    <h2>Selector de hijos directos</h2>
+    <p>Aplica los estilos a los hijos directos de los contenedores y no a los hijos de los hijos  </p>
+
+    <div class="Contenedor-selector hijo">
+        Selectores Hijo(Child)
+        <p>Primer Renglon</p>
+        <p>Segundo Renglon</p>
+        <section>
+            <p>Tercer renglo</p>
+            <p>Cuarto Renglon</p>
+        </section>
+        <p>Quinto Renglon</p>
+    </div>
+
+    <h2>Selectores Sibling(adyacentes)</h2>
+    <p>Aplica estilos solamente a los elementos que estan al lado o despues del elemento y no dentro de el</p>
+    <p>Los dos tienen que tener el mismo padre </p>
+
+    <div class="Contenedor-selector adyacente">
+        Selector adyacente
+        <p>Primer Renglon</p>
+    </div>
+    <p>Sengundo Renglon </p>
+
+    <h2>Selector general ~ </h2>
+    <p>Se aplica a todos los elementos hermanos es decir los que esten al mismo nivel de ubicacion en el DOM. Y no los que se encuentran dentro del elemento  </p>
+    <div class="Contenedor-selector hermano">
+        Selectores Hermano(Sibling)
+        <p>Primer Renglon</p>
+        <p>Segundo Renglon</p>
+        <section>
+            <p>Tercer renglo</p>
+            <p>Cuarto Renglon</p>
+        </section>
+        <p>Quinto Renglon</p>
+    </div>
+    <p>Sexto Renglon</p>
+    <p>Septimo Renglon</p>
+    <p>Octavo renglon</p>
+
+</body>
+</html>

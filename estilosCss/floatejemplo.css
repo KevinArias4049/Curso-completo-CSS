@@ -1,0 +1,30 @@
+h1{
+    text-align: center;
+    color: crimson;
+}
+
+div.Contenedor-float{
+    width: 30%;
+    height: 100px;
+    overflow: auto;
+}
+
+div.Contenedor-float.flotado{
+    float: left;/*flota elementos a la izquierda*/
+
+}
+
+div.Contenedor-float.flotado.contenedor1{
+    border: 3px solid  greenyellow;
+}
+
+div.Contenedor-float.flotado.contenedor2{
+    border: 3px dashed cornflowerblue;
+    float: right;
+}
+
+div.Contenedor-float.contenedor3{
+    border: 3px dashed darkorange;
+    clear:both;
+    margin: auto;
+}

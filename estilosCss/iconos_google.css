@@ -1,0 +1,17 @@
+h1{
+    text-align: center;
+    color: #994433;
+    margin: auto;
+    font-size: 3em;
+}
+
+div{
+    margin: 10px auto ;
+    text-align: center;
+}
+
+.hecho{
+    vertical-align: bottom; /*alinea con el texto*/
+    color: blue;
+    font-size: large;
+}

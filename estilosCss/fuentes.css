@@ -1,0 +1,86 @@
+
+
+@import url('https://fonts.googleapis.com/css?family=Sofia|family=Roboto&effect=shadow-multiple&display=swap');
+
+
+.titulo-Fuentes{
+    color: #ef475a;
+    text-align: center;
+    text-transform: uppercase;
+    /* text-shadow: 2px 2px 2px #ced4d8; */
+    font-family: "Sofia", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.caja-Fuentes{
+    padding: 5px;
+    width: 40%;
+    height: 80px;
+    color: #ffffff;
+    text-align: center;
+    margin: 10px;
+    font: 20px;
+    float: left;
+    border-radius: 10px;
+}
+
+.caja-Fuentes.serif{
+    background-color: #5a189a;
+}
+
+.fuente_times{
+    font-family: 'Times New Roman', Times, serif; /*si se divide en espacios se tiene que colocar comillas simples ' ' */
+    font-style: normal;
+    font-variant: small-caps;
+    font-size: small; /*no es responsive*/
+}
+
+.fuente_georgia{
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-style: italic;
+    font-weight: bold;
+    font-variant: normal;
+    font-size: 16px; /*valor por defecto*/
+}
+
+.caja-Fuentes.sans-serif{
+    background-color: #09f;
+}
+
+.fuente_arial{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+    font-weight: bolder;
+    font-size: 1em; /*em 16px/16px = 1 em , es responsivo*/
+}
+
+.fuente_verdana{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: normal;
+    font-weight: 800;
+    font-size: 2vw; /* view width*/
+}
+
+.caja-Fuentes.monospace{
+    background-color: #f15bb5;
+}
+
+.fuente_courier{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2vh;
+}
+
+.caja-Fuentes.cursiva{
+    background-color: #ff8500;
+}   
+
+.fuente_lucida{
+    font-family: 'Lucida Handwriting', cursive;
+}
+
+.fuente_Roboto{
+    font-family: "Roboto", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
