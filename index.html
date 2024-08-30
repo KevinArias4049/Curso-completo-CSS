@@ -368,6 +368,8 @@ li{
 			<h3>font-weight: peso de fuente.</h3>
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-weight_values_code_graphic.jpeg">
 			<h3>font-style: italic;</h3>
+		<h3>font-variant: especifica si el texto debe mostrarse en small-caps, ejemplos </h3>
+		<p style="font-variant: small-caps;">ejemplo de font-variant</p>
 			<h3>font-variant: especifica si el texto debe mostrarse en small-caps, ejemplos </h3>
 			<p style="font-variant: small-caps;">ejemplo de font-variant</p>
 			<h3>text-decoration:  underline overline #FF3028</h3>
@@ -430,6 +432,73 @@ li{
 
 
 
+	</div>
+	<hr>
+	<h3>BOX MODEL</h3>
+	<ul>
+		<li>content = line-heigh</li>
+		<li>padding = padding</li>
+		<li>border= border</li>
+		<li>margin= margin </li>
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelos_cajas_sindimensiones.jpeg" alt="modelo_cajas">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelo_cajas_dimensiones.jpeg" alt="modelo_cajas_dimension">
+		<li>margin con tres valores: margin: 25px 50px 75px</li>
+		<ul>
+			<li>top margin is 25px</li>
+			<li>right and left margins are 50px</li>
+			<li>bottom margin is 75px
+			</li>
+		</ul>
+		
+	</ul>
+<hr>
+	<div>
+		<h2>Propiedades de caja</h2>
+	<ul  class="propiedades_caja">
+		<li>resize: y le colocas un valor none, se usa para que el textarea no se pueda estirar y nos dañe el diseño</li>
+		<li>background-color: color de fondo.</li>
+		<li>display: inline-block; para que se comporte como si fuese un elemento en línea y el bloque es para que pueda tomar las dimensiones.</li>
+		<li>heigth: alto.</li>
+		<li>
+			width: ancho, se recomienda usar % o rem para buena practica 
+			<ul>
+				<li>The CSS <b>max-width property</b> is used to set the maximum width of an element.</li>
+				<li>values: </li>
+				<ul>
+					<li>auto - This is default. The browser calculates the height and width</li>
+					<li>length - Defines the height/width in px, cm, etc</li>
+					<li>% - Defines the height/width in percent of the containing block</li>
+					<li>initial - Sets the height/width to its default value</li>
+					<li>inherit - The height/width will be inherited from its parent value</li>
+					<li><b>Note</b>Note: If you for some reason use both the width property and the max-width property on the same element, and the value of the width property is larger than the max-width property; the max-width property will be used (and the width property will be ignored).</li>
+					<Total> Asi se debe calcular el width de una pagina =<br> Total element width = width + left padding + right padding + left border + right border</li>
+				</ul>
+			</ul>
+
+		</li>
+
+
+		<li>padding: esta porpiedad es el espacio del contanido al border, puede tomar cuatro valores ,arriba,derecha,abajo,izquierda .</li>
+		<li>Padding and Element Width</li>
+		<p>The CSS width property specifies the width of the element's content area. The content area is the portion inside the padding, border, and margin of an element (the box model).
+			So, if an element has a specified width, the padding added to that element will be added to the total width of the element. This is often an undesirable result.</p>
+			<img src="IMAGENES_SOLOLEARN_CSS/width_padding.PNG" alt="imagen ejemplo">
+			<p>To keep the width at 300px, no matter the amount of padding, you can use the <b>box-sizing property.</b> This causes the element to maintain its actual width; if you increase the padding, the available content space will decrease.</p>
+			<img src="IMAGENES_SOLOLEARN_CSS/box_sizing.PNG" alt="imagen ejemplo">
+			
+
+		<li>box-sizing: border-box: si tenemos un padding en la parte de arriba y abajo de 5px y en los lados de 10px y un height y width de 200px tendríamos un total en el alto de 210px y de ancho de 220px pero con la propiedad box-sizing: border-box se acomoda todo el contenido de manera que la caja contenedora tenga un ancho y alto de 200px de modo que 200 es el 100% de la caja, e</li>
+		<li>text-align: centra el texto horizontalmente</li>
+		<li><strong>The text-indent</strong> property is used to specify the indentation of the first line of a text:</li>
+		<p style="padding: 10px; text-indent: 10px; border: 2px solid blueviolet; ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda commodi et quaerat necessitatibus optio maiores voluptas exercitationem corrupti inventore quam. Laborum fuga, perspiciatis blanditiis expedita voluptatum perferendis porro iusto autem!</p>
+		<li>margin: auto; se centra en los elementos.</li>
+		<li>border-radius: redondea el borde.</li>
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_ concept_graphic.jpeg" alt="modelo_cajas_dimension">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_values_code.jpeg" alt="modelo_cajas_dimension">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-percentage_concept_graphic.jpeg" alt="modelo_cajas_dimension">
+		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-values_concept-graphic.jpeg" alt="modelo_cajas_dimension">
+		<li>Border-style-top = Puede especificar el estilo de cada lado</li>
+		<img src="IMAGENES_SOLOLEARN_CSS/border_sides.PNG" alt="border sides">
 		</div>
 		<hr>
 		<h3>BOX MODEL</h3>
@@ -505,6 +574,41 @@ li{
 
 
 
+		<li>z-index: -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición en el elemento esta propiedad no va a funcionar. </li>
+		<li>outline: tamaño de borde, estilo, color; la diferencia de outline a border es que border aumenta el tamaño de la caja contenedora en cambio outline no solo muestra el borde </li>
+<h3>Existen las siguientes propiedades para outline </h3>
+			<ul>
+				<ol>outline-style</ol>
+				<ol>outline-color</ol>
+				<ol>outline-width</ol>
+				<ol>outline-offset</ol>
+				<ol>outline</ol>
+
+			</ul>
+		<li>box-shadow: x, y, desenfoque, tamaño de borde, color.</li>
+		<li>border: tamaño de borde, estilo, color;
+			en el apartado de estilo tenemos los siguientes: solid, dashed,double,groove,ridge,inset,outset.
+		</li>
+		<li>The vertical-align: property sets the vertical alignment of an element.It is the most used</li>
+		<img src="/IMAGENES_SOLOLEARN_CSS/vertical_align.PNG" alt="imagen de vertical align" >
+		<li>position:    relative; </li>
+		<li>position: absolute; </li>
+		<li>position: fixed;  la caja se ajusta al contenido igual que absolute y el contenido no ocupa espacio en pantalla </li>
+		<li>position: sticky; ocupa el espacio en pantalla y es una mezcla de position relative y position fixed ya que position relative ocupa espacio en pantalla y para que se comporte como position fixed debemos colocarle la alguna de las propiedades, top,left </li>
+		<li>Overflow y x : puede colocar en una caja para que este se desplace a lo largo del contenido </li>
+		<li>Float : podemos combianarlo con texto y imagen para crear algo intereasante </li>
+	</ul>	
+	</div>
+<hr>
+<!-- ejemplos de las propiedades -->
+	<div class="contact-form__div--padding">
+		<h3>VAMOS A VER LOS PADDING UNA PROPIEDAD QUE PODEMOS FORMAR DE VARIAS MANERAS </h3>
+		<ul>
+			<li>si el padding es de 20 px estamos aplicando a todo , </li>
+			<li>pero si es de :20 px 20px se divide en top y button el primer valor ,y el segundo valor es rigth and left,</li>
+			<li>pero si es individual el orden es asi 10px 20px 30px 20px , entonces seria el orden top right, botton , left</li>
+		</ul>
+	</div>
 				<li> <b>z-index:</b> -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición
 					en el elemento esta propiedad no va a funcionar. </h3>
 				<li> <b>outline:</b> tamaño de borde, estilo, color; la diferencia de outline a border es que border
@@ -2986,6 +3090,12 @@ li{
 				<p style="position: relative;top: 53px">vamos a hacer que se adapte a distintos dispositivos ,cuando
 					cambie de resolucion se ajuste </p>
 
+	<div>
+		<h2 style="color: blueviolet;text-align:center;">PEQUEÑA PRACTICA PAGINA RESPONSIVE </h2>
+		<h3>Puede ver el style en el archivo llamado stylepaginaresponsive y html llamado paginadesignresponsive.html</h3>
+		<a  class="RESPONSIVE-DESIGN-ENLACE" href="paginadesignresponsive.html" target="blank">ENTRADA A PRACTICA PAGINA RESPONSIVE con flex</a>
+		<p style="position: relative;top: 53px">vamos a hacer que se adapte a distintos dispositivos ,cuando cambie de resolucion se ajuste </p>
+		
 
 
 			</div>
@@ -3589,7 +3699,10 @@ li{
 			<div class="container-background-img-attachment">
 
 			</div>
-			<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Nobis temporibus voluptatem repudiandae beatae
+			
+<h2>Background Shorthand</h2>
+<img src="IMAGENES_SOLOLEARN_CSS/bakckground_shorthand.PNG" alt="shorthand background">
+<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Nobis temporibus voluptatem repudiandae beatae
 				exercitationem placeat minus magnam necessitatibus rem eius ex, sed sapiente porro repellendus qui
 				expedita commodi totam iste?
 				Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto mollitia corporis voluptates
@@ -3774,10 +3887,38 @@ li{
 			<h2>LETTER SPACING</h2>
 			<p>esta es la separacion de letras</p>
 			<div class="container-space">HOLA COMO ESTAS</div>
-		</div>
+</div>
+		<hr>
+<div>
+	<h2>Line Height</h2>
+	<p>The line-height property is used to specify the space between lines:</p>
+	<img src="IMAGENES_SOLOLEARN_CSS/line_height.PNG" alt="">
+</div>
 
 		<hr>
 		<div>
+	<h2>White-Space</h2>
+	<p>The white-space property specifies how white-space inside an element is handled.
+		This example demonstrates how to disable text wrapping inside an element:
+	</p>
+
+	<img src="IMAGENES_SOLOLEARN_CSS/white_space.PNG" alt="">
+
+	<p style="white-space: nowrap;">
+Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse, fuga, excepturi consequatur modi corporis voluptatibus praesentium velit rem necessitatibus obcaecati quam officia, commodi debitis maiores tempora adipisci.	
+	</p>
+</div>
+<hr>
+
+
+<hr>
+<div>	
+</div>
+<hr>
+
+
+
+<div>
 			<h2>scroll-behavior</h2>
 			<p>contorla el movimiento del scroll cuando se le da una direccion <mark>se lo damos al body</mark> </p>
 			<div class="container-scroll">
