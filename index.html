@@ -1,6 +1,5 @@
 <DOCTYPE html>
 	<html>
-
 	<head>
 		<title>TUTORIAL COMPLETO CSS</title>
 		<link rel="stylesheet" type="text/css" href="estilosCss/style.css">
@@ -15,7 +14,6 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Edu+TAS+Beginner:wght@500&display=swap" rel="stylesheet">
 		<script src="https://kit.fontawesome.com/24ce6da039.js" crossorigin="anonymous"></script>
-
 	</head>
 	<header>
 		<nav class="nav">
@@ -40,8 +38,6 @@
 		</nav>
 	</header>
 	<!--Es importante entrar por medio de un archivo separado a css porque tenemos el tag css o en linea css= style=””-->
-
-
 	<!--maneras 1 para estilizar -->
 
 	<!--<style type="text/css">
@@ -51,7 +47,6 @@ li{
 	margin-left: 32px;	
 }
 </style>-->
-
 	<body>
 		<div>
 			<h1 style="text-align: center;color: #564;">TUTORIAL CSS</h1>
@@ -84,10 +79,17 @@ li{
 			<hr>
 			<!--Elementos en lineas y bloque -->
 			<h2>ELEMENTOS EN LINEA Y BLOQUE</h2>
-			<p>SELECTOR DE ATRIBUTO= podemos colocar cualquier nombre y valor de atributo a la etiqueta que vas a
+			<p><b>SELECTOR DE ATRIBUTO=</b> podemos colocar cualquier nombre y valor de atributo a la etiqueta que vas a
 				modificar. </p>
+			<p>El selector <b>[attribute]</b> se utiliza para seleccionar elementos con un atributo específico.</p>
+			<p>Ejemplo</p>
+			<p>El selector <b>[attribute~="value"]</b> se utiliza para seleccionar elementos con un valor de atributo que
+				contiene una palabra específica. Esta es una de las muchas manera para filtrar el patron del valor del
+				attribute</p>
+			<h3 title="flores Amarillas">Fores con un tono amarillo calido</h3>
 			<button> MI CREACION XD </button> <!--esto es un elemento en linea-->
 			<br>
+			<hr/>
 			<h2>SELECTORES</h2>
 			<ol style="list-style-type:circle;margin-left:21px; ">
 				<li>universal (*): el selector universal selecciona todos los elementos.</li>
@@ -115,7 +117,7 @@ li{
 			<hr>
 			<h2>Mas sobre selectores </h2>
 
-			<p>Aqui veremos mas sobre selectores <a href="selectores.html">Ingresa</a></p>
+			<p>Aqui veremos mas sobre selectores <a href="Views/selectores.html">Ingresa</a></p>
 
 			<hr />
 			<h2>PSEUDOELEMENTOS</h2>
@@ -124,10 +126,10 @@ li{
 				<li><mark>::before</mark></li>
 				<li><mark>::first-letter</mark></li>
 				<li><mark>::first-line</mark></li>
-				<li>::selection</li>
+				<li>::selection: matches the portion of an element that is selected by a user.</li>
 				<li>::backdrop</li>
 				<li><mark>::placeholder</mark></li>
-				<li>::marker </li>
+				<li>::marker: selects the markers of list items. </li>
 				<li>::spelling-error </li>
 			</ul>
 
@@ -196,7 +198,6 @@ li{
 				<p>Primer Parrafo</p>
 				<p>Segundo parrafo</p>
 			</div>
-
 			<hr>
 
 			<!-- aplicando algunos selectores -->
@@ -214,12 +215,10 @@ li{
 			<h2>Selector de descendencia p b</h2>
 			<p> La bonificacion <b>BONIFICACION</b> o no puede serlo nose</p>
 			<hr>
-
 			<!-- hover -->
 			<h2 class="colores">VAMOS A TRABAJAR CON HOVER PARA QUE AL PASAR EL MOUSE SE PONGA DE COLORES</h2>
 			<p class="colores">como esto</p>
 		</div>
-
 		<div>
 			<table style="border:1px solid blue;">
 				<tr style="border:1px solid blue;">
@@ -281,6 +280,12 @@ li{
 		<br /><br /><br />
 		<hr />
 
+		<div>
+			<p>A website is often divided into headers, menus, content and a footer:</p>
+			<img src="IMAGENES_SOLOLEARN_CSS/LAYOUT_PAGE.PNG" class="imagenes-tuto" title="layo0t">
+		</div>
+
+		<hr>
 		<h2>Ejercicio transparencia en CSS</h2>
 		<div class="contenedor-transparencia">
 			<p>Pasa encima de la imagen</p>
@@ -303,11 +308,10 @@ li{
 			<p class="centrar">elementos</p>
 			<p>podemos utilizar el selector universal con * </p>
 		</div>
-
 		<hr>
 		<h2>Metodologia BEM</h2>
 		<p>podemos referirnos a los elementos que queremos modificar de esta manera es una buena practica</p>
-		<img style="margin:0 30%;" src="METODOLOGIA_BEM.png">
+		<img style="margin:0 30%;" src="imagenes/METODOLOGIA_BEM.PNG">
 		<!-- aplicando metodo bem -->
 		<div class="form1">
 			<input type="text"
@@ -319,7 +323,6 @@ li{
 			<h2 class="contact-form__p-h2">Un titulo dentro de un parrafo modificado </h2>
 			</p>
 		</div>
-
 		<!-- teorias de las medidas absolute y relative  -->
 		<div class="contact-form">
 			<hr>
@@ -332,7 +335,6 @@ li{
 			<p>Un “em” es el equivalente a 16px por defecto pero en caso de que el contenedor padre tenga un valor de 20
 				px el hijo por defecto ya no será 16 sino 20= inherit.</p>
 			<p>1 vw= es igual a 1% del tamaños del width de la pagina view width</p>
-
 			<hr>
 			<h3>Absolutas: (px, pt, mm,cm): </h3>
 			<p>como el navegador por defecto coloca un valor de 16 px a em en este ejemplo para cambiar el valor de em
@@ -362,27 +364,30 @@ li{
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-size_values.jpeg">
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-size_values_child_parent_code.jpeg">
 			<h3>font-family: tipo de letra</h3>
-			<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-family_values_concept_graphic.jpeg">
-			<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-familiy_values_condition.jpeg">
-			<h3>line-height: 1:  un line height es igual al valor de la letra si colocamos un valor de 2 la caja que contiene el texto sería el doble del tamaño de la letra hacia arriba y abajo.</h3>
+			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-family_values_concept_graphic.jpeg">
+			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-familiy_values_condition.jpeg">
+			<h3>line-height: 1: un line height es igual al valor de la letra si colocamos un valor de 2 la caja que
+				contiene el texto sería el doble del tamaño de la letra hacia arriba y abajo.</h3>
 			<h3>font-weight: peso de fuente.</h3>
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/font-weight_values_code_graphic.jpeg">
 			<h3>font-style: italic;</h3>
-		<h3>font-variant: especifica si el texto debe mostrarse en small-caps, ejemplos </h3>
-		<p style="font-variant: small-caps;">ejemplo de font-variant</p>
 			<h3>font-variant: especifica si el texto debe mostrarse en small-caps, ejemplos </h3>
 			<p style="font-variant: small-caps;">ejemplo de font-variant</p>
-			<h3>text-decoration:  underline overline #FF3028</h3>
-			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-decoration_multiple_values_shorthand_code.jpeg">
+			<h3>font-variant: especifica si el texto debe mostrarse en small-caps, ejemplos </h3>
+			<p style="font-variant: small-caps;">ejemplo de font-variant</p>
+			<h3>text-decoration: underline overline #FF3028</h3>
+			<img class="imagenes-tuto"
+				src="/IMAGENES_SOLOLEARN_CSS/text-decoration_multiple_values_shorthand_code.jpeg">
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-decoration_values.jpeg">
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-decoration-line-through_code.jpeg">
-			<h3>Text-shadow es lo mismo que box shadow solo que no tiene grosor de sombra con , y copia y pega se hace mas intenso el tono </h3>
-			<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-shadow_property-graphic_concept.jpeg">
-			<img  class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-shadow_values_code.jpeg">
+			<h3>Text-shadow es lo mismo que box shadow solo que no tiene grosor de sombra con , y copia y pega se hace
+				mas intenso el tono </h3>
+			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-shadow_property-graphic_concept.jpeg">
+			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/text-shadow_values_code.jpeg">
 			<h3>Text-Trnasform</h3>
 			<img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/Text-transform_capitalize.jpeg">
-			<h3>list-style: url('/media/examples/rocket.svg');  square etc..</h3>
-	</div>
+			<h3>list-style: url('/media/examples/rocket.svg'); square etc..</h3>
+		</div>
 		<!-- NORMALIZE -->
 		<hr>
 		<div>
@@ -428,77 +433,99 @@ li{
 			</div>
 			<p>No se asigna en una nueva linea y se comporta como un elemento inline con la diferencia de que puedo
 				modificar su ancho alto y padding o margin</p>
-			<p>Menu de navegacion con inline-block => <a href="menuInlineBlock.html">Menu con inline-block</a> </p>
-
-
-
-	</div>
-	<hr>
-	<h3>BOX MODEL</h3>
-	<ul>
-		<li>content = line-heigh</li>
-		<li>padding = padding</li>
-		<li>border= border</li>
-		<li>margin= margin </li>
-		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelos_cajas_sindimensiones.jpeg" alt="modelo_cajas">
-		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelo_cajas_dimensiones.jpeg" alt="modelo_cajas_dimension">
-		<li>margin con tres valores: margin: 25px 50px 75px</li>
+			<p>Menu de navegacion con inline-block => <a href="Views/menuInlineBlock.html">Menu con inline-block</a> </p>
+		</div>
+		<hr>
+		<h3>BOX MODEL</h3>
 		<ul>
-			<li>top margin is 25px</li>
-			<li>right and left margins are 50px</li>
-			<li>bottom margin is 75px
-			</li>
-		</ul>
-		
-	</ul>
-<hr>
-	<div>
-		<h2>Propiedades de caja</h2>
-	<ul  class="propiedades_caja">
-		<li>resize: y le colocas un valor none, se usa para que el textarea no se pueda estirar y nos dañe el diseño</li>
-		<li>background-color: color de fondo.</li>
-		<li>display: inline-block; para que se comporte como si fuese un elemento en línea y el bloque es para que pueda tomar las dimensiones.</li>
-		<li>heigth: alto.</li>
-		<li>
-			width: ancho, se recomienda usar % o rem para buena practica 
+			<li>content = line-heigh</li>
+			<li>padding = padding</li>
+			<li>border= border</li>
+			<li>margin= margin </li>
+			<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelos_cajas_sindimensiones.jpeg"
+				alt="modelo_cajas">
+			<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/modelo_cajas_dimensiones.jpeg"
+				alt="modelo_cajas_dimension">
+			<li>margin con tres valores: margin: 25px 50px 75px</li>
 			<ul>
-				<li>The CSS <b>max-width property</b> is used to set the maximum width of an element.</li>
-				<li>values: </li>
-				<ul>
-					<li>auto - This is default. The browser calculates the height and width</li>
-					<li>length - Defines the height/width in px, cm, etc</li>
-					<li>% - Defines the height/width in percent of the containing block</li>
-					<li>initial - Sets the height/width to its default value</li>
-					<li>inherit - The height/width will be inherited from its parent value</li>
-					<li><b>Note</b>Note: If you for some reason use both the width property and the max-width property on the same element, and the value of the width property is larger than the max-width property; the max-width property will be used (and the width property will be ignored).</li>
-					<Total> Asi se debe calcular el width de una pagina =<br> Total element width = width + left padding + right padding + left border + right border</li>
-				</ul>
+				<li>top margin is 25px</li>
+				<li>right and left margins are 50px</li>
+				<li>bottom margin is 75px
+				</li>
 			</ul>
 
-		</li>
+		</ul>
+		<hr>
+		<div>
+			<h2>Propiedades de caja</h2>
+			<ul class="propiedades_caja">
+				<li>resize: y le colocas un valor none, se usa para que el textarea no se pueda estirar y nos dañe el
+					diseño</li>
+				<li>background-color: color de fondo.</li>
+				<li>display: inline-block; para que se comporte como si fuese un elemento en línea y el bloque es para
+					que pueda tomar las dimensiones.</li>
+				<li>heigth: alto.</li>
+				<li>
+					width: ancho, se recomienda usar % o rem para buena practica
+					<ul>
+						<li>The CSS <b>max-width property</b> is used to set the maximum width of an element.</li>
+						<li>values: </li>
+						<ul>
+							<li>auto - This is default. The browser calculates the height and width</li>
+							<li>length - Defines the height/width in px, cm, etc</li>
+							<li>% - Defines the height/width in percent of the containing block</li>
+							<li>initial - Sets the height/width to its default value</li>
+							<li>inherit - The height/width will be inherited from its parent value</li>
+							<li><b>Note</b>Note: If you for some reason use both the width property and the max-width
+								property on the same element, and the value of the width property is larger than the
+								max-width property; the max-width property will be used (and the width property will be
+								ignored).</li>
+							<Total> Asi se debe calcular el width de una pagina =<br> Total element width = width + left
+								padding + right padding + left border + right border
+				</li>
+			</ul>
+			</ul>
+
+			</li>
 
 
-		<li>padding: esta porpiedad es el espacio del contanido al border, puede tomar cuatro valores ,arriba,derecha,abajo,izquierda .</li>
-		<li>Padding and Element Width</li>
-		<p>The CSS width property specifies the width of the element's content area. The content area is the portion inside the padding, border, and margin of an element (the box model).
-			So, if an element has a specified width, the padding added to that element will be added to the total width of the element. This is often an undesirable result.</p>
+			<li>padding: esta porpiedad es el espacio del contanido al border, puede tomar cuatro valores
+				,arriba,derecha,abajo,izquierda .</li>
+			<li>Padding and Element Width</li>
+			<p>The CSS width property specifies the width of the element's content area. The content area is the portion
+				inside the padding, border, and margin of an element (the box model).
+				So, if an element has a specified width, the padding added to that element will be added to the total
+				width of the element. This is often an undesirable result.</p>
 			<img src="IMAGENES_SOLOLEARN_CSS/width_padding.PNG" alt="imagen ejemplo">
-			<p>To keep the width at 300px, no matter the amount of padding, you can use the <b>box-sizing property.</b> This causes the element to maintain its actual width; if you increase the padding, the available content space will decrease.</p>
+			<p>To keep the width at 300px, no matter the amount of padding, you can use the <b>box-sizing property.</b>
+				This causes the element to maintain its actual width; if you increase the padding, the available content
+				space will decrease.</p>
 			<img src="IMAGENES_SOLOLEARN_CSS/box_sizing.PNG" alt="imagen ejemplo">
-			
 
-		<li>box-sizing: border-box: si tenemos un padding en la parte de arriba y abajo de 5px y en los lados de 10px y un height y width de 200px tendríamos un total en el alto de 210px y de ancho de 220px pero con la propiedad box-sizing: border-box se acomoda todo el contenido de manera que la caja contenedora tenga un ancho y alto de 200px de modo que 200 es el 100% de la caja, e</li>
-		<li>text-align: centra el texto horizontalmente</li>
-		<li><strong>The text-indent</strong> property is used to specify the indentation of the first line of a text:</li>
-		<p style="padding: 10px; text-indent: 10px; border: 2px solid blueviolet; ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda commodi et quaerat necessitatibus optio maiores voluptas exercitationem corrupti inventore quam. Laborum fuga, perspiciatis blanditiis expedita voluptatum perferendis porro iusto autem!</p>
-		<li>margin: auto; se centra en los elementos.</li>
-		<li>border-radius: redondea el borde.</li>
-		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_ concept_graphic.jpeg" alt="modelo_cajas_dimension">
-		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_values_code.jpeg" alt="modelo_cajas_dimension">
-		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-percentage_concept_graphic.jpeg" alt="modelo_cajas_dimension">
-		<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-values_concept-graphic.jpeg" alt="modelo_cajas_dimension">
-		<li>Border-style-top = Puede especificar el estilo de cada lado</li>
-		<img src="IMAGENES_SOLOLEARN_CSS/border_sides.PNG" alt="border sides">
+
+			<li>box-sizing: border-box: si tenemos un padding en la parte de arriba y abajo de 5px y en los lados de
+				10px y un height y width de 200px tendríamos un total en el alto de 210px y de ancho de 220px pero con
+				la propiedad box-sizing: border-box se acomoda todo el contenido de manera que la caja contenedora tenga
+				un ancho y alto de 200px de modo que 200 es el 100% de la caja, e</li>
+			<li>text-align: centra el texto horizontalmente</li>
+			<li><strong>The text-indent</strong> property is used to specify the indentation of the first line of a
+				text:</li>
+			<p style="padding: 10px; text-indent: 10px; border: 2px solid blueviolet; ">Lorem ipsum dolor sit amet
+				consectetur adipisicing elit. Assumenda commodi et quaerat necessitatibus optio maiores voluptas
+				exercitationem corrupti inventore quam. Laborum fuga, perspiciatis blanditiis expedita voluptatum
+				perferendis porro iusto autem!</p>
+			<li>margin: auto; se centra en los elementos.</li>
+			<li>border-radius: redondea el borde.</li>
+			<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_ concept_graphic.jpeg"
+				alt="modelo_cajas_dimension">
+			<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius_values_code.jpeg"
+				alt="modelo_cajas_dimension">
+			<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-percentage_concept_graphic.jpeg"
+				alt="modelo_cajas_dimension">
+			<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/border-radius-values_concept-graphic.jpeg"
+				alt="modelo_cajas_dimension">
+			<li>Border-style-top = Puede especificar el estilo de cada lado</li>
+			<img src="IMAGENES_SOLOLEARN_CSS/border_sides.PNG" alt="border sides">
 		</div>
 		<hr>
 		<h3>BOX MODEL</h3>
@@ -574,123 +601,130 @@ li{
 
 
 
-		<li>z-index: -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición en el elemento esta propiedad no va a funcionar. </li>
-		<li>outline: tamaño de borde, estilo, color; la diferencia de outline a border es que border aumenta el tamaño de la caja contenedora en cambio outline no solo muestra el borde </li>
-<h3>Existen las siguientes propiedades para outline </h3>
+				<li>z-index: -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición en el
+					elemento esta propiedad no va a funcionar. </li>
+				<li>outline: tamaño de borde, estilo, color; la diferencia de outline a border es que border aumenta el
+					tamaño de la caja contenedora en cambio outline no solo muestra el borde </li>
+				<h3>Existen las siguientes propiedades para outline </h3>
+				<ul>
+					<ol>outline-style</ol>
+					<ol>outline-color</ol>
+					<ol>outline-width</ol>
+					<ol>outline-offset</ol>
+					<ol>outline</ol>
+
+				</ul>
+				<li>box-shadow: x, y, desenfoque, tamaño de borde, color.</li>
+				<li>border: tamaño de borde, estilo, color;
+					en el apartado de estilo tenemos los siguientes: solid, dashed,double,groove,ridge,inset,outset.
+				</li>
+				<li>The vertical-align: property sets the vertical alignment of an element.It is the most used</li>
+				<img src="/IMAGENES_SOLOLEARN_CSS/vertical_align.PNG" alt="imagen de vertical align">
+				<li>position: relative; </li>
+				<li>position: absolute; </li>
+				<li>position: fixed; la caja se ajusta al contenido igual que absolute y el contenido no ocupa espacio
+					en pantalla </li>
+				<li>position: sticky; ocupa el espacio en pantalla y es una mezcla de position relative y position fixed
+					ya que position relative ocupa espacio en pantalla y para que se comporte como position fixed
+					debemos colocarle la alguna de las propiedades, top,left </li>
+				<li>Overflow y x : puede colocar en una caja para que este se desplace a lo largo del contenido </li>
+				<li>Float : podemos combianarlo con texto y imagen para crear algo intereasante </li>
+			</ul>
+		</div>
+		<hr>
+		<!-- ejemplos de las propiedades -->
+		<div class="contact-form__div--padding">
+			<h3>VAMOS A VER LOS PADDING UNA PROPIEDAD QUE PODEMOS FORMAR DE VARIAS MANERAS </h3>
 			<ul>
-				<ol>outline-style</ol>
-				<ol>outline-color</ol>
-				<ol>outline-width</ol>
-				<ol>outline-offset</ol>
-				<ol>outline</ol>
-
+				<li>si el padding es de 20 px estamos aplicando a todo , </li>
+				<li>pero si es de :20 px 20px se divide en top y button el primer valor ,y el segundo valor es rigth and
+					left,</li>
+				<li>pero si es individual el orden es asi 10px 20px 30px 20px , entonces seria el orden top right,
+					botton , left</li>
 			</ul>
-		<li>box-shadow: x, y, desenfoque, tamaño de borde, color.</li>
-		<li>border: tamaño de borde, estilo, color;
-			en el apartado de estilo tenemos los siguientes: solid, dashed,double,groove,ridge,inset,outset.
+		</div>
+		<li> <b>z-index:</b> -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición
+			en el elemento esta propiedad no va a funcionar. </h3>
+		<li> <b>outline:</b> tamaño de borde, estilo, color; la diferencia de outline a border es que border
+			aumenta el tamaño de la caja contenedora en cambio outline no solo muestra el borde</h3>
+		<li><b>box-shadow:</b> x, y, desenfoque, tamaño de borde, color.</li>
+		<li><b>border:</b> tamaño de borde, estilo, color;
+			en el apartado de estilo tenemos los siguientes: <b>solid,
+				dashed,double,groove,ridge,inset,outset</b> .
+			<p>podemos aplicar diferentes tipo de border como border-left para solamente aplicar border a la
+				izquierda</p>
+			<p class="borde-esquinas">Esquina de border</p>
+			<p class="borde-colores">Podemos aplicar diferentes colores a las cuatro esquinas de un elemento</p>
+			<img class="imagenes-tuto" src="imagenes/borde-esquinas.PNG" title="esquinas borde"
+				style="height: 200px; width: 600px;">
+			<p class="borde-separado">Por ultimo podemos aplicar los valores por separado</p>
+			<img class="imagenes-tuto" src="imagenes/border_separado.PNG" title="borde separado"
+				style="height: 200px; width: 600px; transform: translateX(-90px);">
+			<p style="border: 1px inset #aaa;">borde Inset</p>
+			<p style="border: 1px outset #aaa;">borde outset</p>
+			<p style="border: none;">Sin borde</p>
+			<p style="border-style: dotted solid inset outset ;">Aplicamos distintos bordes en un elemento</p>
+			<p style="border-width: 2px 2px 10px 2px; border-style: solid"> Podemos aplicar diferentes anchos de
+				bordes top right, down, left</p>
+			<p style="border-width: thin ; border-style: groove; border-color: #900;">Podemos aplicar palabras
+				clave para border-width como thin o medium </p>
+			<p style="border-width: 10px 5px; border-style: solid; padding: 10px;">Si aplicamos dos valores a
+				border-width estos se aplicaran asi top-bottom left-righ</p>
+			<p style="border-width: 1px 2px 3px 4px; border-style: solid;">Si aplicamos cuatro valores a
+				border-width estos se aplicaran asi top right bottom left</p>
+
 		</li>
-		<li>The vertical-align: property sets the vertical alignment of an element.It is the most used</li>
-		<img src="/IMAGENES_SOLOLEARN_CSS/vertical_align.PNG" alt="imagen de vertical align" >
-		<li>position:    relative; </li>
-		<li>position: absolute; </li>
-		<li>position: fixed;  la caja se ajusta al contenido igual que absolute y el contenido no ocupa espacio en pantalla </li>
-		<li>position: sticky; ocupa el espacio en pantalla y es una mezcla de position relative y position fixed ya que position relative ocupa espacio en pantalla y para que se comporte como position fixed debemos colocarle la alguna de las propiedades, top,left </li>
-		<li>Overflow y x : puede colocar en una caja para que este se desplace a lo largo del contenido </li>
-		<li>Float : podemos combianarlo con texto y imagen para crear algo intereasante </li>
-	</ul>	
-	</div>
-<hr>
-<!-- ejemplos de las propiedades -->
-	<div class="contact-form__div--padding">
-		<h3>VAMOS A VER LOS PADDING UNA PROPIEDAD QUE PODEMOS FORMAR DE VARIAS MANERAS </h3>
-		<ul>
-			<li>si el padding es de 20 px estamos aplicando a todo , </li>
-			<li>pero si es de :20 px 20px se divide en top y button el primer valor ,y el segundo valor es rigth and left,</li>
-			<li>pero si es individual el orden es asi 10px 20px 30px 20px , entonces seria el orden top right, botton , left</li>
+
+		<li><b>position:</b> relative; </li>
+		<li><b>position:</b> absolute; </li>
+		<li><b>position fixed;:</b> la caja se ajusta al contenido igual que absolute y el contenido no ocupa
+			espacio en pantalla </li>
+		<img src="imagenes/position.jpg" alt="estilos">
+		<li><b>position sticky;:</b> ocupa el espacio en pantalla y es una mezcla de position relative y
+			position fixed ya que position relative ocupa espacio en pantalla y para que se comporte como
+			position fixed debemos colocarle la alguna de las propiedades, top,left </li>
+		<li><b>Overflow y x :</b> puede colocar en una caja para que este se desplace a lo largo del contenido
+		</li>
+		<li><b>Float :</b> podemos combianarlo con texto y imagen para crear algo intereasante </li>
+
+		<li><b>max-width o max-height:</b> podemos establecer un ancho maximos para cuando se reajuste la
+			pantalla el elemento no se desborde de la pantalla y no aparezca un scroll en pantalla
+			<div class="max-width-ejemplo">
+				max-width
+			</div>
+			<p><b>Con margin:0px auto</b> con esta propiedad podemos centrar el elemento</p>
+			<div class="margin-auto">
+				margin-auto
+			</div>
+			<b>Propiedad inherit</b>
+			<p>Podemos heredar el margin o padding de un elemento padre, es decir una caja hijo hereda de su
+				caja padre </p>
+			<div class="padre-inherit">
+				<p class="hijo-inherit">Nuevo elemento Hijo</p>
+			</div>
+		</li>
+		<li><b>Concepto:margin:collapse;</b>Nos colapsa el margin para que se aplique el margin como lo estamos
+			aplicando es decir que si nos damos cuenta el margin de dos cajas se combinan en vez de que las dos
+			cajas tengan una separacion del margin deseado, en resumen se fusionan los margenes de separacion
+			ejemplo </li>
+		<p>ejemplo sin collapse</p>
+		<div class="margin-collapse-ejemplo">
+			mI contenido 1
+		</div>
+
+		<div class="margin-collapse-ejemplo2">
+			mi contenido 2
+		</div>
+		<p>EJemplo con collapse, predomina el margen de mayor valor</p>
+		<div class="margin-collapse-ejemplo3">
+			mI contenido 1
+		</div>
+
+		<div class="margin-collapse-ejemplo4">
+			mi contenido 2
+		</div>
+
 		</ul>
-	</div>
-				<li> <b>z-index:</b> -1: si colocamos esta propiedad a un elemento sin tener antes la propiedad posición
-					en el elemento esta propiedad no va a funcionar. </h3>
-				<li> <b>outline:</b> tamaño de borde, estilo, color; la diferencia de outline a border es que border
-					aumenta el tamaño de la caja contenedora en cambio outline no solo muestra el borde</h3>
-				<li><b>box-shadow:</b> x, y, desenfoque, tamaño de borde, color.</li>
-				<li><b>border:</b> tamaño de borde, estilo, color;
-					en el apartado de estilo tenemos los siguientes: <b>solid,
-						dashed,double,groove,ridge,inset,outset</b> .
-					<p>podemos aplicar diferentes tipo de border como border-left para solamente aplicar border a la
-						izquierda</p>
-					<p class="borde-esquinas">Esquina de border</p>
-					<p class="borde-colores">Podemos aplicar diferentes colores a las cuatro esquinas de un elemento</p>
-					<img class="imagenes-tuto" src="imagenes/borde-esquinas.PNG" title="esquinas borde"
-						style="height: 200px; width: 600px;">
-					<p class="borde-separado">Por ultimo podemos aplicar los valores por separado</p>
-					<img class="imagenes-tuto" src="imagenes/border_separado.PNG" title="borde separado"
-						style="height: 200px; width: 600px; transform: translateX(-90px);">
-					<p style="border: 1px inset #aaa;">borde Inset</p>
-					<p style="border: 1px outset #aaa;">borde outset</p>
-					<p style="border: none;">Sin borde</p>
-					<p style="border-style: dotted solid inset outset ;">Aplicamos distintos bordes en un elemento</p>
-					<p style="border-width: 2px 2px 10px 2px; border-style: solid"> Podemos aplicar diferentes anchos de
-						bordes top right, down, left</p>
-					<p style="border-width: thin ; border-style: groove; border-color: #900;">Podemos aplicar palabras
-						clave para border-width como thin o medium </p>
-					<p style="border-width: 10px 5px; border-style: solid; padding: 10px;">Si aplicamos dos valores a
-						border-width estos se aplicaran asi top-bottom left-righ</p>
-					<p style="border-width: 1px 2px 3px 4px; border-style: solid;">Si aplicamos cuatro valores a
-						border-width estos se aplicaran asi top right bottom left</p>
-
-				</li>
-
-				<li><b>position:</b> relative; </li>
-				<li><b>position:</b> absolute; </li>
-				<li><b>position fixed;:</b> la caja se ajusta al contenido igual que absolute y el contenido no ocupa
-					espacio en pantalla </li>
-				<img src="imagenes/position.jpg" alt="estilos">
-				<li><b>position sticky;:</b> ocupa el espacio en pantalla y es una mezcla de position relative y
-					position fixed ya que position relative ocupa espacio en pantalla y para que se comporte como
-					position fixed debemos colocarle la alguna de las propiedades, top,left </li>
-				<li><b>Overflow y x :</b> puede colocar en una caja para que este se desplace a lo largo del contenido
-				</li>
-				<li><b>Float :</b> podemos combianarlo con texto y imagen para crear algo intereasante </li>
-
-				<li><b>max-width o max-height:</b> podemos establecer un ancho maximos para cuando se reajuste la
-					pantalla el elemento no se desborde de la pantalla y no aparezca un scroll en pantalla
-					<div class="max-width-ejemplo">
-						max-width
-					</div>
-					<p><b>Con margin:0px auto</b> con esta propiedad podemos centrar el elemento</p>
-					<div class="margin-auto">
-						margin-auto
-					</div>
-					<b>Propiedad inherit</b>
-					<p>Podemos heredar el margin o padding de un elemento padre, es decir una caja hijo hereda de su
-						caja padre </p>
-					<div class="padre-inherit">
-						<p class="hijo-inherit">Nuevo elemento Hijo</p>
-					</div>
-				</li>
-				<li><b>Concepto:margin:collapse;</b>Nos colapsa el margin para que se aplique el margin como lo estamos
-					aplicando es decir que si nos damos cuenta el margin de dos cajas se combinan en vez de que las dos
-					cajas tengan una separacion del margin deseado, en resumen se fusionan los margenes de separacion
-					ejemplo </li>
-				<p>ejemplo sin collapse</p>
-				<div class="margin-collapse-ejemplo">
-					mI contenido 1
-				</div>
-
-				<div class="margin-collapse-ejemplo2">
-					mi contenido 2
-				</div>
-				<p>EJemplo con collapse, predomina el margen de mayor valor</p>
-				<div class="margin-collapse-ejemplo3">
-					mI contenido 1
-				</div>
-
-				<div class="margin-collapse-ejemplo4">
-					mi contenido 2
-				</div>
-
-			</ul>
 		</div>
 		<hr>
 		<!-- ejemplos de las propiedades -->
@@ -785,7 +819,7 @@ li{
 
 			<h2>POSITION:RELATIVE</h2>
 			<img src="/IMAGENES_SOLOLEARN_CSS/position_relative-concepto_graphic.jpeg" class="imagenes-tuto" />
-			<p>Centrar elemento de tipo div => <a href="centrardiv.html">ejemplo centrar div</a></p>
+			<p>Centrar elemento de tipo div => <a href="Views/centrardiv.html">ejemplo centrar div</a></p>
 			<p>Es buena practica utilizar porcentajes para cualquier tipo de medida ya que este es responsive </p>
 			<p>max-width= 50%; Algo similar a utilizar div es utilizar max-width</p>
 			<hr />
@@ -1090,7 +1124,7 @@ li{
 			</p>
 		</div>
 		<div class="imgscroll">
-			<img src="image.jpg" alt="imagen">
+			<img src="imagenes/image.jpg" alt="imagen">
 			<br>
 
 		</div>
@@ -1105,7 +1139,7 @@ li{
 			ocuoando </p>
 		<p><strong>Visibility: hidden =></strong> oculta el elemento pero no quita el espacio que esta ocupando, los
 			elementos hijos tambien dejan de verse</p>
-		<p><a href="display.html">Mas sobre display</a></p>
+		<p><a href="Views/display.html">Mas sobre display</a></p>
 		<hr />
 
 		<h2>OVERFLOW</h2>
@@ -1120,14 +1154,14 @@ li{
 		<p><b>overflow: auto; =></b> solo agrega scroll a donde sea necesario</p>
 		<p><b>overflow-x: auto; =></b> agrega un scroll en eje x si es necesario</p>
 		<p><b>overflow-y: auto; =></b> agrega un scroll en eje y si es necesario</p>
-		<p><a href="Oveflow.html">Ejemplo de overflow en css</a></p>
+		<p><a href="Views/Oveflow.html">Ejemplo de overflow en css</a></p>
 
 
 		<hr style="margin: 32px 21px">
 		<div>
 
 
-			<h2 style="margin: 32px 21px;font-weight: bolder;"> Propiedad float </h2>
+			<h2 style="margin: 32px 21px;font-weight: bolder;"> Propiedades de float </h2>
 			<h3>EL float mueve la posicion de cajas, se usaban las paginas con esto , pero la altura no se soluciona
 			</h3>
 			<h3>No es recomendado usarlo</h3>
@@ -1152,7 +1186,7 @@ li{
 		<hr>
 
 		<div class="imgscrolle">
-			<img src="image.jpg" alt="imagen">
+			<img src="imagenes/image.jpg" alt="imagen">
 			Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro labore neque tempora itaque non libero,
 			consectetur placeat sit, error ullam molestias ratione suscipit mollitia deserunt tempore fuga, maiores
 			cumque veritatis
@@ -1172,13 +1206,21 @@ li{
 			</div>
 		</div>
 
-
 		<hr>
 		<h2>Mas sobre float</h2>
 		<p><b>float:left => </b>Todos los elementos se flotaran a la izquierda uno junto a otro</p>
 		<p><b>clear: left/both => </b>Hace que los elementos dejen de flotar si estan a la derecha o izquierda, el
 			elemento no se va a flotar de ninguna manera </p>
-		<p><a href="float_ejemplo.html">Ingresa aqui</a></p>
+		<p>Clear es mas que todo utilizado para que el texto no se este envolviendo entorno a la imagen</p>
+
+		<div class="contenedorClear">
+			<img src="/imagenes/lion.jpg" alt="leon">
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic placeat commodi temporibus aliquam veritatis tempora iste accusantium, sint similique velit natus in, eaque sed voluptate? Sit distinctio corrupti explicabo exercitationem?</p>
+			<p class="parrafoLimpio">Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic placeat commodi temporibus aliquam veritatis tempora iste accusantium, sint similique velit natus in, eaque sed voluptate? Sit distinctio corrupti explicabo exercitationem?</p>
+		</div>
+		<p><a href="Views/float_ejemplo.html">Ingresa aqui para ver mas ejemplos</a></p>
+
+
 		<hr>
 		<div>
 			<h1 style="padding: 20px 49px ; margin: 10px auto">AHORA SERA PSEUDOCODIGO </h1>
@@ -1227,7 +1269,7 @@ li{
 		<br>
 		<hr>
 		<!-- transition -->
-		<h3>Transition nos permite cambiar la velocidad en la que ocurren las trnasiciones principalmente en hover uno
+		<h3>Transition nos permite cambiar la velocidad en la que ocurren las transiciones principalmente en hover uno
 			puede ir mas rapido que otro </h3>
 		<p>si queremos colocarle todo un segundo es: all 1s</p>
 		<div class="divprueba">
@@ -1401,7 +1443,7 @@ li{
 
 			</div>
 			<a style="text-decoration: none; border: 1px solid red; padding: 10px; margin: 10px;"
-				href="colores.html">Mas sobre colores aqui</a>
+				href="Views/colores.html">Mas sobre colores aqui</a>
 			<hr />
 
 			<!-- RESPONSIVE DESIGN -->
@@ -1439,16 +1481,26 @@ li{
 				<h3>nav__li:hover > a, si es mayor entra al elemento de nav__li:</h3>
 				<h4>hover se utliza en moblie para cerrar y abrir elementos </h4>
 				<hr>
+
+			<!--Flexbox-->
 			</div>
 			<div class="sobreflexbox">
-				<h3>VAMOS A VER FLEX BOX(cajas flexibles) </h3>
+				<h3>FlexBox(cajas flexibles) </h3>
 				<img class="imagenes-tuto" src="IMAGENES_SOLOLEARN_CSS/flexbox_diseño.jpeg" alt="">
-				<img src="flex.png">
+				<img src="imagenes/flex.PNG">
 
 				<p>Es una nueva forma de maquetar, en vez de realizarlo como en las paginas antiguas sobre las tablas
 				</p>
-				<p>es mas optimo y flexible</p>
-				<h4><b>antes se mequetaba con tablas y float</b></h4>
+				<p>El módulo de diseño de caja flexible facilita el diseño de una estructura de diseño flexible y responsive sin utilizar flotación ni posicionamiento.</p>
+				<p>El contenedor flexible se vuelve flexible al configurar la propiedad de visualización en flex</p>
+
+				<div class="contenedorFlexible">
+					<div>1</div>
+					<div>2</div>
+					<div>3</div>  
+				</div>
+
+				<h2>Caracteristicas</h2>
 				<ol>
 					<li>flex container : contienen items que va a estar contenidos por el contenedor flex,el elemento se
 						comporta como un bloque(se notan cambios dentro delcontenedor), los elementos son los que
@@ -1463,6 +1515,18 @@ li{
 					<li>si cambia el cross-start el main start tambien rota</li>
 				</ol>
 
+
+				<hr>
+
+				<h2>Propiedades</h2>
+				<ol>	
+					<li>flex-direction</li>
+					<li>flex-wrap</li>
+					<li>flex-flow</li>
+					<li>justify-content</li>
+					<li>align-items</li>
+					<li>align-content</li>
+				</ol>
 
 				<hr>
 				<h4>CON FLEX</h4>
@@ -1671,7 +1735,8 @@ li{
 
 			<hr>
 
-
+			<h1>Child Elements (Items)</h1>
+			<p>Los elementos secundarios directos de un contenedor flexible se convierten automáticamente en elementos flexibles (flex).</p>
 			<h2> BASELINE AND WRAP-REVERSE</h2>
 			<p>se alinea de una manera que queremos y mas unidas, wrap con baseline hace que envie hacia arriba y quede
 				bien ordenado</p>
@@ -1708,14 +1773,7 @@ li{
 					Caja flexible
 				</div>
 			</div>
-
 			<hr>
-
-
-
-
-
-
 
 			<div>
 				<h1 style="text-shadow: 1px 1px 10px #fef">VAMOS A VER PROPIEDADES DE LOS ITEMS AQUI</h1>
@@ -1740,24 +1798,11 @@ li{
 			</div>
 
 			<hr>
-
-
-
-
-
-
 			<h2>SE COMPORTA DE DIFERENTE FORMA CON MARGIN</h2>
 			<div class="propiedadesitem-contenedo1">
 				<div class="propiedadesite1-item">Caja flexibll</div>
-
 			</div>
 			<hr>
-
-
-
-
-
-
 
 			<div>
 				<h2>FLEX-GROWN</h2>
@@ -1773,10 +1818,6 @@ li{
 				<img src="IMAGENES_SOLOLEARN_CSS/flexbox_flex-grow_ejemplo.jpeg" class="imagenes-tuto" alt="">
 				<img src="IMAGENES_SOLOLEARN_CSS/flexbox_flex-grow_ejemplo_2.jpeg" class="imagenes-tuto" alt="">
 
-
-
-
-
 				<div class="flex-grow1-contenedor">
 					<div class="flex-grow1-items-green">Caja Flexible</div>
 					<div class="flex-grow1-items-azul">Caja Flexible</div>
@@ -1784,12 +1825,6 @@ li{
 
 				</div>
 			</div>
-
-
-
-
-
-
 
 			<div>
 				<h2>Tenemos esta propiedad llamada flex-basis</h2>
@@ -1802,9 +1837,6 @@ li{
 				</div>
 			</div>
 
-
-
-
 			<div>
 				<hr>
 				<h2> <mark>flex shrix </mark> dice cuanto espacio ocupa cada caja </h2>
@@ -1815,26 +1847,15 @@ li{
 					class="imagenes-tuto" />
 				<img src="IMAGENES_SOLOLEARN_CSS/flexbox_flex-shrink_ejemplo.jpeg" title="flex-shrink"
 					class="imagenes-tuto" />
-
 				<div>
-
-
-
-
 
 					<div class="flex-shrink-contenedor">
 						<div class="flex-shrink-items-green">Caja Flexible</div>
 						<div class="flex-shrink-items">Caja Flexible</div>
 						<div class="flex-shrink-items-gray">Caja Flexible</div>
 					</div>
-
 				</div>
 				<hr>
-
-
-
-
-
 
 				<h3>Vamos a ver propiedad Flex : flex-grow,flex-shrink,flex-basis (agrupa estas)</h3>
 				<p style="margin: 5px;"> <mark> agrupa las cajas flex grow, flex-shrick, flex basis</mark></p>
@@ -1844,14 +1865,7 @@ li{
 					<div class="flex1-item">caja flexible</div>
 					<div class="flex1-item red">caja flexible</div>
 			</div>
-
-
 			<hr>
-
-
-
-
-
 
 
 			<div>
@@ -1874,10 +1888,6 @@ li{
 					<div class="order-item black">caja flexible</div>
 				</div>
 			</div>
-
-
-
-
 
 			<!--practica con los temas  anteriores -->
 			<div>
@@ -1930,22 +1940,23 @@ li{
 
 			<div class="Segundo-Ejemplo-Flexbox">
 				<h2>Ejemplo Flexbox</h2>
-				<p><a href="ejemploFlex.html">Ingresa aqui para ver el ejemplo</a></p>
+				<p><a href="Views/ejemploFlex.html">Ingresa aqui para ver el ejemplo</a></p>
 
 			</div>
 
 
 			<hr />
 			<div>
-				<h2 class=contact-form__grid-tit>GRID</h2>
-				<img src="gridcolumna.png" width="500px" height="500px"
+				<!--GRID DESIGN-->
+				<h2 class="contact-form__grid-tit">GRID</h2>
+				<img src="imagenes/gridcolumna.png" width="500px" height="500px"
 					style="object-fit: contain; position: relative; left: 100px;">
-				<p>grid es un estilo del layout, es un valor de la propiedad
+				<p>El módulo de diseño de cuadrícula CSS ofrece un sistema de diseño basado en cuadrícula, con filas y columnas, lo que facilita el diseño de páginas web sin tener que utilizar flotantes y posicionamiento.
 					<mark> display </mark>
 				</p>
 				<h2>CONCEPTOS BASICOS </h2>
 				<ul style="padding: 10px; list-style-type: circle;">
-					<img src="grid.png" alt="grid" width="200px" height="100px">
+					<img src="imagenes/grid.png" alt="grid" width="200px" height="100px">
 					<li style="padding: 10px"><mark>grid container: </mark> todo el contenedor completo: es como el flex
 						container y flex item ,esto se divide por grilla(como una tabla)</li>
 					<li style="padding: 10px"> <mark>grid item:</mark> cada elemento que haga parte del container es un
@@ -1978,9 +1989,10 @@ li{
 			</ul>
 			<h2>grid propiedades </h2>
 			<ul style="margin-left: 10px;">
-				<li>grid-gap (Gird-container): es una especie de margin entre celdas (la distancia que hay entre una
-					celda a otra, de los border no se separan )</li>
+				<li>grid-gap (Gird-container): es el espacio que hay entre las columnas</li>
 			</ul>
+
+
 			<div class="grid-container">
 				<div class="grid-item">1</div>
 				<div class="grid-item">2</div>
@@ -1997,7 +2009,7 @@ li{
 
 			</div>
 			<hr>
-			<h3>grid-row-gap las filas se separan 10px</h3>
+			<h3>grid-row-gap, establece el espacio entre filas, las filas se separan 10px</h3>
 			<div class="grid-container1">
 				<div class="grid-item1">1</div>
 				<div class="grid-item1">2</div>
@@ -2013,7 +2025,7 @@ li{
 				<div class="grid-item1">9</div>
 			</div>
 			<hr>
-			<h3>grid-row-gap las columnas se separan 10px</h3>
+			<h3>grid-row-gap establece el espacio entre columnas, las columnas se separan 10px</h3>
 
 			<div class="grid-container2">
 				<div class="grid-item2">1</div>
@@ -2030,6 +2042,26 @@ li{
 				<div class="grid-item2">9</div>
 
 			</div>
+
+			<h3>Gap property</h3>
+			<p>Es un shorthand para las propiedades de row-gap y el column gap</p>
+
+			<div class="grid-container22">
+				<div class="grid-item22">1</div>
+				<div class="grid-item22">2</div>
+				<div class="grid-item22">3</div>
+				<div class="grid-item22">4</div>
+				<div class="grid-item22">5</div>
+				<div class="grid-item22">6</div>
+				<div class="grid-item22">7</div>
+				<div class="grid-item22">8</div>
+				<div class="grid-item22">9</div>
+				<div class="grid-item22">8</div>
+				<div class="grid-item22">9</div>
+				<div class="grid-item22">9</div>
+
+			</div>
+
 			<hr>
 			<ul style="font-size: 30px" style="margin-left: 20px ;list-style-type: circle;">
 				<li>grid-row-start(Grid-item)</li>
@@ -2040,6 +2072,12 @@ li{
 				<li>grid-column(Grid-item)</li>
 
 			</ul>
+
+			<img src="IMAGENES_SOLOLEARN_CSS/grid_line.PNG" alt="Grid line">
+			<p>
+				Las líneas entre columnas se denominan line-column.
+				Las líneas entre filas se denominan line-row.
+			</p>
 			<hr>
 			<div style="font-size: 21px;">
 				<h3>Vamos hacer que la primera celda ocupe mas espacio </h3>
@@ -2113,8 +2151,6 @@ li{
 					<div class="grid-item5">12</div>
 					<div class="grid-item5">13</div>
 				</div>
-
-
 			</div>
 			<hr>
 			<p style="color: red;font-size: 21px">utilizamos span para indicar las columnas y filas que vamos a ocupar
@@ -2160,6 +2196,41 @@ li{
 					<div class="grid-item7">13</div>
 				</div>
 			</div>
+			<hr>
+
+			<div>
+				<h2>grid-template-columns </h2>
+				<p>La propiedad grid-template-columns define la cantidad de columnas en su diseño de cuadrícula y puede definir el ancho de cada columna.</p>
+			</div>
+
+			<div class="grid-container_columns">
+				<div class="item1Columns">1</div>
+				<div class="item2Columns">2</div>
+				<div class="item3Columns">3</div>  
+				<div class="item4Columns">4</div>
+				<div class="item5Columns">5</div>
+				<div class="item6Columns">6</div>
+				<div class="item7Columns">7</div>
+				<div class="item8Columns">8</div>  
+			  </div>
+
+			<div>
+				<h2>The grid-template-rows Property</h2>
+				<p>
+					La propiedad grid-template-rows define la altura de cada fila.
+				</p>
+			</div>
+
+
+			<div class="grid-container_Rows">
+				<div>1</div>
+				<div>2</div>
+				<div>3</div>  
+				<div>4</div>
+				<div>5</div>
+				<div>6</div>  
+			</div>
+
 			<hr>
 			<div>
 				<h2 style="margin-top: 32px;" class="contact-form__grid-tit">Grid implicito y grid explicito </h2>
@@ -2337,7 +2408,7 @@ li{
 				</div>
 
 				<hr>
-				<h2><mark>VAMOS A HABLAR SOBRE MINMAX:</mark> UTILIZADO PARA DAR EL MINIMO Y EL MAXIMO DEL TAMAÑO DE LA
+				<h2><mark>MINMAX:</mark> UTILIZADO PARA DAR EL MINIMO Y EL MAXIMO DEL TAMAÑO DE LA
 					GRILLA </h2>
 				<p>podemos mezclarlo tambien con min-content</p>
 
@@ -2408,12 +2479,6 @@ li{
 				</div>
 
 				<hr>
-
-
-
-
-
-
 
 				<div>
 
@@ -2860,13 +2925,13 @@ li{
 
 				<hr>
 				<h3>PRACTICA:GALERIA </h3>
-				<a id="vinculogaleria" href="gallery.html" target="blank">CLICK PARA GALERIA</a>
+				<a id="vinculogaleria" href="Views/gallery.html" target="blank">CLICK PARA GALERIA</a>
 
 
 				<hr>
 
 				<h1 style="margin:10px 60px; ">GRID-AREA</h1>
-				<img src="area.png" width="300px" height="300px">
+				<img src="imagenes/area.PNG" width="300px" height="300px">
 				<h3>un area es un conjunto consecutivo de celdas <mark>mininmo tiene que tener dos celdas </mark></h3>
 
 
@@ -2879,7 +2944,7 @@ li{
 					<h3>las areas se dividen como si fueran nombres</h3>
 					<p>se crea una fila que tenga 3 columnas </p>
 
-					<img src="area2.jpeg" width="700px" height="500px">
+					<img src="imagenes/area2.jpeg" width="700px" height="500px">
 					<hr>
 					<div class="gridarea-container">
 						<div class="gridarea-item grid-header">
@@ -2888,14 +2953,8 @@ li{
 						<div class="gridarea-item grid-main">Main</div> <!--principal-->
 						<div class="gridarea-item grid-aside">Aside</div> <!--barra del lado-->
 						<div class="gridarea-item grid-footer">Footer</div> <!-- pie de pagina-->
-
 					</div>
 				</div>
-
-
-
-
-
 
 				<hr>
 				<h3>de esta manera podemos trabajar dinaminamente el contenido</h3>
@@ -2925,9 +2984,6 @@ li{
 
 				</div>
 			</div>
-
-
-
 			<hr>
 			<div>
 				<h3>NOMBRES A LAS LINEAS </h3>
@@ -2941,12 +2997,8 @@ li{
 					<div class="grid-item-linea">7</div>
 					<div class="grid-item-linea">8</div>
 					<div class="grid-item-linea">9</div>
-
 				</div>
 			</div>
-
-
-
 
 			<hr>
 			<div>
@@ -2965,7 +3017,6 @@ li{
 				</div>
 			</div>
 
-
 			<hr>
 			<div>
 				<h3>GRID-TEMPLATE</h3>
@@ -2981,11 +3032,8 @@ li{
 					<div class="grid-item-linea2">7</div>
 					<div class="grid-item-linea2">8</div>
 					<div class="grid-item-linea2">9</div>
-
 				</div>
 			</div>
-
-
 
 			<hr>
 			<div>
@@ -3026,8 +3074,8 @@ li{
 				</ul>
 				<hr>
 				<div>
-					<a class="RESPONSIVE-DESIGN-ENLACE" href="responsive1.html" target="blank">ENTRADA A PRIMERA
-						EXPLICACION</a>
+					<a class="RESPONSIVE-DESIGN-ENLACE" href="Views/responsive1.html" target="blank">ENTRADA A PRIMERA
+						EXPLICACIÓN</a>
 				</div>
 				<hr>
 
@@ -3038,15 +3086,23 @@ li{
 
 				<hr>
 
-
-
-
-
-
-
-
 				<h3>MOBILE FIRTS</h3>
-				<h3>MEDIA ES MUY IMPORTANTE</h3>
+				<h3>MEDIA QUERIES ES MUY IMPORTANTE</h3>
+				<p>La regla @media, introducida en CSS2, hizo posible definir diferentes reglas de estilo para
+					diferentes tipos de medios.</p>
+				<p>El uso de consultas de medios es una técnica popular para entregar una hoja de estilo personalizada a
+					computadoras de escritorio, portátiles, tabletas y teléfonos móviles (como teléfonos iPhone y
+					Android).</p>
+				<h2>Algunas propiedades de media query</h2>
+				<img src="IMAGENES_SOLOLEARN_CSS/mediaQueryscreen.PNG" alt="imagen de las propiedades de mediaquery">
+				<h2>Sintaxis media query</h2>
+				<img src="IMAGENES_SOLOLEARN_CSS/sintaxisMediaQuwry.PNG" alt="">
+				<p>El tipo de medio es opcional (si se omite, se establecerá en all). Sin embargo, si utiliza not o
+					only, también debe especificar un tipo de medio.
+					El resultado de la consulta es verdadero si el tipo de medio especificado coincide con el tipo de
+					dispositivo en el que se muestra el documento y todas las características de medios en la consulta
+					de medios son verdaderas. Cuando una consulta de medios es verdadera, se aplican la hoja de estilo o
+					las reglas de estilo correspondientes, siguiendo las reglas en cascada normales.</p>
 				<h4> <mark> @media screen and (min-width: 400px)</mark> es una pantalla y si la pantalla tiene un minimo
 					400px se ejecuta las tareas que se le dice </h4>
 				<h4>en este caso si esta por encima de los 400px lo pone del color que yo diga y si no , no sr ejecuta
@@ -3055,16 +3111,11 @@ li{
 				<h3> <mark>@media screen and (min-width: 400px) and (max-width: 650px)</mark> : tiene como minimo uno y
 					maximo otro </h3>
 				<p>en este caso entre 400px y 650px se cumple la condicion</p>
-
 				<hr>
-
-
 				<h3><mark>cuando falla una condicion dice que es falso y ya no se cumple la funcion</mark></h3>
 				<h2 style="color: darkblue">and: si se cumple las dos ,nos arranca la funcion pero si una es falsa y
 					otra verdadadera ya no se cumple y no arranca</h2>
-
 				<h1>PODEMOS CAMBIAR LAS PROPIEDADES DE LOS ELEMENTOS DE ACUERDO A LA RESOLUCION GRACIAS A ESTO </h1>
-
 			</div>
 
 
@@ -3072,706 +3123,670 @@ li{
 
 			<div>
 				<h3>Puede ver el style en el archivo llamado style2 y html llamado desingreponsive2.html</h3>
-				<a class="RESPONSIVE-DESIGN-ENLACE" href="designresponsive2.html" target="blank">ENTRADA A SEGUNDA
+				<a class="RESPONSIVE-DESIGN-ENLACE" href="Views/designresponsive2.html" target="blank">ENTRADA A SEGUNDA
 					EXPLICACION:MAS RESOLUCIONES</a>
 			</div>
 			<hr>
-
-
-
-			<hr>
-
 			<div>
 				<h2 style="color: blueviolet;text-align:center;">PEQUEÑA PRACTICA PAGINA RESPONSIVE </h2>
 				<h3>Puede ver el style en el archivo llamado stylepaginaresponsive y html llamado
 					paginadesignresponsive.html</h3>
-				<a class="RESPONSIVE-DESIGN-ENLACE" href="paginadesignresponsive.html" target="blank">ENTRADA A PRACTICA
+				<a class="RESPONSIVE-DESIGN-ENLACE" href="Views/paginadesignresponsive.html" target="blank">ENTRADA A PRACTICA
 					PAGINA RESPONSIVE con flex</a>
 				<p style="position: relative;top: 53px">vamos a hacer que se adapte a distintos dispositivos ,cuando
 					cambie de resolucion se ajuste </p>
 
-	<div>
-		<h2 style="color: blueviolet;text-align:center;">PEQUEÑA PRACTICA PAGINA RESPONSIVE </h2>
-		<h3>Puede ver el style en el archivo llamado stylepaginaresponsive y html llamado paginadesignresponsive.html</h3>
-		<a  class="RESPONSIVE-DESIGN-ENLACE" href="paginadesignresponsive.html" target="blank">ENTRADA A PRACTICA PAGINA RESPONSIVE con flex</a>
-		<p style="position: relative;top: 53px">vamos a hacer que se adapte a distintos dispositivos ,cuando cambie de resolucion se ajuste </p>
-		
+				<div>
+					<h2 style="color: blueviolet;text-align:center;">PEQUEÑA PRACTICA PAGINA RESPONSIVE </h2>
+					<h3>Puede ver el style en el archivo llamado stylepaginaresponsive y html llamado
+						paginadesignresponsive.html</h3>
+					<a class="RESPONSIVE-DESIGN-ENLACE" href="paginadesignresponsive.html" target="blank">ENTRADA A
+						PRACTICA PAGINA RESPONSIVE con flex</a>
+					<p style="position: relative;top: 53px">vamos a hacer que se adapte a distintos dispositivos ,cuando
+						cambie de resolucion se ajuste </p>
+				</div>
+				<hr>
 
-
+				<h3>Puede ver el style en el archivo llamado style2 y html llamado desingreponsive2.html</h3>
+				<a class="RESPONSIVE-DESIGN-ENLACE" href="Views/paginadesignresponsivegrid.html" target="blank">ENTRADA A PRACTICA PAGINA RESPONSIVE con grid</a>
+				<h3 style="position: relative;top: 43px"><mark> tambien a su vez podemos trabajar con grid para que se
+						ajuste bien ,podemos ver la grilla en el navagedor mediante inspeccionar </mark></h3>
 			</div>
 			<hr>
+			<div>
+				<h3 class="TITTRANSITION">TRANSITION</h3>
+				<h3>es una propiedad que prmite hacer transiciones dentro de elementos ,es el progreso de un cambio
+				</h3>
+				<h3>al menos necesita dos elementos</h3>
+				<ul style="margin: 10px 40px ; list-style-type: square;">
+					<li>transition-property: property/ ies -all - none</li>
+					<li>transition-duration:duration/s </li>
+
+					<li>transition-delay/s</li>
+					<li>transition-timing-function: linear /ease-in / ease-out / step-start/ step-end /
+						steps(int,start/end)
+						/ initial / inherit; </li>
+				</ul>
+				<hr>
+				<h3 style="background: lightblue">transition-property:background /(este es la propiedad que queremos
+					cambiar
+					) (preferible colocar background)</h3>
+				<h3 style="background: red">transition-duration: ;cuanto tiempo tarda en pasar de un valor a otro </h3>
+				<hr>
+				<div class="container-transition">
+					<div class="caja-transition"></div>
+				</div>
+
+				<hr>
+				<h3 style="color: green"> TRANSITION DELAY</h3>
+				<h3>es el tiempo que va a tardar el sistema para empezar la transicion y terminarla </h3>
+				<hr>
+				<div class="container-transition1">
+					<div class="caja-transition1"></div>
+				</div>
 
 
-			<h3>Puede ver el style en el archivo llamado style2 y html llamado desingreponsive2.html</h3>
-			<a class="RESPONSIVE-DESIGN-ENLACE" href="
-		paginadesignresponsivegrid.html" target="blank">ENTRADA A PRACTICA PAGINA RESPONSIVE con grid</a>
-			<h3 style="position: relative;top: 43px"><mark> tambien a su vez podemos trabajar con grid para que se
-					ajuste bien ,podemos ver la grilla en el navagedor mediante inspeccionar </mark></h3>
+				<hr>
+				<h3 style="color: green"> TRANSITION TIMING</h3>
+				<h3>Es la curva del tiempo en ele que se realiza la animacion, la transicion en funcion del tiempo , la
+					aceleracion , velocidad </h3>
+				<br>
+				<h3>inherit: hereda las propiedadades que se le de </h3>
+				<h3> <mark>cada propiedad tiene una velocidad distinta</mark></h3>
+				<br>
+				<h3> <mark> container-transition2:hover > .caja-transition2</mark>: le decimos quecuando ponga el mouse
+					en
+					el contendor me cambie el estilo de la caja, solo pasa con los hijos del contenedor y no con el
+					contenedor </h3>
+				<br>
+				<h3>todas llegan al final al mismo tiempo </h3>
+
+				<hr>
+				<div class="container-transition2">
+					<div class="caja-transition2"></div>
+					<div class="caja-transition2"></div>
+					<div class="caja-transition2"></div>
+					<div class="caja-transition2"></div>
+					<div class="caja-transition2"></div>
+				</div>
+
+				<div>
+					<h2>Multiple parametros para la propiedad de transition</h2>
+					<p>Adicionalmente es un shorhand de transition el ultimo valor es el delay </p>
+					<div class="elementoTransition">
+						texto con multiples valores
+					</div>
+
+				</div>
+
+				<h2>Bottom Tooltip w/ Top Arrow</h2>
+				<p>Un tooltip se utiliza a menudo para especificar información adicional sobre algo cuando el usuario
+					mueve el puntero del mouse sobre un elemento:</p>
+
+				<div class="tooltip">Hover over me
+					<span class="tooltiptext">Tooltip text</span>
+				</div>
+			</div>
+
+			<div>
+				<h2>Flip an image</h2>
+				<p>Puede invertir la posicion de la imagen</p>
+
+				<img class="imagenFlip" src="imagenes/lion.jpg" alt="">
+
+				<hr />
+				<h2>Image reflection</h2>
+				<p>La propiedad box-reflect se utiliza para crear un reflejo de imagen.
+					El valor de la propiedad box-reflect puede ser: below, above, left o right.</p>
+				<img class="imageReflection" src="/IMAGENES_SOLOLEARN_CSS/gato_2.jfif" alt="">
+			</div>
 
 
-		</div>
 
-		<hr>
 
-		<div>
-			<h3 class="TITTRANSITION">TRANSITION</h3>
-			<h3>es una propiedad que prmite hacer transiciones dentro de elementos ,es el progreso de un cambio </h3>
-			<h3>al menos necesita dos elementos</h3>
-			<ul style="margin: 10px 40px ; list-style-type: square;">
-				<li>transition-property: property/ ies -all - none</li>
-				<li>transition-duration:duration/s </li>
+			<hr>
+			<div>
+				<h3 id="TITANIMACIONES">ANIMACIONES </h3>
+				<h3>estas son parecidas a las transitions solo que requiere de la propiedad <mark>@keyframes</mark>
+				</h3>
+				<ul style="margin-left: 21px;list-style-type: square">
+					<li><mark>@keyframes</mark> en consiguiente de este la animacion que le quiere dar o el nombre
+						(<mark>@keyframes desplazarse</mark>) </li>
+					<li> <mark>from:</mark> son las propiedades de la caja cuando comienza</li>
+					<li> <mark>to</mark> son las propiedades de la caja cuando termina </li>
+					<li> <mark>animation-name</mark> (se lo damos a la caja que quiere aplicar animacion), y colocamos
+						el
+						nombre que le establecimos a keyframes </li>
+					<li> <mark>animation-duration:</mark> es el tiempo que se le da a la caja </li>
+				</ul>
+			</div>
+			<hr>
+			<div>
+				<div class="container-animation1">
+					<div class="caja-animation1"></div>
+				</div>
 
-				<li>transition-delay/s</li>
-				<li>transition-timing-function: linear /ease-in / ease-out / step-start/ step-end / steps(int,start/end)
-					/ initial / inherit; </li>
+
+
+				<hr>
+				<h3>TAMBIEN PODEMOS HACER ESTO CON PROCENTAJES </h3>
+				<p>en vez de from es 0</p>
+				<p>podemos agregar un 50%</p>
+				<p>en vez de to es un 100%</p>
+				<p> <mark>animation-timing-function: ease</mark> es igual a transition timing</p>
+				<hr>
+				<h3>ANIMATION-DURATION</h3>
+				<hr>
+				<div class="container-animation2">
+					<div class="box-animation2"></div>
+				</div>
+				<hr>
+
+
+				<h3> <mark>animation-iteration-count: permite ver cuantas veces se repite una animacion: podemos darle 2
+						o
+						infinite </mark> </h3>
+				<hr>
+
+				<div class="container-animation3">
+					<div class="box-animation3"></div>
+				</div>
+				<hr>
+
+
+				<hr>
+
+
+				<h3> <mark>animation-Direction:</mark> permite establecer la direccion donde empieza la animacion como
+					del
+					final para atras </h3>
+				<ul style="margin-left: 31px; list-style-type: circle ">
+					<li>tenemos a normal</li>
+					<li>tenemos a reverse</li>
+					<li> <mark>tenemos a alternative </mark> este va y vuelve a la misma direccion </li> <!--alterna-->
+					<li> <mark>tenemos a alternative-reverse</mark> este va y vuelve a la misma direccion pero empieza
+						desde
+						el final</li> <!--alterna-->
+				</ul>
+				<hr>
+				<h3>REVERSE</h3>
+				<hr>
+
+				<div class="container-animation4">
+					<div class="box-animation4"></div>
+				</div>
+				<hr>
+
+
+
+
+
+				<h3 style="color: green">alternative-reverse</h3>
+				<hr>
+
+				<div class="container-animation5">
+					<div class="box-animation5"></div>
+				</div>
+				<hr>
+
+
+				<h3 style="color: red">ALTERNATIVE </h3>
+				<hr>
+				<div class="container-animation6">
+					<div class="box-animation6"></div>
+				</div>
+				<hr>
+
+				<h3 style="color: blue">ANIMATION-FILL-MODE</h3>
+				<p>define como va a ser la propiedad final en la que va a quedar</p>
+
+				<ul style="margin-left: 31px; list-style-type: circle ">
+					<li>NONE</li>
+					<li>normal</li>
+					<li> <mark>backward</mark> el elemento obtendra los valores de estilo establecido por el primer
+						fotograma clave(segun la direccion) </li> <!--alterna-->
+					<li> <mark>forwards</mark></li> <!--alterna-->
+					<li>podemos utilizar both</li>
+				</ul>
+				<hr>
+				<h3>BACKWARDS</h3>
+				<hr>
+				<div class="container-animation7">
+					<div class="box-animation7"></div>
+				</div>
+				<hr>
+				<h3>FORDWARDS</h3>
+				<p>SE QUEDA EN AL ULTIMA PARADA O INSTANCIA QUE LE COLOCAMOS EN EL KEyframes</p>
+				<p>se queda en la ultima posicion en la que esta</p>
+				<hr>
+				<div class="container-animation8">
+					<div class="box-animation8"></div>
+				</div>
+				<hr>
+
+				<hr>
+				<h3>BOX</h3>
+				<p>en caso de darle un <mark>animation-delay</mark> la animacion arranca con la primera propiedad que le
+					dimo en keyframes </p>
+				<p>box y forwards es el mas utlizado </p>
+
+				<hr>
+				<div class="container-animation9">
+					<div class="box-animation9"></div>
+				</div>
+				<hr>
+
+
+				<hr>
+				<h3>BOTH</h3>
+				<p>UTILIZAMOS AMBAS AQUI</p>
+				<hr>
+				<div class="container-animation10">
+					<div class="box-animation10"></div>
+				</div>
+				<hr>
+			</div>
+
+			<div>
+				<h2>PROPIEDAD CUBIK BESIER</h2>
+				<h3>es una propiedad para trabajr entre animaciones y transiciones </h3>
+				<h3>es un valor del <mark>transition/animation-timing-function</mark></h3>
+				<ul>
+					<li>toda la animacion tiene una curva de tiempo/movimiento</li>
+					<li>con las curvas de besier podemos hacer que cambie el comportamiento de una animacion </li>
+				</ul>
+				<img src="imagenes/cubic-bester.jpeg" width="300px" height="400px" style="margin: 10px auto">
+				<br>
+				<img src="imagenes/bezier.png" width="500px" height="200px">
+				<h2>PROPIEDAD CUBIK BESIER</h2>
+				<p>animation-timing-function: cubic-bezier <mark>(0.04 ,1.08, 0.76, 1.11)</mark> </p>
+				<p>las de arriba son coordernadas como muestra la imagen</p>
+				<h3>podemos buscar en un generador de cubic-bezier</h3>
+				<h2>TIPOS </h2>
+				<ul style="margin-left : 20px; list-style-type: circle; ">
+					<li>ease</li>
+					<li>linear</li>
+					<li>ease-in</li>
+					<li>ease-out</li>
+					<li>ease-in-out</li>
+				</ul>
+
+				<hr>
+				<div class="container-cubic-basier">
+					<div class="box-cubic-basier"></div>
+				</div>
+			</div>
+
+			<hr>
+			<h2 id="TITTRANSFORM">TRANSFORM</h2>
+			<h3>Es una propiedad que nos permite trasnformar el objeto de varias maneras</h3>
+			<h3>estas reciben funciones </h3>
+			<ul style="margin-left: 32px; list-style-type: square; ">
+				<li>la primera forma de transformarlo es transladandolo de un lado a otro y de adentro hacia afuera
+				</li>
+				<li> <mark> segunda forma</mark> hacer que el elemento sea mas grande o mas pequeño </li>
+				<li>tercera:la tercera forma es deformar ellemnto girandolo en grados</li>
 			</ul>
 			<hr>
-			<h3 style="background: lightblue">transition-property:background /(este es la propiedad que queremos cambiar
-				) (preferible colocar background)</h3>
-			<h3 style="background: red">transition-duration: ;cuanto tiempo tarda en pasar de un valor a otro </h3>
-			<hr>
-			<div class="container-transition">
-				<div class="caja-transition"></div>
+			<h3 style="color: green">transform:tranlateX(50px) Y transform:tranlateY(50px)</h3>
+			<p>lo mueve en direccion x</p>
+			<h3>si le da un 100% lo mueve el tamño total del elemento</h3>
+			<div class="contenedor-transform">
+				<div class="box-transform"><b>HELLO THERE</b></div>
 			</div>
 
 			<hr>
-			<h3 style="color: green"> TRANSITION DELAY</h3>
-			<h3>es el tiempo que va a tardar el sistema para empezar la transicion y terminarla </h3>
-			<hr>
-			<div class="container-transition1">
-				<div class="caja-transition1"></div>
+			<h3 style="color: slateblue">transform:translate(ejex,ejey)</h3>
+
+			<p>el primer espacio es para eje x y el otro en ejey</p>
+			<h2>esta es la menor forma para animar </h2>
+			<h3>si le da un 100% lo mueve el tamño total del elemento</h3>
+			<h3>esta herrramienta es la mejor para hacer animaciones </h3>
+
+
+			<div class="contenedor-transform1">
+				<div class="box-transform1"><b>TRANSLATE</b></div>
 			</div>
-
-
 			<hr>
-			<h3 style="color: green"> TRANSITION TIMING</h3>
-			<h3>Es la curva del tiempo en ele que se realiza la animacion, la transicion en funcion del tiempo , la
-				aceleracion , velocidad </h3>
+			<h3 style="color: darkorange; border: 1px solid red">transform:scale(2)</h3>
 			<br>
-			<h3>inherit: hereda las propiedadades que se le de </h3>
-			<h3> <mark>cada propiedad tiene una velocidad distinta</mark></h3>
+			<hr>
+
+			<p> <mark> segunda forma</mark> hacer que el elemento sea mas grande o mas pequeño</p>
+			<h3>este es el shorthand de x y y tambien</h3>
+			<h3>si le agregamos un 2 es el doble de grande y si es tres el triple , tambien podemos agregar 1.5</h3>
+
+			<div class="contenedor-transform3">
+				<div class="box-transform3"><b>SCALE()</b></div>
+			</div>
+
+			<!--transform:scale(x,y)-->
+			<hr>
+			<h3 style="color: darkgreen;">transform:scaleY(2)</h3>
+			<h3 style="color: darkgreen;">transform:scaleX(2)</h3>
 			<br>
-			<h3> <mark> container-transition2:hover > .caja-transition2</mark>: le decimos quecuando ponga el mouse en
-				el contendor me cambie el estilo de la caja, solo pasa con los hijos del contenedor y no con el
-				contenedor </h3>
+
+			<h3>este es el shorthand de x y y tambien</h3>
+			<h3>si le agregamos un 2 es el doble de grande y si es tres el triple , tambien podemos agregar 1.5</h3>
+
+
+			<div class="contenedor-transform-y-x">
+				<div class="box-transform-y-x"><b>SCALE</b></div>
+			</div>
+
+			<!--transform:scale(y)-->
+			<hr>
+			<h3 style="color: darkgreen;">transform:scaleY(50%)</h3>
+
 			<br>
-			<h3>todas llegan al final al mismo tiempo </h3>
-
 			<hr>
-			<div class="container-transition2">
-				<div class="caja-transition2"></div>
-				<div class="caja-transition2"></div>
-				<div class="caja-transition2"></div>
-				<div class="caja-transition2"></div>
-				<div class="caja-transition2"></div>
-			</div>
-		</div>
 
-
-
-		<hr>
-		<div>
-			<h3 id="TITANIMACIONES">ANIMACIONES </h3>
-			<h3>estas son parecidas a las transitions solo que requiere de la propiedad <mark>@keyframes</mark> </h3>
-			<ul style="margin-left: 21px;list-style-type: square">
-				<li><mark>@keyframes</mark> en consiguiente de este la animacion que le quiere dar o el nombre
-					(<mark>@keyframes desplazarse</mark>) </li>
-				<li> <mark>from:</mark> son las propiedades de la caja cuando comienza</li>
-				<li> <mark>to</mark> son las propiedades de la caja cuando termina </li>
-				<li> <mark>animation-name</mark> (se lo damos a la caja que quiere aplicar animacion), y colocamos el
-					nombre que le establecimos a keyframes </li>
-				<li> <mark>animation-duration:</mark> es el tiempo que se le da a la caja </li>
-			</ul>
-		</div>
-		<hr>
-		<div>
-			<div class="container-animation1">
-				<div class="caja-animation1"></div>
+			<div class="contenedor-transform-y">
+				<div class="box-transform-y"><b>SCALE</b></div>
 			</div>
 
-
-
+			<!--transform:scale(x)-->
 			<hr>
-			<h3>TAMBIEN PODEMOS HACER ESTO CON PROCENTAJES </h3>
-			<p>en vez de from es 0</p>
-			<p>podemos agregar un 50%</p>
-			<p>en vez de to es un 100%</p>
-			<p> <mark>animation-timing-function: ease</mark> es igual a transition timing</p>
-			<hr>
-			<h3>ANIMATION-DURATION</h3>
-			<hr>
-			<div class="container-animation2">
-				<div class="box-animation2"></div>
-			</div>
-			<hr>
+			<h3 style="color: darkgreen;">transform:scaleX(90px)</h3>
 
-
-			<h3> <mark>animation-iteration-count: permite ver cuantas veces se repite una animacion: podemos darle 2 o
-					infinite </mark> </h3>
-			<hr>
-
-			<div class="container-animation3">
-				<div class="box-animation3"></div>
-			</div>
-			<hr>
-
-
-			<hr>
-
-
-			<h3> <mark>animation-Direction:</mark> permite establecer la direccion donde empieza la animacion como del
-				final para atras </h3>
-			<ul style="margin-left: 31px; list-style-type: circle ">
-				<li>tenemos a normal</li>
-				<li>tenemos a reverse</li>
-				<li> <mark>tenemos a alternative </mark> este va y vuelve a la misma direccion </li> <!--alterna-->
-				<li> <mark>tenemos a alternative-reverse</mark> este va y vuelve a la misma direccion pero empieza desde
-					el final</li> <!--alterna-->
-			</ul>
-			<hr>
-			<h3>REVERSE</h3>
-			<hr>
-
-			<div class="container-animation4">
-				<div class="box-animation4"></div>
-			</div>
-			<hr>
-
-
-
-
-
-			<h3 style="color: green">alternative-reverse</h3>
-			<hr>
-
-			<div class="container-animation5">
-				<div class="box-animation5"></div>
-			</div>
-			<hr>
-
-
-
-			<h3 style="color: red">ALTERNATIVE </h3>
-			<hr>
-
-			<div class="container-animation6">
-				<div class="box-animation6"></div>
-			</div>
-			<hr>
-
-
-
-
-
-			<h3 style="color: blue">ANIMATION-FILL-MODE</h3>
-			<p>define como va a ser la propiedad final en la que va a quedar</p>
-
-			<ul style="margin-left: 31px; list-style-type: circle ">
-				<li>NONE</li>
-				<li>normal</li>
-				<li> <mark>backward</mark> el elemento obtendra los valores de estilo establecido por el primer
-					fotograma clave(segun la direccion) </li> <!--alterna-->
-				<li> <mark>forwards</mark></li> <!--alterna-->
-				<li>podemos utilizar both</li>
-			</ul>
-			<hr>
-
-
-			<hr>
-			<h3>BACKWARDS</h3>
-			<hr>
-			<div class="container-animation7">
-				<div class="box-animation7"></div>
-			</div>
-			<hr>
-
-
-
-
-
-
-			<hr>
-			<h3>FORDWARDS</h3>
-			<p>SE QUEDA EN AL ULTIMA PARADA O INSTANCIA QUE LE COLOCAMOS EN EL KEyframes</p>
-			<p>se queda en la ultima posicion en la que esta</p>
-			<hr>
-			<div class="container-animation8">
-				<div class="box-animation8"></div>
-			</div>
-			<hr>
-
-
-
-			<hr>
-			<h3>BOX</h3>
-			<p>en caso de darle un <mark>animation-delay</mark> la animacion arranca con la primera propiedad que le
-				dimo en keyframes </p>
-			<p>box y forwards es el mas utlizado </p>
-
-			<hr>
-			<div class="container-animation9">
-				<div class="box-animation9"></div>
-			</div>
-			<hr>
-
-
-			<hr>
-			<h3>BOTH</h3>
-			<p>UTILIZAMOS AMBAS AQUI</p>
-
-			<hr>
-			<div class="container-animation10">
-				<div class="box-animation10"></div>
-			</div>
-			<hr>
-		</div>
-
-
-
-
-
-
-
-		<div>
-			<h2>PROPIEDAD CUBIK BESIER</h2>
-			<h3>es una propiedad para trabajr entre animaciones y transiciones </h3>
-			<h3>es un valor del <mark>transition/animation-timing-function</mark></h3>
-			<ul>
-				<li>toda la animacion tiene una curva de tiempo/movimiento</li>
-				<li>con las curvas de besier podemos hacer que cambie el comportamiento de una animacion </li>
-			</ul>
-			<img src="cubic-bester.jpeg" width="300px" height="400px" style="margin: 10px auto">
 			<br>
-			<img src="bezier.png" width="500px" height="200px">
-
-
-
-
-
-			<h2>PROPIEDAD CUBIK BESIER</h2>
-			<p>animation-timing-function: cubic-bezier <mark>(0.04 ,1.08, 0.76, 1.11)</mark> </p>
-			<p>las de arriba son coordernadas como muestra la imagen</p>
-			<h3>podemos buscar en un generador de cubic-bezier</h3>
-			<h2>TIPOS </h2>
-			<ul style="margin-left : 20px; list-style-type: circle; ">
-				<li>ease</li>
-				<li>linear</li>
-				<li>ease-in</li>
-				<li>ease-out</li>
-				<li>ease-in-out</li>
-			</ul>
-
-
-
-
-
-
-
 			<hr>
-			<div class="container-cubic-basier">
-				<div class="box-cubic-basier"></div>
+
+			<div class="contenedor-transform-x">
+				<div class="box-transform-x"><b>SCALE(x)</b></div>
 			</div>
-		</div>
 
-
-
-
-
-
-
-
-		<hr>
-		<h2 id="TITTRANSFORM">TRANSFORM</h2>
-		<h3>Es una propiedad que nos permite trasnformar el objeto de varias maneras</h3>
-		<h3>estas reciben funciones </h3>
-		<ul style="margin-left: 32px; list-style-type: square; ">
-			<li>la primera forma de transformarlo es transladandolo de un lado a otro y de adentro hacia afuera </li>
-			<li> <mark> segunda forma</mark> hacer que el elemento sea mas grande o mas pequeño </li>
-			<li>tercera:la tercera forma es deformar ellemnto girandolo en grados</li>
-		</ul>
-
-
-
-		<hr>
-		<h3 style="color: green">transform:tranlateX(50px) Y transform:tranlateY(50px)</h3>
-		<p>lo mueve en direccion x</p>
-		<h3>si le da un 100% lo mueve el tamño total del elemento</h3>
-
-
-
-		<div class="contenedor-transform">
-			<div class="box-transform"><b>HELLO THERE</b></div>
-		</div>
-
-
-
-
-
-		<hr>
-		<h3 style="color: slateblue">transform:translate(ejex,ejey)</h3>
-
-		<p>el primer espacio es para eje x y el otro en ejey</p>
-		<h2>esta es la menor forma para animar </h2>
-		<h3>si le da un 100% lo mueve el tamño total del elemento</h3>
-		<h3>esta herrramienta es la mejor para hacer animaciones </h3>
-
-
-		<div class="contenedor-transform1">
-			<div class="box-transform1"><b>TRANSLATE</b></div>
-		</div>
-
-
-
-
-
-
-
-
-
-		<hr>
-		<h3 style="color: darkorange; border: 1px solid red">transform:scale(2)</h3>
-		<br>
-		<hr>
-
-		<p> <mark> segunda forma</mark> hacer que el elemento sea mas grande o mas pequeño</p>
-		<h3>este es el shorthand de x y y tambien</h3>
-		<h3>si le agregamos un 2 es el doble de grande y si es tres el triple , tambien podemos agregar 1.5</h3>
-
-		<div class="contenedor-transform3">
-			<div class="box-transform3"><b>SCALE()</b></div>
-		</div>
-
-
-
-
-
-
-		<!--transform:scale(x,y)-->
-		<hr>
-		<h3 style="color: darkgreen;">transform:scaleY(2)</h3>
-		<h3 style="color: darkgreen;">transform:scaleX(2)</h3>
-		<br>
-
-		<h3>este es el shorthand de x y y tambien</h3>
-		<h3>si le agregamos un 2 es el doble de grande y si es tres el triple , tambien podemos agregar 1.5</h3>
-
-
-		<div class="contenedor-transform-y-x">
-			<div class="box-transform-y-x"><b>SCALE</b></div>
-		</div>
-
-
-
-
-
-
-
-		<!--transform:scale(y)-->
-		<hr>
-		<h3 style="color: darkgreen;">transform:scaleY(50%)</h3>
-
-		<br>
-		<hr>
-
-		<div class="contenedor-transform-y">
-			<div class="box-transform-y"><b>SCALE</b></div>
-		</div>
-
-
-
-
-
-		<!--transform:scale(x)-->
-		<hr>
-		<h3 style="color: darkgreen;">transform:scaleX(90px)</h3>
-
-		<br>
-		<hr>
-
-		<div class="contenedor-transform-x">
-			<div class="box-transform-x"><b>SCALE(x)</b></div>
-		</div>
-
-
-
-
-
-
-
-		<!--aplicacion con hover y shorhand-->
-		<hr>
-		<h3 style="color: darkred;">transform:scale(90px,90px)</h3>
-
-		<h3>aplicacion con hover</h3>
-		<h3>tambien podemos aplicar con translate</h3>
-		<h3> <mark> si queremos agregar un transform translate tambien tenemos que agregarlo al hover</mark></h3>
-		<br>
-		<hr>
-
-		<div class="contenedor-transform-h">
-			<div class="box-transform-h"><b>SCALE(x,y)</b></div>
-		</div>
-
-
-
-
-
-
-
-		<!--transform-skew(x)-->
-		<hr>
-		<h3 style="color: darkgreen;">transform:skew(90deg)</h3>
-		<h3>la tercera forma es deformar ellemnto girandolo en grados</h3>
-		<h3>podemos hacer que no se deforme la letra configurando el contenido de adentro en este caso de b </h3>
-
-		<br>
-		<hr>
-
-		<div class="contenedor-transform-skew">
-			<div class="box-transform-skew"><b>SKEW</b></div>
-		</div>
-
-
-
-
-
-
-		<!--transform-click-path()-->
-		<hr>
-		<h3 style="color: darkred;">transform:click-path(90deg)</h3>
-
-		<h3>la cuarta forma es hacer figuras</h3>
-		<h3>aqui podemos buscar un generador de formas en clickpath </h3>
-		<h3>tambien podemos buscar un generador de todo</h3>
-
-		<br>
-		<hr>
-
-		<div class="contenedor-transform-path">
-			<div class="box-transform-path"><b>SKEW</b></div>
-		</div>
-
-		<hr>
-		<div>
-			<h3 id="TITBACKGROUND">VAMOS A VER BACKGROUND</h3>
-			<P>MEJOR CURSO DE LA HISTORIA</P>
-			<h3 style="color: blueviolet">PROPIEDADES</h3>
-			<h3>BACKGROUND</h3>
-			<ul style="list-style-type: circle; margin-left: 20px;font-size: 18px" type="A">
-				<li>background-color: color</li>
-				<li>background-image:url()</li>
-				<li>background-size: x,y auto, cover, contain</li>
-				<li>background-position: left -top -bottom - right -center ++ left - top - bottom -right -center</li>
-				<li>background-attachment:scroll | fixed |inherit</li>
-				<li>background-clip :border-box | padding box | content-box</li>
-				<li>background-origin - origen del a foto (valores de arriba)</li>
-
-
-			</ul>
+			<!--aplicacion con hover y shorhand-->
 			<hr>
-			<h3>Background-image y background-size, url("/") tiene que colocar "" y al principio /</h3>
+			<h3 style="color: darkred;">transform:scale(90px,90px)</h3>
 
-			<div class="container-background-img">
+			<h3>aplicacion con hover</h3>
+			<h3>tambien podemos aplicar con translate</h3>
+			<h3> <mark> si queremos agregar un transform translate tambien tenemos que agregarlo al hover</mark></h3>
+			<br>
+			<hr>
+			<div class="contenedor-transform-h">
+				<div class="box-transform-h"><b>SCALE(x,y)</b></div>
+			</div>
 
+			<!--transform-skew(x)-->
+			<hr>
+			<h3 style="color: darkgreen;">transform:skew(90deg)</h3>
+			<h3>la tercera forma es deformar ellemnto girandolo en grados</h3>
+			<h3>podemos hacer que no se deforme la letra configurando el contenido de adentro en este caso de b </h3>
+
+			<br>
+			<hr>
+
+			<div class="contenedor-transform-skew">
+				<div class="box-transform-skew"><b>SKEW</b></div>
+			</div>
+
+			<!--transform-click-path()-->
+			<hr>
+			<h3 style="color: darkred;">transform:click-path(90deg)</h3>
+
+			<h3>la cuarta forma es hacer figuras</h3>
+			<h3>aqui podemos buscar un generador de formas en clickpath </h3>
+			<h3>tambien podemos buscar un generador de todo</h3>
+
+			<br>
+			<hr>
+
+			<div class="contenedor-transform-path">
+				<div class="box-transform-path"><b>SKEW</b></div>
 			</div>
 
 			<hr>
-			<h3>background-size : cover</h3>
-			<img src="IMAGENES_SOLOLEARN_CSS/background_size_concept.jpeg" class="imagenes-tuto" alt="">
-			<img src="IMAGENES_SOLOLEARN_CSS/background_size-graphics.jpeg" class="imagenes-tuto" alt="">
-
-			<p>este cubre todo el contenido de la caja se ajusta </p>
-			<ul>
-				<li> cover</li>
-				<li>contain</li>
-			</ul>
-
-			<div class="container-background-img1">
-
-			</div>
-
-			<div class="container-background-container">
-
-			</div>
+			<div>
+				<h3 id="TITBACKGROUND">VAMOS A VER BACKGROUND</h3>
+				<p>Podemos usar backround para definir el fondo de un elemento</p>
+				<h3 style="color: blueviolet">PROPIEDADES</h3>
+				<h3>BACKGROUND</h3>
+				<ul style="list-style-type: circle; margin-left: 20px;font-size: 18px" type="A">
+					<li>background-color: color</li>
+					<li>background-image:url()</li>
+					<li>background-size: x,y auto, cover, contain</li>
+					<li>background-position: left -top -bottom - right -center ++ left - top - bottom -right -center
+					</li>
+					<li>background-attachment:scroll | fixed |inherit</li>
+					<li>background-clip :border-box | padding box | content-box</li>
+					<li>background-origin - origen del a foto (valores de arriba)</li>
 
 
-			<hr>
-			<h3>background-repeat : repeat , no-repeat</h3>
-			<p>Hace que no se repita el contenido o se repita </p>
-			<p>Podemos colocar un background por defecto si la imagen no carga</p>
-			<img src="IMAGENES_SOLOLEARN_CSS/background_repeat-norepeat-graphics.jpeg" style="height:340px ;"
-				class="imagenes-tuto" alt="">
-			<img src="IMAGENES_SOLOLEARN_CSS/background_repeat-x_repeat-y.jpeg" class="imagenes-tuto" alt="">
-			<img src="IMAGENES_SOLOLEARN_CSS/background_repeat_all.jpeg" class="imagenes-tuto" alt="">
+				</ul>
+				<hr>
+				<h3>Background-image y background-size, url("/") tiene que colocar "" y al principio /</h3>
 
-			<div class="container-background-img2">
+				<div class="container-background-img">
 
-			</div>
+				</div>
 
+				<p>Podemos colocar dos fondos de imagen al mismo tiempo
+					Las diferentes imágenes de fondo están separadas por comas y las imágenes se apilan una encima de
+					otra, donde la primera imagen es la más cercana al espectador.</p>
+				<div class="background_image_double">
 
-			<hr>
-			<h3>BACKGROUND-CLIP</h3>
-			<ul type="A" style="margin-left: 21px;">
-				<li>border-box</li>
-				<li>padding-box</li>
-				<li>content-box</li>
+				</div>
 
-			</ul>
-			<p>DESDE DONDE VA A MOSTRAR LA IMAGEN</p>
-			<p><mark>ESTE RECORTA LA IMAGEN</mark></p>
+				<hr>
+				<h3>background-size : cover</h3>
+				<img src="IMAGENES_SOLOLEARN_CSS/background_size_concept.jpeg" class="imagenes-tuto" alt="">
+				<img src="IMAGENES_SOLOLEARN_CSS/background_size-graphics.jpeg" class="imagenes-tuto" alt="">
 
-			<div class="container-background-img-clip">
+				<p>este cubre todo el contenido de la caja se ajusta </p>
+				<ul>
+					<li> cover</li>
+					<li>contain</li>
+				</ul>
 
-			</div>
+				<div class="container-background-img1">
 
+				</div>
 
-			<hr>
-			<h3>BACKGROUND-CLIP:border-box</h3>
-			<div class="container-background-img-clip-border">
+				<div class="container-background-container">
 
-			</div>
+				</div>
 
 
-			<hr>
-			<h3>BACKGROUND-CLIP:padding-box</h3>
-			<div class="container-background-img-clip-padding">
+				<hr>
+				<h3>background-repeat : repeat , no-repeat</h3>
+				<p>Hace que no se repita el contenido o se repita </p>
+				<p>Podemos colocar un background por defecto si la imagen no carga</p>
+				<img src="IMAGENES_SOLOLEARN_CSS/background_repeat-norepeat-graphics.jpeg" style="height:340px ;"
+					class="imagenes-tuto" alt="">
+				<img src="IMAGENES_SOLOLEARN_CSS/background_repeat-x_repeat-y.jpeg" class="imagenes-tuto" alt="">
+				<img src="IMAGENES_SOLOLEARN_CSS/background_repeat_all.jpeg" class="imagenes-tuto" alt="">
 
-			</div>
+				<div class="container-background-img2">
 
-
-			<hr>
-			<h3>BACKGROUND-CLIP:content-box</h3>
-			<div class="container-background-img-clip-content">
-
-			</div>
-
-			<hr>
-			<h3>BACKGROUND-ORIGIN</h3>
-			<p><mark>TIENE LAS MISMAS PROPIEDADES ANTERIORES PERO</mark></p>
-			<p>la imagen no se recorta sino se ajusta</p>
-			<p>border: empieza desdes la punta hasta la otra punta del borde</p>
-			<div class="container-background-img-origin">
-
-			</div>
-
-			<hr>
-			<h3>BACKGROUND-ORIGIN:BORDER-BOX</h3>
-			<div class="container-background-img-origin-box">
-
-			</div>
-
-			<hr>
-			<h3>BACKGROUND-ORIGIN:padding-box</h3>
-			<div class="container-background-img-origin-padding">
-
-			</div>
+				</div>
 
 
+				<hr>
+				<h3>BACKGROUND-CLIP</h3>
+				<ul type="A" style="margin-left: 21px;">
+					<li>border-box</li>
+					<li>padding-box</li>
+					<li>content-box</li>
 
-			<hr>
-			<h3>BACKGROUND-ORIGIN:content-box</h3>
-			<div class="container-background-img-origin-content">
+				</ul>
+				<p>DESDE DONDE VA A MOSTRAR LA IMAGEN</p>
+				<p><mark>ESTE RECORTA LA IMAGEN</mark></p>
 
-			</div>
+				<div class="container-background-img-clip">
 
-			<hr>
-			<h3 style="color: green">BACKGROUND-POSITION</h3>
-			<H3>background-position: left -top -bottom - right -center ++ left - top - bottom -right -center</H3>
-			<p><mark>background-position:(x,y)</mark></p>
-			<p>lleva a la imagen a diferentes direcciones</p>
-			<img src="IMAGENES_SOLOLEARN_CSS/background_position_graphic.jpeg" class="imagenes-tuto"
-				style="height: 150px;" alt="">
-			<img src="IMAGENES_SOLOLEARN_CSS/background_position_numeric_values.jpeg" class="imagenes-tuto"
-				style="height: 300px;" alt="">
-			<img src="IMAGENES_SOLOLEARN_CSS/background-position-values-graphics.jpeg" class="imagenes-tuto" alt="">
+				</div>
 
 
-			<div class="container-background-img-position">
+				<hr>
+				<h3>BACKGROUND-CLIP:border-box</h3>
+				<div class="container-background-img-clip-border">
 
-			</div>
+				</div>
+				<h3>BACKGROUND-CLIP:padding-box</h3>
+				<div class="container-background-img-clip-padding">
+
+				</div>
 
 
-			<hr>
-			<h3 style="color: red
+				<hr>
+				<h3>BACKGROUND-CLIP:content-box</h3>
+				<div class="container-background-img-clip-content">
+
+				</div>
+
+				<hr>
+				<h3>BACKGROUND-ORIGIN</h3>
+				<p><mark>TIENE LAS MISMAS PROPIEDADES ANTERIORES PERO</mark></p>
+				<p>la imagen no se recorta sino se ajusta</p>
+				<p>border: empieza desdes la punta hasta la otra punta del borde</p>
+				<div class="container-background-img-origin">
+
+				</div>
+
+				<hr>
+				<h3>BACKGROUND-ORIGIN:BORDER-BOX</h3>
+				<div class="container-background-img-origin-box">
+
+				</div>
+
+				<hr>
+				<h3>BACKGROUND-ORIGIN:padding-box</h3>
+				<div class="container-background-img-origin-padding">
+
+				</div>
+
+
+
+				<hr>
+				<h3>BACKGROUND-ORIGIN:content-box</h3>
+				<div class="container-background-img-origin-content">
+
+				</div>
+
+				<hr>
+				<h3 style="color: green">BACKGROUND-POSITION</h3>
+				<H3>background-position: left -top -bottom - right -center ++ left - top - bottom -right -center</H3>
+				<p><mark>background-position:(x,y)</mark></p>
+				<p>lleva a la imagen a diferentes direcciones</p>
+				<img src="IMAGENES_SOLOLEARN_CSS/background_position_graphic.jpeg" class="imagenes-tuto"
+					style="height: 150px;" alt="">
+				<img src="IMAGENES_SOLOLEARN_CSS/background_position_numeric_values.jpeg" class="imagenes-tuto"
+					style="height: 300px;" alt="">
+				<img src="IMAGENES_SOLOLEARN_CSS/background-position-values-graphics.jpeg" class="imagenes-tuto" alt="">
+
+
+				<div class="container-background-img-position">
+
+				</div>
+
+
+				<hr>
+				<h3 style="color: red
 ">BACKGROUND-attachment:fixed</h3>
-			<h3>este hace que se incruste o tome como referencia el viewport</h3>
-			<h3><mark>scroll: toma como referencia el contenedor y es scroll</mark></h3>
-			<div class="container-background-img-attachment">
+				<h3>este hace que se incruste o tome como referencia el viewport</h3>
+				<h3><mark>scroll: toma como referencia el contenedor y es scroll</mark></h3>
+				<div class="container-background-img-attachment">
 
+				</div>
+
+				<h2>Background Shorthand</h2>
+				<img src="IMAGENES_SOLOLEARN_CSS/bakckground_shorthand.PNG" alt="shorthand background">
+				<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Nobis temporibus voluptatem repudiandae
+					beatae
+					exercitationem placeat minus magnam necessitatibus rem eius ex, sed sapiente porro repellendus qui
+					expedita commodi totam iste?
+					Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto mollitia corporis voluptates
+					obcaecati tenetur nam facilis aperiam doloribus reprehenderit illum dolor nostrum, quaerat molestias
+					repellendus velit harum ullam doloremque? At.
+				</p>
+				<hr>
+				<h2>Simplificar codigo</h2>
+				<p>Podemos simplificar todas las propiedades anteriores</p>
+				<p>color url repeat position</p>
+				<div class="simplificar-background">
+
+				</div>
 			</div>
-			
-<h2>Background Shorthand</h2>
-<img src="IMAGENES_SOLOLEARN_CSS/bakckground_shorthand.PNG" alt="shorthand background">
-<p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Nobis temporibus voluptatem repudiandae beatae
-				exercitationem placeat minus magnam necessitatibus rem eius ex, sed sapiente porro repellendus qui
-				expedita commodi totam iste?
-				Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto mollitia corporis voluptates
-				obcaecati tenetur nam facilis aperiam doloribus reprehenderit illum dolor nostrum, quaerat molestias
-				repellendus velit harum ullam doloremque? At.
-			</p>
-			<hr>
-			<h2>Simplificar codigo</h2>
-			<p>Podemos simplificar todas las propiedades anteriores</p>
-			<p>color url repeat position</p>
-			<div class="simplificar-background">
 
+			<hr>
+			<div>
+				<h2>Variables</h2>
+				<h3>una variable es un espacio que se almacena en memoria</h3>
+				<p>podemos utlizar esos valores en cualquier parte de la pagina</p>
+				<ol>
+					<li>VARIBLE GLOBAL:SE PUEDE UTLIZAR DESDE CUALQUIER ELEMENTO</li>
+					<li>VARIABLE LOCAL </li>
+				</ol>
+
+				<h3>Contadores</h3>
+				<p>
+					Los contadores CSS son "variables" que mantiene CSS y cuyos valores se pueden incrementar mediante
+					reglas CSS (para hacer un seguimiento de cuántas veces se utilizan). Los contadores permiten ajustar
+					la apariencia del contenido en función de su ubicación en el documento. Para utilizar las variables
+					necesitamos las siguientes propiedades
+				</p>
+				<br>
+				<ol>
+					<li><b>counter-reset-</b> Crea o resetea un contador</li>
+					<li><b>counter-increment</b> Incrementa un valor de un contador</li>
+					<li><b>Content</b> Inserta contenido general</li>
+					<li><b>counter</b>agrega el valor de un contador de un elemento</li>
+				</ol>
+				<br />
+
+				<H2>Pasos para usar Counter css</H2>
+				<p>Se tiene que utilizar counter-reset en el contenedor</p>
+				<p>Ejemplo</p>
+				<div class="contenedorContador">
+					<strong>Contenido con contador</strong>
+					<h3>
+						subsección
+					</h3>
+				</div>
+
+
+				<hr>
+				<div class="container-variable1"></div>
+				<div class="container-variable2"></div>
 			</div>
-		</div>
 
-		<hr>
-		<div>
-			<h2>VARIABLES</h2>
-			<h3>una variable es un espacio que se almacena en memoria</h3>
-			<p>podemos utlizar esos valores en cualquier parte de la pagina</p>
-			<ol>
-				<li>VARIBLE GLOBAL:SE PUEDE UTLIZAR DESDE CUALQUIER ELEMENTO</li>
-				<li>VARIABLE LOCAL </li>
-			</ol>
+
 			<hr>
-			<div class="container-variable1"></div>
-			<div class="container-variable2"></div>
+			<div id="NEWBUTTON">
+				<h2>VAMOS A TRABAJAR CON FILTER</h2>
+				<h3>esta es una manera para darle filtros</h3>
+				<ul style="list-style-type: square; ">
+					<li>none</li>
+					<li>blur(px)</li>
+					<li>brightness(0-1)</li>
+					<li>contrast(number or %)</li>
+					<li>drop-shadow(medidas)</li>
+					<li>grayscale(%)</li>
+					<li>hue-rotate(deg)</li>
+					<li>invert(%)</li>
+					<li>opacity(%)</li>
+					<li>saturate(%)</li>
+					<li>sepia( %)</li>
+					<li>url("filters.svg#filter-id")</li>
+				</ul>
+				<hr>
 
-		</div>
-
-
-		<hr>
-		<div id="NEWBUTTON">
-			<h2>VAMOS A TRABAJAR CON FILTER</h2>
-			<h3>esta es una manera para darle filtros</h3>
-			<ul style="list-style-type: square; ">
-				<li>none</li>
-				<li>blur(px)</li>
-				<li>brightness(0-1)</li>
-				<li>contrast(number or %)</li>
-				<li>drop-shadow(medidas)</li>
-				<li>grayscale(%)</li>
-				<li>hue-rotate(deg)</li>
-				<li>invert(%)</li>
-				<li>opacity(%)</li>
-				<li>saturate(%)</li>
-				<li>sepia( %)</li>
-				<li>url("filters.svg#filter-id")</li>
-			</ul>
-			<hr>
-
-
-
-
-			<h2>FILTER:BLUR()</h2>
-			<h3>esta propiedad desenfoca la imagen</h3>
-			<div class="container-filter-blur">
-				<img src="buck.jpg">
+				<h2>FILTER:BLUR()</h2>
+				<h3>esta propiedad desenfoca la imagen</h3>
+				<div class="container-filter-blur">
+					<img src="imagenes/buck.jpg">
+				</div>
 			</div>
-		</div>
 
-
-		<hr>
-		<h2>FILTER:BRIGTHNESS()</h2>
-		<h3>esta propiedad le agrega o quita brillo a la imagen</h3>
-		<p>esta propiedad va de 0-1 , 1-10</p>
-		<div class="container-filter-brightness">
-			<img src="buck.jpg">
-		</div>
+			<hr>
+			<h2>FILTER:BRIGTHNESS()</h2>
+			<h3>esta propiedad le agrega o quita brillo a la imagen</h3>
+			<p>esta propiedad va de 0-1 , 1-10</p>
+			<div class="container-filter-brightness">
+				<img src="imagenes/buck.jpg">
+			</div>
 		</div>
 
 
@@ -3780,11 +3795,9 @@ li{
 		<h3>esta propiedad le agrega o quita contraste a la imagen</h3>
 		<p>esta propiedad va de 0-10</p>
 		<div class="container-filter-contrast">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 		</div>
-
-
 
 		<hr>
 		<h2>FILTER:DROP-SHADOW()</h2>
@@ -3792,17 +3805,14 @@ li{
 				box shadow</mark></h3>
 		<p>esta propiedad es como box-shadow(1px 1px 30px 10px #fff)</p>
 		<div class="container-filter-shadow">
-			<img src="ele.png">
+			<img src="imagenes/ele.png">
 		</div>
-
-
-
 
 		<hr>
 		<h2>FILTER:GRAY-SCALE()</h2>
 		<h3><mark>esta propiedad le da una escala de grises a un elemento </mark></h3>
 		<div class="container-filter-gray">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 
 
@@ -3811,7 +3821,7 @@ li{
 		<h3><mark>esta propiedad rota la gama de colores </mark></h3>
 		<h3>esto se maneja con grados (deg)</h3>
 		<div class="container-filter-hue">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 
 
@@ -3819,7 +3829,7 @@ li{
 		<h2>FILTER:INVERT()</h2>
 		<h3><mark>esta propiedad invierte los colores </mark></h3>
 		<div class="container-filter-invert">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 
 
@@ -3827,7 +3837,7 @@ li{
 		<h2>FILTER:OPACITY()</h2>
 		<h3><mark>esta propiedad opaca la imagen </mark></h3>
 		<div class="container-filter-opacity">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 
 
@@ -3835,7 +3845,7 @@ li{
 		<h2>FILTER:SATURATE()</h2>
 		<h3><mark>esta propiedad satura la imagen los colores se llevan al punto mas alto </mark></h3>
 		<div class="container-filter-saturate">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 
 
@@ -3844,7 +3854,7 @@ li{
 		<h2>FILTER:SEPIA()</h2>
 		<h3><mark>esta propiedad lo convierte en sepia </mark></h3>
 		<div class="container-filter-sepia">
-			<img src="buck.jpg">
+			<img src="imagenes/buck.jpg">
 		</div>
 
 
@@ -3874,8 +3884,6 @@ li{
 
 		<hr>
 
-
-
 		<div class="container-direction">
 			Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto ipsam officia magni molestias impedit
 			nostrum officiis, ex laudantium eos laborum voluptatum sed excepturi voluptas voluptates. Laudantium
@@ -3887,47 +3895,38 @@ li{
 			<h2>LETTER SPACING</h2>
 			<p>esta es la separacion de letras</p>
 			<div class="container-space">HOLA COMO ESTAS</div>
-</div>
+		</div>
 		<hr>
-<div>
-	<h2>Line Height</h2>
-	<p>The line-height property is used to specify the space between lines:</p>
-	<img src="IMAGENES_SOLOLEARN_CSS/line_height.PNG" alt="">
-</div>
+		<div>
+			<h2>Line Height</h2>
+			<p>The line-height property is used to specify the space between lines:</p>
+			<img src="IMAGENES_SOLOLEARN_CSS/line_height.PNG" alt="">
+		</div>
 
 		<hr>
 		<div>
-	<h2>White-Space</h2>
-	<p>The white-space property specifies how white-space inside an element is handled.
-		This example demonstrates how to disable text wrapping inside an element:
-	</p>
+			<h2>White-Space</h2>
+			<p>The white-space property specifies how white-space inside an element is handled.
+				This example demonstrates how to disable text wrapping inside an element:
+			</p>
 
-	<img src="IMAGENES_SOLOLEARN_CSS/white_space.PNG" alt="">
+			<img src="IMAGENES_SOLOLEARN_CSS/white_space.PNG" alt="">
 
-	<p style="white-space: nowrap;">
-Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse, fuga, excepturi consequatur modi corporis voluptatibus praesentium velit rem necessitatibus obcaecati quam officia, commodi debitis maiores tempora adipisci.	
-	</p>
-</div>
-<hr>
+			<p style="white-space: nowrap;">
+				Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse, fuga, excepturi
+				consequatur modi corporis voluptatibus praesentium velit rem necessitatibus obcaecati quam officia,
+				commodi debitis maiores tempora adipisci.
+			</p>
+		</div>
+		<hr>
 
-
-<hr>
-<div>	
-</div>
-<hr>
-
-
-
-<div>
+		<div>
 			<h2>scroll-behavior</h2>
 			<p>contorla el movimiento del scroll cuando se le da una direccion <mark>se lo damos al body</mark> </p>
 			<div class="container-scroll">
 				<a href="#NEWBUTTON">EJEMPLO</a>
 			</div>
-
-
 		</div>
-
 		<hr>
 		<div>
 			<h2>USER-SELECT</h2>
@@ -3949,14 +3948,14 @@ Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse
 					boostrap</a> </p>
 			<p>Utilizaremos un link de tipo CDN, es un link publico </p>
 			<p>Necesitaremos de un link o podemos importar en un archivo de css</p>
-			<a href="iconos.html">Ejemplo iconos de boostrap aqui</a>
+			<a href="Views/iconos.html">Ejemplo iconos de boostrap aqui</a>
 			<h2>Conceptos de iconos de boostrap</h2>
 			<p> la etiqueta de i es de icon y class="bi" significa boostrap icon </p>
 
 			<h2>Iconos de google</h2>
 			<p>los iconos de google son personalizables y google tiene su propia documentacion <a
 					href="https://fonts.google.com/icons">Iconos de google</a> </p>
-			<a href="iconos_google.html">Ejemplo de iconos de google</a>
+			<a href="Views/iconos_google.html">Ejemplo de iconos de google</a>
 
 			<h2>Otro tipo de paginas para iconos</h2>
 			<p>Podemos utilizar ionic o fontawesome para agregar iconos a tus paginas </p>
@@ -3976,8 +3975,36 @@ Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse
 		<p>Parte inferior hacia la derecha = <b>background: linear-gradient(to bottom right, #f72585, #3a0ca3)</b></p>
 		<p>Pasar valor de grados = background: linear-gradient(145deg, #f72585, #3a0ca3);</p>
 		<p>Fondos radiales = <b>background: radial-gradient(circle, #0d47a1, #a2a5f5);</b></p>
-		<p>Ingresa al siguiente link donde se aplica el gradient <a href="gradiante.html">=>aqui</a> </p>
+		<p>Ingresa al siguiente link donde se aplica el gradient <a href="Views/gradiante.html">=>aqui</a> </p>
 
+		<hr>
+		<h2>Multicolor Gradiante</h2>
+		<p>Podemos agregar un gradiante multicolor con la siguiente sintaxis</p>
+		<p>
+			#grad {
+			background-image: linear-gradient(red, yellow, green);
+			}
+		</p>
+
+		<div class="background_gradiant">
+			<b>Gradiante multicolor</b>
+		</div>
+
+		<h2>Transparency gradient</h2>
+		<p>Los degradados CSS también admiten transparencia, que puede utilizarse para crear efectos de desvanecimiento.
+		</p>
+		<div class="gradiante_Transparencia">
+			Transparencia
+		</div>
+
+		<h2>Radial gradient</h2>
+		<p>A radial gradient is defined by its center.
+
+			To create a radial gradient you must also define at least two color stops.</p>
+
+		<div class="radial_gradiente_color">
+			radial gradient
+		</div>
 		<hr />
 		<div class="SombrasEnCss">
 			<h2 class="tit-Sombras">Sombras en Css</h2>
@@ -3996,52 +4023,310 @@ Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse
 			</div>
 			<h3>Puedes buscar paginas para generar sombras de texto en linea = text-shadow generator</h3>
 
+			<h1>Agregar mas efectos de sombra</h1>
+			<p>Para agregar más de una sombra al texto, puede agregar una lista de sombras separadas por comas.
+
+				El siguiente ejemplo muestra una sombra con un brillo de neón rojo y azul:</p>
+
+			<b class="texto_doble_sombra">
+				Texto con doble sombre
+			</b>
+
+			<h2>Parametro de inset</h2>
+			<p>El parámetro inset cambia la sombra de una sombra exterior (inicio) a una sombra interior.</p>
+
+			<div class="sombras_inset">
+				Sombra que se esparce de afuera hacia adentro
+			</div>
+
+
+			<h2>Multiple shadows</h2>
+			<p>Un elemento también puede tener múltiples sombras:</p>
+
+			<div class="contenedorMultiplesSombras">
+				contenedor con multiples sombras
+			</div>
 		</div>
 
+		<hr>
+		<div>
+			<h2>CSS Text Overflow</h2>
+			<p>
+				La propiedad CSS text-overflow especifica cómo debe señalarse al usuario el contenido desbordado que no
+				se muestra.
+			</p>
+
+			<h3>Text-overflow: clip</h3>
+			<p class="test1">This is some long text that will not fit in the box</p>
+			<h3>Text-overflow: ellipse</h3>
+			<p class="test2">This is some long text that will not fit in the box</p>
+
+			<h3>Css word wrap</h3>
+			<p>La propiedad CSS word-wrap permite que las palabras largas se puedan dividir y ajustar a la siguiente
+				línea.</p>
+			<p>Si una palabra es muy larga para ajustarse dentro del contenido esta se expande afuera</p>
+
+			<p class="test_word_wrap">
+				This paragraph contains a very long word: thisisaveryveryveryveryveryverylongword. The long word will
+				break and wrap to the next line.
+			</p>
+
+			<h2>Css word breaking</h2>
+			<p>La propiedad word-break de CSS especifica reglas de salto de línea.</p>
+
+			<p class="testbreak1">This paragraph contains some text. This line will-break-at-hyphens.
+
+			</p>
+			<p class="testbreak2">This paragraph contains some text. The lines will break at any character.
+
+			</p>
+
+			<hr>
+			<h2>CSS Writing Mode
+			</h2>
+			<p>La propiedad writing-mode de CSS especifica si las líneas de texto se disponen horizontal o
+				verticalmente.</p>
+
+			<p class="writing-modeProper">
+				Some text with a span element with a vertical-rl writing-mode.
+			</p>
+		</div>
 		<hr>
 		<div>
 			<h2>White-Space</h2>
 			<p>The white-space property specifies how white-space inside an element is handled.
 				This example demonstrates how to disable text wrapping inside an element:
 			</p>
-		
+
 			<img src="IMAGENES_SOLOLEARN_CSS/white_space.PNG" alt="">
-		
+
 			<p style="white-space: nowrap;">
-		Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse, fuga, excepturi consequatur modi corporis voluptatibus praesentium velit rem necessitatibus obcaecati quam officia, commodi debitis maiores tempora adipisci.	
+				Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa voluptate ut esse, fuga, excepturi
+				consequatur modi corporis voluptatibus praesentium velit rem necessitatibus obcaecati quam officia,
+				commodi debitis maiores tempora adipisci.
 			</p>
 		</div>
 		<hr>
-		
-		
-		<hr>
-		<div>	
-		</div>
-		<hr>
+
 		<div>
 			<h2>Line Height</h2>
 			<p>The line-height property is used to specify the space between lines:</p>
 			<img src="IMAGENES_SOLOLEARN_CSS/line_height.PNG" alt="">
 		</div>
-		
+
 		<hr>
 
 
-		<div class="container-direction" >
-			Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto ipsam officia magni molestias impedit nostrum officiis, ex laudantium eos laborum voluptatum sed excepturi voluptas voluptates. Laudantium obcaecati, pariatur quaerat accusamus kevin.
+		<div class="container-direction">
+			Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto ipsam officia magni molestias impedit
+			nostrum officiis, ex laudantium eos laborum voluptatum sed excepturi voluptas voluptates. Laudantium
+			obcaecati, pariatur quaerat accusamus kevin.
 		</div>
-		
+
 		<hr>
 		<div>
 			<h2>LETTER SPACING</h2>
 			<p>esta es la separacion de letras</p>
-			<div class="container-space"  >HOLA COMO ESTAS</div>
+			<div class="container-space">HOLA COMO ESTAS</div>
 		</div>
-		
+		<hr>
+
+		<div>
+			<h2>Css Maths</h2>
+			<p>
+				Las funciones de matemáticas de CSS permiten utilizar expresiones matemáticas como valores de
+				propiedades. Aquí explicaremos las funciones calc(), max() y min().
+			</p>
+			<p>
+				La función calc() realiza un cálculo que se utilizará como valor de la propiedad. La sintaxis seriá la
+				siguiente: <b>calc(expresion)</b>
+			</p>
+			<p>Usamos calc para calcular el total del width de un contenedor</p>
+			<div class="div_1">
+				<b>Algo de texto </b>
+			</div>
+
+			<hr>
+			<h2>Funcion max()</h2>
+			<p>La función max() utiliza el valor más grande, de una lista de valores separados por comas, como valor de
+				la propiedad.</p>
+			<strong>Utilice max() para establecer el ancho de #div1 en el valor que sea más grande, 50% o
+				300px:</strong>
+
+			<div class="div_2">
+				<b>Nuevo div con max()</b>
+			</div>
+
+			<h2>funcion min()</h2>
+			<p>La función min() utiliza el valor más pequeño, de una lista de valores separados por comas, como valor de
+				la propiedad.</p>
+			<p>Use min() to set the width of #div1 to whichever value is smallest, 50% or 300px:</p>
+
+			<div class="div_3">
+				<b>Div usando min()</b>
+			</div>
+		</div>
+
+		<hr>
+		<div>
+			<h2>Border Image</h2>
+			<p>La propiedad CSS border-image le permite especificar una imagen que se utilizará en lugar del borde
+				normal alrededor de un elemento.</p>
+			<p>la propiedad contiene tres partes:</p>
+			<ul>
+				<li>la imagen para usar como border</li>
+				<li>el lugar donde rebanar la imagen</li>
+				<li>Definir si las seccciones de en medio deberian estar repetidas o estiradas</li>
+			</ul>
+
+			<p>
+				La propiedad border-image toma la imagen y la divide en nueve secciones, como un tablero de tres en
+				raya. Luego, coloca las esquinas en las esquinas y las secciones del medio se repiten o se estiran según
+				lo especifique.
+				<b>Nota: Para que border-image funcione, el elemento también necesita que la propiedad border esté
+					configurada.</b>
+			</p>
 
 
+			<p class="border_imagen">Border image</p>
 
+			<p>Aquí, las secciones centrales de la imagen se estiran para crear el borde:</p>
+			<p class="border_stretch">borde estirado con imagen</p>
+			<p><strong>Tip: The border-image property is actually a shorthand property for the border-image-source,
+					border-image-slice, border-image-width, border-image-outset and border-image-repeat
+					properties.</strong></p>
+		</div>
 
+		<div>
+			<h2>The currentcolor Keyword</h2>
+			<p>La palabra clave currentcolor es como una variable que contiene el valor actual de la propiedad de color
+				de un elemento.
+
+				Esta palabra clave puede ser útil si desea que un color específico sea consistente en un elemento o una
+				página.</p>
+
+			<h2>The inherit Keyword</h2>
+			<p>La palabra clave "inherit especifica que una propiedad debe heredar su valor de su elemento padre.
+				La palabra clave "inherit" se puede utilizar para cualquier propiedad CSS y en cualquier elemento HTML.
+			</p>
+		</div>
+		<hr>
+		<div>
+			<h2>3D transforms methods</h2>
+			<p>Con la propiedad de transform puedes usar los siguiente metodos
+
+			</p>
+			<ol>
+				<li>rotateY()</li>
+				<li>rotateX()</li>
+				<li>rotateZ()</li>
+			</ol>
+
+			<h2>RotateX()</h2>
+			<p>El método rotateX() gira un elemento alrededor de su eje X en un grado determinado:</p>
+
+			<div class="RotateX3D">
+				rotar en eje x
+			</div>
+
+			<h2>RotateY()</h2>
+			<p>El método rotateY() gira un elemento alrededor de su eje Y en un grado determinado:</p>
+
+			<div class="RotateY3D">
+				rotar en eje y
+			</div>
+
+			<h2>RotateZ()</h2>
+			<p> El método rotateZ() gira un elemento alrededor de su eje Z en un grado determinado: </p>
+
+			<div class="RotateZ3D">
+				rotar en eje z
+			</div>
+
+			<hr>
+			<h2> CSS mask-image Property</h2>
+			<p>La propiedad CSS mask-image especifica una imagen de capa de máscara. La imagen de capa de máscara puede
+				ser una imagen PNG, una imagen SVG, un degradado CSS o un elemento mask SVG</p>
+
+			<p>Mask image debe tener un área transparente o semitransparente. El color negro indica que es totalmente
+				transparente.
+				Esta es la imagen de la máscara (una imagen PNG) que utilizaremos:</p>
+
+			<img src="IMAGENES_SOLOLEARN_CSS/logocurso.png" alt="Logo curso ">
+			<h3>Ejemplo</h3>
+			<img class="logoConMascara" src="/IMAGENES_SOLOLEARN_CSS/logocurso.png" title="imagen con mascara" alt="">
+
+			<h2>Mask layer con linear gradient</h2>
+			<img class="mascaraLinearGradiente" src="IMAGENES_SOLOLEARN_CSS/IMAGEN_mascara.jpg" alt="">
+
+			<h2>Mask element</h2>
+			<p>El elemento SVG mask se puede utilizar dentro de un gráfico SVG para crear efectos de máscara.
+
+				Aquí, utilizamos el elemento SVG mask para crear diferentes capas de máscara para nuestra imagen:</p>
+
+			svg width="600" height="400">
+
+			<mask id="svgmask1">
+				<polygon fill="#ffffff" points="200 0, 400 400, 0 400"></polygon>
+			</mask>
+			<image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="img_5terre.jpg" mask="url(#svgmask1)"></image>
+			</svg>
+		</div>
+		<hr>
+		<h3>Crear un periodico</h3>
+		<p>El diseño multicolumna CSS permite definir fácilmente múltiples columnas de texto, tal como en los
+			periódicos:</p>
+
+		<div class="newspaper">
+			Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet
+			dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+			suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in
+			vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et
+			accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait
+			nulla facilisi. Nam liber tempor cum soluta nobis eleifend option congue nihil imperdiet doming id quod
+			mazim placerat facer possim assum.
+		</div>
+		<h2>Column rule</h2>
+		<p>Una propiedad abreviada para configurar todas las propiedades de column-rule-*, que es una separador de
+			columnas</p>
+		<p>column-counter = como valor le tiene que dar la cantidad de columnas que va a agregar</p>
+		<div>
+			<hr>
+			<h2>Variables</h2>
+			<p>Para crear una variable con alcance global, declárela dentro del selector :root. El selector :root
+				coincide con el elemento raíz del documento.
+				Para crear una variable con alcance local, declárela dentro del selector que la va a utilizar.
+				El siguiente ejemplo es igual al ejemplo anterior, pero aquí utilizamos la función var()
+				Primero, declaramos dos variables globales (--blue y --white). Luego, utilizamos la función var() para
+				insertar el valor de las variables más adelante en la hoja de estilo:</p>
+			<div class="elementoVariable">
+				<p>Elemento con una variable</p>
+			</div>
+			<h2>Sobreescribir Variable</h2>
+			<p>Podemos sobreescribir una variable o declarar una variable nueva</p>
+			<div class="elementoVariableSobreescritura">
+				<p>Nueva variable con sobreescritura</p>
+			</div>
+			<h2>Box-sizing</h2>
+			<p>Si establece box-sizing: border-box; en un elemento, el relleno y el borde se incluyen en el ancho y la
+				altura:</p>
+			<div class="box-sizing_1">
+				Sin padding
+			</div>
+			<div class="box-sizing_2">
+				Con padding
+			</div>
+		</div>
+
+		<div>
+			<h2>Grid View and columns</h2>
+			<p>Un grid View  adaptable generalmente tiene 12 columnas y un ancho total del 100 %, y se contraerá y expandirá a medida que cambie el tamaño de la ventana del navegador.</p>
+			<P>Queremos utilizar una vista de cuadrícula responsiva con 12 columnas, para tener más control sobre la página web.
+				Primero debemos calcular el porcentaje para una columna: 100% / 12 columnas = 8,33%.
+				Luego creamos una clase para cada una de las 12 columnas, class="col-" y un número que define cuántas columnas debe abarcar la sección:
+			</P>
+			<img src="IMAGENES_SOLOLEARN_CSS/imagen_grid_view.PNG" alt="Imagen de columnas ">
+		</div>
 	</body>
 	<script src="scripts/mainScript.js"></script>
 
