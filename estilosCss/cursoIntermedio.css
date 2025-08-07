@@ -1,0 +1,3592 @@
+/* selectores atributos*/
+[flor="frances"]{
+	color: red;
+}
+
+.edit-input{
+	margin-left: 2%;
+}
+
+.edit-input[type="text"]{
+	text-align: center;
+	color: blueviolet;
+	font-size: 20px;
+}
+
+.ejemplo-selector-atributo-especifico img[src $= "png"]{
+	height: 220px;
+	width: 280px;
+	border-radius: 50%;
+	box-shadow: 0px 0px 10px 0px #000;
+}
+
+.ejemplo-selector-atributo-especifico-inicio img[src ^= "/imagenes"]{
+    height: 220px;
+	width: 280px;
+	border-radius: 50%;
+	box-shadow: 0px 0px 10px 0px #000;
+}
+/*fin selectores atributos*/
+
+
+/*selectores descendientes */
+.ejemplo-selector-descendiente img{
+    height: 200px;
+	width: 280px;
+	border-radius: 50%;
+	box-shadow: 0px 0px 10px 0px #000;
+}
+/*Fin selectores descendientes */
+
+
+/*Selectores de hijo*/
+.contenedor-selectores-hijos > div{
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px dotted rgb(190, 111, 255) ;
+}
+
+.contenedor-selectores-hijos img{
+    height: 200px;
+	width: 280px;
+	border-radius: 50%;
+	box-shadow: 0px 0px 10px 0px #000;
+}
+/*Fin selectores de hijo*/
+
+
+/*Selectores adyacentes*/
+.ejemplo-selector-atributo-hermanoadyacente{
+    box-shadow: 0 0 10px 0 #000;
+    max-width: 500px;
+    margin: auto;
+}
+
+.carta-1, .carta-2, .carta-3{
+    display: inline-block;
+    box-shadow: 0 0 10px 0 rgb(255, 131, 131);
+    box-sizing: border-box;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    margin: 10px 10px ;
+}
+
+.carta-1 + div{
+    background-color:rgb(195, 131, 255) ;
+}
+/*Fin Selectores adyacentes*/
+
+
+/*Selectores hermanos generales*/
+.ejemplo-selector-atributo-hermano-general{
+    box-shadow: 0 0 10px 0 #000;
+    max-width: 500px;
+    margin: auto;
+}
+
+.carta-1-general, .carta-2-general , .carta-3-general{
+    display: inline-block;
+    box-shadow: 0 0 10px 0 rgb(255, 131, 131);
+    box-sizing: border-box;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    margin: 10px 10px ;
+}
+
+.carta-1-general ~ div{
+    background-color:rgb(195, 131, 255) ;
+}
+/*Fin Selectores hermanos generales*/
+
+
+/*Combinadores*/
+/*Seleccionar varios elementos*/
+.ejemplo-seleccionar-v-elementos{
+    box-shadow: 0 0 10px 0 #000;
+    max-width: 500px;
+    margin: auto;
+}
+
+.carta-1-coma, .carta-2-coma{
+    display: inline-block;
+    box-shadow: 0 0 10px 0 rgb(255, 131, 131);
+    box-sizing: border-box;
+    width: 150px;
+    height: 200px;
+    text-align: center;
+    margin: 10px 10px ;
+}
+
+.carta-1-coma ~ div{
+    background-color:rgb(166, 255, 213) ;
+}
+
+/*Seleccionar varios elementos*/
+
+/*Ejemplo usando selectores*/
+.centrar{
+	text-align: center;
+	border-bottom: 3px solid #9b5;
+}
+
+p.parrafo1{
+	color:red;
+	padding:10px;
+}
+
+
+h3 b small{
+	color: red;
+}
+
+p b{
+	color: #000000;
+}
+.second span{
+	color: gray;
+}
+
+/*Fin Ejemplo usando selectores*/
+
+
+/*Propiedad inherit unset, revert y initial*/
+.contenedor-herencia{
+    color: blueviolet;
+}
+
+.ejemplo-propiedad-inherit{
+    color: red;
+    width: 500px;
+}
+
+.carta-1-inherit p{
+    font-size: initial;
+    color: inherit;
+}
+
+.carta-1-inherit h1{
+    font-size: revert;
+}
+
+.carta-1-inherit{
+    width: inherit;
+    display: inline-block;
+    box-shadow: 0 0 10px 0 rgb(255, 131, 131);
+    box-sizing: border-box;
+    height: 200px;
+    text-align: center;
+    margin: 10px 10px ;
+}
+/*Fin Propiedad inherit unset, revert y initial*/
+
+
+/*Especifidad */
+.titulito{
+	color: green;
+}
+
+#ALTO{
+	color: rgb(202, 172, 0);
+	font-size: 25px;
+}
+
+h1{ 
+	color: rgb(0, 70, 211) !important
+}
+
+.ESPECIFIDAD{
+	color: red;
+	color: green;
+	color: blueviolet;
+}
+/*fin especifidad*/
+
+
+/*Pseudoclases*/
+/*hover*/
+div.contenedor-pseudoclase{
+	width: 30%;
+	height: 20%;
+	margin: auto;
+	border: 1px solid #a8dadc;	
+	padding: 15px;
+	color: #457b9d;
+	text-align: center;
+}
+
+div.contenedor-pseudoclase:hover{
+	background-color: #457b9d;
+	color: #f1faee;
+}
+
+div.contenedor-pseudoclase.oculto p{
+	display: none;
+}
+
+div.contenedor-pseudoclase.oculto:hover p{
+	display: block;
+	background-color: #a8dadc;
+	color: #023e8a;
+	padding:15px ;
+}
+/*active*/
+.caja-active-1{
+	width:250px;
+	height:250px ;
+	background-color: blue;
+	margin:25px;
+	border:10px solid green;
+	transition: all 2s,background 3s;
+	color: white;
+}
+.caja-active-1:active{
+	background: blueviolet;
+	width: 340px;
+	border-radius: 20px;
+	border-color: violet;
+	color: black;
+	font-family: fantasy;
+}
+
+/*first-child*/
+div.contenedor-pseudoclase.primero:hover p:first-child{
+	font-variant: small-caps;
+}
+
+/*last-child*/
+.contenedor-last-child-1{
+    padding: 10px;
+    margin: 10px;
+    box-sizing: border-box;
+    border: 1px solid #6bff93;
+    max-width: 500px;
+}
+
+.contenedor-last-child-1 p:last-child{
+    color: blueviolet;
+}
+
+/*nth-child*/
+.contenedor-nth-child-1{
+    padding: 10px;
+    margin: 10px;
+    box-sizing: border-box;
+    border: 1px solid #6bff93;
+    max-width: 500px;
+}
+
+.contenedor-nth-child-1 p:nth-child(2){
+    color: blueviolet;
+}
+
+/*impares*/
+.lista-seleccion-1 li:nth-child(odd){
+    color: blueviolet;
+}
+
+/*pares*/
+.lista-seleccion-2 li:nth-child(even){
+    color: blueviolet;
+}
+
+/*notacion funcional n */
+.lista-seleccion-3 li:nth-child(3n){
+    color: blueviolet;
+}
+
+/*nth of type*/
+.lista-seleccion-4 li:nth-of-type(2){  
+    color: #9b5;
+}
+/*not()*/
+.lista-seleccion-5 li:not(.excluido){
+    color: #023e8a;
+}
+
+/*empty*/
+.vacio:empty{
+    background-color: rgb(255, 188, 188);
+    width: 200px;
+    height: 200px;
+}
+
+/*checked*/
+.form-ejemplo{
+    background-color: #626262;
+    max-width: 500px;
+}
+.form-ejemplo input[type="checkbox"]:checked{
+    margin: 20px;
+}
+
+/*link*/
+/*trabajando con diseño de paginas ya visitadas */
+.link{
+	padding:20px;
+	margin: 20px;
+	display: block;
+	background: black;
+    color: #fff;
+}
+
+.link-1:link{
+	color: rgb(97, 49, 255);
+}
+
+.link-2:visited{
+	color:violet;
+	background: green;
+	text-decoration:none;
+	font-size: 25px;
+}
+
+/*valid e invalid*/
+.ejemplo-invalid-valid  input:invalid{
+    color: #ff0000;
+}
+
+.ejemplo-invalid-valid  input:valid{
+    color: #6bff93;
+}
+
+/*pseudoclase is*/
+.ejemplo-pseudo-is{
+    background-color: #a8dadc;
+    max-width: 500px;
+    margin: auto;
+}
+.ejemplo-pseudo-is p:is(.elemento-1, .elemento-2, .elemento-3){
+    color: #990022;
+}
+
+/*pseudoclase where*/
+.ejemplo-where-pseudo{
+    background-color: #a8dadc;
+    max-width: 500px;
+    margin: auto;
+}
+.ejemplo-where-pseudo p:where(.element-1, .element-2, .element-3){
+    color: #990022;
+}
+
+/*psudoclase has*/
+.ejemplo-has-pseudo{
+    background-color: #6bff93;
+    max-width: 500px;
+    margin: auto;
+}
+
+/*has*/
+.ejemplo-has-pseudo:has(.has-element-1){
+    background-color: #00000094;
+    color: #fff;
+}
+
+.combinaciones-has ul:has(+div){
+    background: #00000096;
+    color: #fff;
+}
+/*Fin pseudoclases*/
+
+
+/*pseudoelementos*/
+.contenedor-pseudoelemento{
+	width: 30%;
+	height: 20%;
+	margin: auto;
+	border: 3px solid #a8dadc;	
+	padding: 15px;
+	color: #457b9d;
+	text-align: center;
+}
+
+/*first letter*/
+.contenedor-pseudoelemento.first-letter{
+	height: 200px;
+	width: 500px;
+    margin: auto;
+}
+
+.contenedor-pseudoelemento.first-letter p::first-letter{
+	font-variant: small-caps;
+    font-size: 30px;
+	color: red;
+}
+
+/*fist line*/
+.contenedor-pseudoelemento.first-line{
+	height: 250px;
+	width: 500px;
+}
+.contenedor-pseudoelemento.first-line p::first-line{
+	font-variant: small-caps;
+    color: #457b9d;
+    font-weight: 700;
+}
+
+/*::placeholder*/
+.placeholder-form{
+    position: relative;
+    box-shadow: 0px 0px 10px 0px #000000a2 ;
+    max-width: 500px;
+    height: 150px;
+    margin: auto;
+}
+
+.placeholder-form input{
+    height: 20px;
+    width: 150px;
+    position: absolute;
+    top:0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+}
+
+.placeholder-form input::placeholder{
+	color: rgb(87, 151, 255);
+	background: rgb(186, 255, 189);
+}
+
+/*::selection */
+.contenedor-pseudoelemento p::selection{
+	color: rgb(145, 120, 255);
+	background-color: rgb(113, 255, 172);
+}
+
+/*pseudoelemento marker*/
+.ejemplo-pseudo-marker li::marker{
+    color: blueviolet;
+    font-size: 20px;
+}
+
+/*before y after*/
+.contenedor-pseudo-before-after{
+	text-align: center;
+	background: lightgray;
+    padding: 10px;
+}
+
+.elemento-b-f{
+	color:red;
+	margin: 40px auto;
+	text-align: center;
+}
+
+.elemento-b-f::before{
+	content:"esto no es un elemento";
+	color: blue;
+	background: black;
+}
+.elemento-b-f::after{
+	content: "pero esto tampoco ";
+	color: green;
+}
+
+.contenedor-pseudo-before-after-1{
+    height: 100px;
+    width: 100px;
+    box-shadow: 0px 0px 10px 0px #000;
+    margin: auto;
+}
+
+.circle-1{
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 10px;
+    background-color: #a8dadc;
+}
+
+.circle-1::before{
+    content: "";
+    position: absolute;
+    background-color: #990022;
+    left: -10%;
+    width: 20px;
+    height: 20px;
+    border-radius:50%;
+}
+
+.circle-1::after{
+    content: "";
+    position: absolute;
+    background-color: #990022;
+    right: -10%;
+    width: 20px;
+    height: 20px;
+    border-radius:50%;
+}
+/*Fin pseudoelementos*/
+
+
+/*Metodologia BEM*/
+.lista{
+    border: 2px solid #000000;
+    max-width: 600px;
+    margin: auto;
+}
+
+.lista__item{
+    color: #777;
+    margin: 10px 0;
+    list-style: square;
+}
+
+.item--danino{
+    color: #990022;
+} 
+
+.item--importante{
+    color: #023e8a;
+}
+
+.listas--vieja{
+    opacity: .5;
+    background-color: #ddd;
+}
+
+.item-neutral{
+    color: #2e8f1b;
+}
+
+/*Fin metodologia BEM*/
+/*Display*/
+/*Inline*/
+.caja-inline{
+	width: 200px;
+	height: 150px;
+	margin: 20px;
+	border: 10px solid rgb(228, 194, 0);
+	background:rgb(84, 255, 121);
+	display: inline;
+}
+.caja-inline-block{
+	width: 200px;
+	height: 150px;
+	margin: 20px;
+	border: 10px solid rgb(117, 255, 158);
+	background:#3b48ff;
+	display: inline-block;
+}
+
+.contenedor-inline-block{
+	width: 89%;
+	height: 20%;
+	overflow: auto;
+	margin: auto;
+	border: 3px dashed #a8dadc;
+
+}
+
+.blocks{
+	width: 250px;
+	height: 150px;
+	margin: 20px;
+	border: 10px solid rgb(140, 255, 125);
+	background:rgb(148, 103, 255);
+	display: block;
+}
+/*Fin display*/
+
+
+/*Position*/
+/*trabanajdo con static*/
+.caja-static{
+	background: #999;
+	padding: 10px;
+	border:3px solid #555;
+	position: static;
+	top: 20px; /*no afecta*/
+	left: 20px; /*no afecta*/
+}
+
+/*relative*/
+.ejemplo-position-relative{
+    height: 250px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 0 0 10px 0 #000000d3;
+}
+
+.caja-relative{
+	background-color: #09f;
+	color: #fff;
+	border: 1px solid #072;
+	max-width: 50%;
+	padding:10px;
+	position: relative;
+	top: 20px;
+	left: 10px;
+	right: 50px;
+	bottom: 50px;
+}
+
+.caja-relative-2{
+	background-color: #09f;
+	color: #fff;
+	border: 1px solid #072;
+	max-width: 50%;
+	padding:10px;
+	position: relative;
+}
+/*Fin position */
+
+/*z-index*/
+.estatico-z{
+	position: static;
+	top: 10px;
+	padding: 15px;
+	border: 3px solid greenyellow;
+	background: whitesmoke;
+}
+
+.relativo-z{
+	position: relative;
+	top: -20px;
+	left: 10px;
+	padding: 15px;
+	border: 3px solid blueviolet;
+	background: whitesmoke;
+	z-index: 3;
+}
+
+.relativo-z-2{
+    position: relative;
+	top: -50px;
+	left: 10px;
+	padding: 15px;
+	border: 3px solid blueviolet;
+    z-index: 1;
+}
+
+.absolute-z{
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	padding: 20px;
+	border: 3px solid cornflowerblue;
+	background-color: whitesmoke;
+	z-index: -1; /*un elemento absolute esta encima de todos los elementos */
+}
+
+/*segundo ejemplo*/
+.caja-1-relative{
+	background-color: lightblue;
+	width: 100px;
+	height: 100px;
+	position: relative;
+	top: 25px;
+}
+.caja-2-relative{
+	background-color: red;
+	width: 100px;
+	height: 100px;
+	position: relative;
+	top: 60px;
+	left: 10px ;
+	z-index: 100;
+}
+.caja-3-relative{
+	background-color: lightgreen;
+	width: 100px;
+	height: 100px;
+	position: relative;
+}
+.caja-4-relative{
+	background-color: yellow;
+	width: 100px;
+	height: 100px;
+}
+
+/* ejemplo 3 contenedor e hijo */
+.contenedor{
+	width: 300px;
+	height: 300px;
+	background: blue;
+	margin: 40px;
+	position: relative;
+
+}
+.Hijo{
+	height: 120px;
+	width: 120px;
+	background: orange;
+	position: relative;
+	top: -20px;
+	left: -20px;
+	z-index:-1;
+}
+/*fin z index*/
+
+/*absolute*/
+.position-absolute-ejemplo{
+	position: absolute;
+	padding: 10px;
+    margin: auto;
+    width: 150px;
+	left: 0;
+    right: 0;
+	border:1px solid #094;
+}
+
+
+.position-absolute-ejemplo-padre{
+    position: relative;
+	padding: 10px ;
+	margin: 20px;
+	width: 300px;
+	height: 300px;
+	top: 50px;
+	border: 5px solid #219ebc ;
+	background-color: #aaaaaa;
+}
+
+.position-absolute-ejemplo-hijo{
+	position: absolute;
+	top:40px;
+	left: 40px;
+	right: 0;
+	bottom: 0;
+	padding: 10px;
+	margin: 10px;
+	width: 100px;
+	height: 100px;
+	background-color: #050;
+	border: 5px solid #025;
+}
+
+/*Ejemplo 2*/
+.contenedores-position-absolute{
+	margin: 10px auto;
+    box-shadow: 0 0 10px 0 #000000;
+    width: 440px;
+    height: 440px;
+}
+
+.Box1-absolute{
+	background:brown;
+	width: 150px;
+	height:150px;
+	display: block;
+}
+.Box2-absolute{
+	background:green;
+	width: 150px;
+	height:150px;
+	display:block;
+	position: absolute;
+	opacity: 1;
+}
+
+.Box3-absolute{
+	background:gold;
+	width: 160px;
+	height:160px;
+	display: block;
+}
+
+
+/*ejemplo 3 position relative and absolute*/
+.contenedor-absolute-relative{
+	position: relative;
+	border:4px solid rgb(123, 152, 255);
+	margin: 50px auto;
+	margin-left:20px ;
+	height: 450px;
+	width: 450px;
+	background: rgb(245, 255, 140);
+	margin-left: 43px
+}
+
+.Boxes1-absolute-relative{
+	height: 74px;
+	width: 74px;
+	position: absolute;
+	left: 0;
+	top:0;
+	background:rgb(255, 189, 123);
+}
+.Boxes2-absolute-relative{
+	height: 74px;
+	width: 74px;
+	position: absolute;
+	right: 0;
+	background:rgb(255, 189, 123);
+}
+.Boxes3-absolute-relative{
+	height: 74px;
+	width: 74px;
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	background:rgb(255, 189, 123);
+}
+.Boxes4-absolute-relative{
+	height: 74px;
+	width: 74px;
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	background:rgb(255, 189, 123);
+}
+.Boxes5-absolute-relative{
+	height: 74px;
+	width: 74px;
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	margin: auto;
+	background:rgb(255, 189, 123);
+}
+/*fin de absolute*/
+
+/*fixed*/
+.caja-fixed p{
+	width: 150px;
+	font-size: 20px;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	margin: 5px auto;
+	color: #000000;
+	background: rgba(127, 255, 227, 0.342);
+}
+/*Fin fixed*/
+
+/*sticky*/
+.contenedor-position-sticky{
+    box-shadow: 0 0 10px 0 #00000074;
+}
+
+.box-sticky{
+	background: lightgreen;
+	position: sticky;
+	height: 100px;
+	width: 100px ;
+    padding: 10px;
+    top: 0;
+}
+
+.box-sticky h3{
+    text-align: center;
+}
+
+/*segundo ejemplo sticky*/
+.div-sticky{
+	border: 5px solid #0af;
+	background-color: #aaa;
+	width: 100px;
+	height: 100px;
+	margin: auto;
+	position: sticky;
+	top: 0;
+	left: 30%;
+
+}
+
+/*fin sticky*/
+
+/*float*/
+.contenedor-ejemplo-float{
+    width: 80vh;
+    height: 300px;
+    background-color: #9ac5ff;
+}
+
+
+.primario-float{
+	background: red;
+	float: left;
+	width: 30%;
+
+}
+.secundario-float{
+	background: lightblue;
+	width: 30%;
+	float:right;
+	margin: 0 auto;
+}
+
+
+
+/*ejemplo flotar imagen drecha */
+.img-right-float{
+	margin: 40px ;
+	margin-top: 60px;
+	border: 2px solid red;
+	background: gray;
+	width: 50%;
+	height: 400px;
+}
+
+.img-right-float img{
+	float: right;
+	width: 80px;
+	height: 80px;
+}
+
+/*fin float*/
+
+
+/*Transition */
+.titulo-transition{ 
+	margin: 30px 30px;
+	padding: 20px;
+	border: 2 solid black;
+	border-radius: 10px;
+	box-shadow:1px 1px 20px 10px #222  ;
+	text-align: center;
+	transform: rotate(2deg);
+ }
+
+ /*transition property y duration*/
+.container-transition{
+	height: 300px;
+	background: #86f;
+}
+.caja-transition{
+	background: #025;
+	height: 100px;
+	width: 100px;
+	padding: 30px;
+	transition-property: background ;
+	transition-duration: 1s ; 
+}
+.caja-transition:hover{
+	background: lightgreen;
+}
+
+
+/*transition-delay*/
+.container-transition-1{
+	height: 300px;
+	background: #86f;
+}
+.caja-transition-1{
+	background: #025;
+	height: 100px;
+	width: 100px;
+	padding: 30px;
+	position: relative;
+	top: 40px ;
+	left: 40px;
+	transition-property: background;
+	transition-duration: 1s ; 
+	transition-delay: 1s;
+}
+.caja-transition-1:hover{
+	background: lightgreen;
+} 
+
+
+/*transition-timing*/
+.container-transition-2{
+	background: #86f;
+	padding: 20px 5px;
+}
+
+/*cajas */
+.caja-transition-2{
+	background: #025;
+	height: 80px;
+	width: 80px;
+	transition-property: left, background; /*propiedades a las que se le aplica*/
+	transition-duration: 1s, 3s;  /*hacemos que cambie en un segundo el left y 3 el color */
+	position: relative;
+	margin: 20px;
+	left: 0;
+}
+
+.container-transition-2:hover > .caja-transition-2{ 
+	left: 80%;
+	background: #fff;
+}
+
+/*cajitas*/
+.caja-transition-2:first-child{
+	transition-timing-function: ease;
+}
+.caja-transition-2:nth-child(2){
+	transition-timing-function:linear;
+}
+.caja-transition-2:nth-child(3){
+	transition-timing-function: ease-in ;
+}
+.caja-transition-2:nth-child(4){
+	transition-timing-function: ease-out ;
+}
+.caja-transition-2:nth-child(5){
+	transition-timing-function: ease-in-out ;
+}
+
+/*transtion shorthand*/
+.elementoTransition{
+	width: 100px;
+	height: 100px;
+	background-color: #fa0;
+	word-wrap: break-word;
+	/*property duration timing-function delay*/
+	transition: width .5s linear .3s;
+}
+
+.elementoTransition:hover{
+	width: 200px;
+	height: 150px;
+}
+
+/*steps*/
+.container-transition-steps{
+	margin: 20px;
+	background-color: #fff;
+	border: 4px solid #48e;
+	padding: 6px;
+	border-radius: 39px;
+}
+
+.item-transition-steps{
+	padding: 40px;
+	background-color: #48e;
+	border-radius: 30px;
+	width: 10%;
+	transition: width .6s steps(6), background-color .5s steps(6);
+}
+
+.item-transition-steps:active{
+	width: 87%;
+	transition-duration: 3s;
+	background-color: #f00;
+}
+
+/*prefers-reduced-motion*/
+@media (prefers-reduced-motion: reduce){
+	.item-transition-step{
+		transform: width 5s, background-color 5s;
+	}
+}
+/*Fin transition*/
+
+
+/*overflow*/
+.overflow-properties{
+	margin: auto;
+	width: 320px;
+	height: 350px;
+	border: 2px solid red;
+	background: gray;
+	font-size: 50px;
+	overflow: auto;
+	overflow-x: hidden;
+	overflow-y: scroll; 
+}
+.imgscroll{
+	margin: auto;
+	margin-top: 50px;
+	width: 320px;
+	height: 350px;
+	border: 2px solid red;
+	background: gray;
+	overflow: hidden;
+}
+
+.imgscroll img{
+	width: 1000px;
+	position: relative;
+	top: 160px;
+	left: 150px;
+	outline: 2px solid blue;
+
+}
+.imgscroll img:hover{
+	width: 1000px;
+	position: relative;
+	top: 0;
+	left: 0;
+	outline: 2px solid blue;
+}
+
+/*ejemplos overflow*/
+.caja-overflow{
+	height: 200px;
+	width: 200px;
+	background-color: #aed1ff;
+	box-shadow: 0 0 10px 0 #000000;
+	margin: 10px auto;
+}
+
+.over-hidden{
+	overflow: hidden;
+}
+
+.over-clip{
+	overflow: clip;
+}
+
+.over-scroll{
+	overflow: scroll;
+}
+
+.over-auto{
+	overflow: auto;
+}
+
+.over-x-auto{
+	overflow-x: auto ;
+}
+
+.over-y-auto{
+	overflow-x: auto ;
+}
+/*fin overflow*/
+
+/*control de flujo de texto*/
+
+/*DIRECTION*/
+.container-direction
+{
+	padding: 20px;
+	background: #59f;
+	font-size: 19px;
+	direction: rtl ;
+}
+
+/*letter-spacing*/
+.container-space{
+	padding: 20px;
+	background: #59f;
+	font-size: 19px;
+	letter-spacing: 10px;
+}
+
+/*line-height*/
+.line-height-ejemplo{
+	height: 300px;
+	width: 300px;
+	background-color: rgb(127, 255, 163);
+	margin: auto;
+}
+
+.line-height-ejemplo p{
+	line-height: 2;
+}
+
+/*white space*/
+.ejemplo-white-space{
+	height: 300px;
+	width: 300px;
+	background-color: rgb(127, 255, 163);
+	margin: auto;
+}
+
+.ejemplo-white-space p{
+	white-space: nowrap;
+}
+
+/*text-overflow*/
+.ejemplo-text-overflow{
+	overflow: hidden;
+	width: 200px;
+	height: 200px;
+	background-color: #7cffa1;
+	margin: auto;
+}
+
+.ejemplo-text-overflow{
+	text-overflow: clip;
+	white-space: nowrap;
+}
+
+p.ejemplo-text-oveflow-ellipsis {
+	white-space: nowrap;
+	width: 200px;
+	border: 1px solid #000000;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	margin: auto;
+}
+
+/*word-break*/
+/*break all*/
+.ejemplo-word-break{
+	height: 300px;
+	width: 300px;
+	background-color: rgb(127, 255, 163);
+	margin: auto;
+}
+
+.word-break-all p{
+	word-break: break-all;
+}
+
+/*keep-all*/
+.word-keep-all p{
+	word-break: keep-all;
+}
+
+/*word-auto-phrase*/
+.word-auto-phrase p{
+	word-break: auto-phrase;
+}
+
+/*text wrap*/
+.ejemplo-text-wrap{
+	height: 300px;
+	width: 300px;
+	background-color: rgb(127, 255, 163);
+	margin: auto;
+}
+
+.text-wrap-1 p{
+	text-wrap: wrap;
+}
+
+.text-nowrap p{
+	text-wrap: nowrap;
+}
+
+.text-balance p{
+	text-wrap: balance;
+}
+
+.text-pretty p{
+	text-wrap: pretty;
+}
+
+.text-stable p{
+	text-wrap: stable;
+}
+
+/*overflow-wrap*/
+.ejemplo-overflow-text{
+		height: 300px;
+	width: 300px;
+	background-color: rgb(127, 255, 163);
+	margin: auto;
+}
+
+.overflow-anywhere p{
+	overflow-wrap: anywhere;
+}
+
+.overflow-break-word{
+	overflow-wrap : break-word;
+}
+
+/*word-wrap*/
+.test_word_wrap {
+	width: 11em;
+	border: 1px solid #000000;
+	word-wrap: break-word;
+	margin: auto;
+}
+
+/*writing mode*/
+.writing-modeProper {
+	writing-mode: vertical-lr;
+}
+
+/*control de flujo de texto*/
+
+/*object fit*/
+.imagen-object-fit{
+	width: 300px;
+	height: 500px;
+	margin: 30px;		
+}
+
+/*fill*/
+.object-fit-fill img{
+	height: 100%;
+	width: 100%;
+	border: 5px solid #ffaa00;
+	object-fit: fill;
+}
+
+/*containt*/
+.object-fit-contain img{
+	height: 100%;
+	width: 100%;
+	border:4px solid #0077ff;
+	object-fit: contain;
+}
+
+/*cover*/
+.object-fit-cover img{
+	height: 100%;
+	width: 100%;
+	border:4px solid #0077ff;
+	object-fit: cover;
+}
+
+/*none*/
+.object-fit-none  img{
+	height: 100%;
+	width: 100%;
+	border:4px solid #0077ff;
+	object-fit: none;
+}
+
+/*scale down*/
+.object-fit-scale-down img{
+	height: 100%;
+	width: 100%;
+	border:4px solid #0077ff;
+	object-fit: scale-down;
+	object-position: bottom;
+}
+
+/*objecto position*/
+.object-position-1{
+	width: 300px;
+	height: 400px;
+	margin: 0;
+}
+
+.object-position-1 img{
+	height: 100%;
+	width: 100%;
+	object-fit: cover;
+	object-position: bottom;
+}
+
+/*outline*/
+.outline_borde{
+	padding: 20px;
+	margin: 20px;
+	border: 10px solid #09f;
+
+}
+
+.outline_borde:hover{
+	/* outline-style: solid;
+	outline-width: 10px;
+	outline-color: #ffaa11; */
+	outline: 10px solid #ffaa11;
+	outline-offset: 2px;
+}
+
+
+/*Emmet*/
+.ejemplo-emet{
+	margin: 10px;
+	padding: 10% 10%;
+	color: #fff;
+	background-color: #123;
+}
+
+/*flex-box*/
+/*ejemplo 1*/
+.contenedorFlexible{
+	display: flex;
+	background-color: DodgerBlue;
+}
+
+.contenedorFlexible > div{
+	margin: 10px;
+	padding: 20px;
+	font-size: 30px;
+	background-color: #faf0e6;
+}
+
+/*flex*/
+.contenedor-ejemplo-flex-1{
+	display: flex;
+}
+.flex-item{
+	background: #48e;
+	color: #fff;
+	padding: 20px;
+	margin:10px;
+}
+
+
+/*sin flex*/
+.contenedor-ejemplo-flex-2{
+	display: block;
+}
+.flex-item1{
+	background: #f24;
+}
+
+
+/*Flex-direction*/
+.contenedor-flex-direction{
+	box-shadow: 0 0 10px 0 #0005;
+	display: flex;
+	height: 500px;
+}
+
+.flex-box-direction-item{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	width: 120px;
+	text-align: center;
+}
+
+.flex-box-direction-item:first-child{
+	background-color: orange;
+}
+
+/*row*/
+.flex-direction-row{
+	flex-direction: row;
+}
+
+/*row-reverse*/
+.flex-direction-row-reverse{
+	flex-direction: row-reverse;
+}
+
+/*column*/
+.flex-direction-column{
+	flex-direction: column;
+}
+
+/*column-reverse*/
+.flex-direction-column-reverse{
+	flex-direction: column-reverse;
+}
+
+
+
+/*flex-wrap*/
+.ejemplo-contenedor-flex-wrap-1{
+	display: flex;
+	flex-wrap: wrap;
+}
+.item-flex-wrap-1{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	height: 120px;
+	width: 120px;
+	text-align: center;
+}
+.item-flex-wrap-1:first-child{
+	background-color: orange;
+}
+
+.item-flex-wrap-1:last-child{
+	background-color: rgb(0,200,0);
+}
+
+/*flex-flow*/
+.contenedor-flex-flow{
+	display: flex;
+	flex-flow: column wrap; /*columna y wrap*/
+}
+.item-flex-flow{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	height: 120px;
+	min-width: 120px;
+	text-align: center;
+}
+
+.item-flex-flow:first-child{
+	background-color: #7eff88;
+}
+
+.item-flex-flow:last-child{
+	background-color: #72abff;
+}
+
+
+/*justify content*/
+/*center*/
+.contenedor-justify-content-flex{
+	box-shadow: 0 0 10px 0 #000a;
+	width: 100%;
+	height: 200px;
+	display: flex;
+	flex-direction: row;
+}
+
+.justify-content-center{
+	justify-content: center;
+}
+
+.item-flex-alineacion{
+	width: 100px;
+	height: 100px;
+	background-color: #92e895;
+	margin: 10px;
+}
+
+/*space-around*/
+.justify-content-space-around{
+	justify-content: space-around;
+}
+
+/*space between*/
+.justify-content-space-between{
+	justify-content: space-between;
+}
+
+/*space evenly*/
+.flex-parent{
+	display: flex;
+	justify-content: space-evenly;
+	box-shadow: 0 0 10px #0005;
+}
+.flex-item{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	height: 120px;
+	min-width: 120px;
+	text-align: center;
+}
+
+.flex-item:first-child{
+	background-color: rgb(255,155,0);
+	min-width: 120px;
+}
+.flex-item:last-child{
+	background-color: rgb(0,200,0);
+	min-width: 120px;
+}
+
+/*align items*/
+.contenedor-align-items-flex{
+	display: flex;
+	height: 400px;
+	box-shadow: 0 0 10px 0 #0005;
+}
+
+.flex-item-align-items{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	height: 100px;
+	min-width: 100px;
+	text-align: center;
+	font-size: 20px;
+}
+
+.flex-item-align-items:first-child{
+	height: 60px;
+	background-color: rgb(255,155,0);
+}
+
+.flex-item-align-items:last-child{
+	height: 60px;
+	background-color: rgb(0,200,0);
+}
+/*stretch*/
+.align-items-stretch{
+	align-items: stretch;
+}
+
+/*align-items: start*/
+.align-items-flex-start{
+	align-items: flex-start;
+}
+
+/*align-items: flex end*/
+.align-items-flex-end{
+	align-items: end;
+}
+/*align-items:center*/
+.align-items-flex-center{
+	align-items: center;
+}
+
+.align-items-flex-baseline{
+	align-items: baseline;
+}
+
+
+/*align content*/
+.contenedor-align-content-flex{
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: row; 
+	height: 500px;
+	box-shadow: 0 0 10px #000a;
+}
+
+.flex-item-align-content{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	height: 120px;
+	min-width: 120px;
+	text-align: center;
+}
+
+.flex-item-align-content:first-child{
+	background-color: rgb(255,133,255);
+	height: 70px;
+}
+
+.flex-item-align-content:last-child{
+	background-color: rgb(0,200,0);
+	height: 70px;
+}
+
+/*start*/
+.align-content-flex-start{
+	align-content: flex-start;
+}
+
+/*align-content:flex-end;*/
+.align-content-flex-end{
+	align-content: flex-end;
+}
+
+/*align-content: center*/
+.align-content-flex-center{
+	align-content: center;
+}
+
+
+/*align-items:baseline y wrap-reverse */
+.contenedor-flex-baseline-wrap{
+	display: flex;
+	flex-wrap: wrap-reverse;
+	justify-content: space-evenly;
+	align-content: baseline;
+	min-height: 500px;
+	box-shadow: 0 0 10px 0 #0005;
+}
+.item-flex-baseline-wrap{
+	background: #248;
+	color: #fff;
+	margin: 5px;
+	height: 100px;
+	min-width: 120px;
+	text-align: center;
+}
+.item-flex-baseline-wrap:first-child{
+	background-color: rgb(255,133,255);
+}
+
+.item-flex-baseline-wrap:last-child{
+	background-color: rgb(0,200,0);
+}
+
+
+/*self align*/
+.contenendor-flex-align-self{
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	min-height: 500px;
+	box-shadow: 0 0 10px 0 #0005;
+}
+
+
+.align-self-item{
+	color: #fff;
+	background:#248;
+	margin: 5px;
+	width: 120px;
+	text-align: center;
+	height:120px;
+}
+
+.align-self-item:nth-child(3){
+	background-color: orange;
+	align-self: center; 
+}
+
+/*self align y auto*/
+/*mencionamos como se comporta con un margin solo una caja*/
+.contenedor-self-align-flex-margin{
+	display: flex;
+	justify-content: center;
+	height: 500px;
+	box-shadow: 0 0 10px #0005;
+}
+
+.item-self-align-margin{
+	background-color: orange;
+	color: #fff;
+	margin: auto;
+	width: 120px;
+	text-align: center;
+	height:120px;
+	align-self: center; 
+}
+
+
+/*order*/
+.contenedor-flex-order{
+	display: flex;
+	height: 300px;
+	flex-direction: column; 
+	box-shadow: 0 0 10px 0 #0005;
+}
+
+.order-item{
+	background-color: #248;
+	color: #fff;
+	min-width: 150px;
+	text-align: center;
+	height:100px;
+	width: 300px;
+}
+
+.order-item:first-child{
+	background: rgb(222, 151, 163);
+	order: 3;
+}
+
+.order-item:nth-child(2){
+	order: 2;
+}
+
+.order-item:last-child{
+	background-color: black;
+	order: 1; /*asi podemos posicionar cajas flexibles*/
+}
+
+/*flex-grow*/
+.contenedor-flex-grow{
+	display:flex;
+	height: 500px;
+	align-items: center;
+	box-shadow: 0 0 10px 0 #0005;
+}
+
+.flex-grow-item{
+	color: #fff;
+	height: 100px;
+	text-align:center;
+}
+
+.flex-grow-item:first-child{
+	background: lightgreen;
+	flex-grow: 2;
+	text-align:center;
+}
+.flex-grow-item:nth-child(2){
+	background: lightblue;
+	flex-grow: 1;
+}
+.flex-grow-item:last-child{
+	background: lightgray;
+	flex-grow: 1;
+}
+
+
+
+/*flex shrink*/
+.contenedor-flex-shrink{
+	display:flex;
+	height: 300px;
+	box-shadow: 0 0 10px 0 #0004;
+}
+
+.flex-shrink-items{
+	color: #fff;
+	min-width: 150px;
+	height: 100px;
+	width: 350px;
+	text-align: center;
+}
+
+.flex-shrink-items:first-child{
+	background: lightgreen;
+	color: #fff;
+	flex-shrink: 1;
+}
+.flex-shrink-items:nth-child(2){
+	background: lightblue;
+	flex-shrink: 2;
+}
+.flex-shrink-items:last-child{
+	background: lightgray;
+	flex-shrink: 1;
+}
+
+
+/*flex basis*/
+.flex-basis-contenedor{
+	display:flex;
+	flex-flow: row wrap;
+	align-content: center;
+	justify-content: start;
+	height: 500px;
+	color: #fff;
+	box-shadow: 0 0 10px 0 #0004;
+}
+
+.flex-basis-items{
+	color: #fff;
+	text-align:center;
+	height: 100px;
+	flex-basis: 150px;
+	flex-grow: 1;
+}
+
+.flex-basis-items:first-child{
+	flex-grow: 2;
+	flex-shrink: 0;
+	background: lightgreen;
+}
+.flex-basis-items:nth-child(2){
+	background: lightblue;
+}
+.flex-basis-items:last-child{
+	background: lightgray;
+}
+
+/*Propiedad flex*/
+/*combina tres componentes grow schirck basis*/
+.contenedor-flex{
+	display: flex;
+	height: 300px;
+	box-shadow: 0 0 10px 0 #0005;
+}
+
+.flex-item{
+	color: #fff;
+	width: 100px;
+	text-align: center;
+	height:100px;
+}
+
+.flex-item:first-child{
+	background-color: #4949ff;
+	/* Tres valores: flex-grow | flex-shrink | flex-basis */
+	flex:0 1 auto;
+}
+
+.flex1-item:nth-child(2){
+	background-color: #123;
+	flex: 0 1 auto;
+}
+.flex-item:last-child{
+	background: red;
+	flex: 0 1 auto;
+}
+
+/*flex modificado*/
+.contenedor-flex-modificado{
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+	height: 300px;
+	box-shadow: 0 0 10px 0 #0005;
+	gap: 10px;
+}
+
+.flex-item-modificado{
+	color: #fff;
+	font-size: 20px;
+	text-align: center;
+	padding: 10px;
+	/* Tres valores: flex-grow | flex-shrink | flex-basis */
+	flex:  1 1 100px;
+}
+
+.flex-item-modificado:first-child{
+	background-color: #4949ff;
+}
+
+.flex-item-modificado:nth-child(2){
+	background-color: #123;
+}
+.flex-item-modificado:last-child{
+	background: red;
+}
+
+
+/*practica flexbox*/
+/*pratica formulario*/
+.flex-container{
+	display: flex;
+	align-items: center;
+	flex-flow: row wrap;
+	justify-content: center;
+	background-color: #222;		
+	margin: 50px 50px;	
+	padding: 20px;	
+	border:10px solid #000;
+}
+
+.flex-container:hover{
+	outline: 7px solid #094;
+}
+
+.formulario{
+	min-width: 400px;
+	flex: 1; /*flex-grow: 1; flex-shrink: 1; flex-basis: 0;*/
+	text-align:center;
+	padding: 30px;
+	order: 5;
+}
+
+.formulario__input{
+	width: 100%;
+	padding: 7px;
+	margin: 6px 0;
+	border:none;
+	border-bottom: 3px solid #094;
+	background: transparent;
+	color: #fff;
+}
+.formulario__input:focus-visible {
+	background: linear-gradient(to bottom, transparent, #111);
+	outline: none;
+	border-bottom: 3px solid #5f9;
+}
+.formulario textarea{
+	min-height: 140px;
+	resize: none;
+}
+
+.formulario-img {
+	flex:1; /*flex-grow: 1; flex-shrink: 1; flex-basis: 0;*/
+	display: flex;
+	min-width: 300px; 
+	max-width: 400px;
+	padding: 10px;
+	order: 2;
+}
+
+.formulario-img div {
+	padding:10px;
+}
+
+.img-container{
+	margin: auto;
+}
+
+.img-container div{
+	background-color: #fff;
+	border-radius: 70%;
+	text-align: center;
+	padding: 30px;
+}
+.formulario-img img{
+	width: 70%;
+	margin: auto;
+}
+
+.formulario input[type="submit"] {
+	background-color: #094;
+	border-bottom: none;
+	padding: 12px;
+}
+
+.formulario input[type="submit"]:hover {
+	background-color: #072;
+	border-bottom: none;
+	padding: 12px;
+}
+
+.formulario input[type="submit"]:focus {
+	background-color: #094;
+}
+
+/*boton */
+.formulario input[type="submit"]:active {
+	background: linear-gradient(to bottom, #072, #050);
+}
+/*Fin flex-box*/
+
+/*layout*/
+/*imagen flexible*/
+.imagen-flexible{
+	max-width: 100%;
+	height: 300px;
+}
+
+/*video flexible*/
+.contenedor-video-mp4{
+	max-width: 100%;
+	aspect-ratio: 16/9;
+	margin: auto;
+}
+
+.contenedor-video-mp4 video{
+	height: 300px;
+	max-width: 100%;
+}
+
+
+/*Responsive design*/
+.caja-one{
+	width: 45%;
+	display: inline-block;
+	padding: 20px;
+	background: #ddd;
+}
+.caja-two{
+	width: 45%;
+	display: inline-block;
+	padding: 20px;
+	background: #bbb;
+}
+
+/*responsive design*/
+#TITDESIGN{
+	margin: 10px auto;
+	font-size: 20px;
+	padding: 20px 10px;
+	width: 100px;
+	height: 50px;
+	border: 1px solid #000;
+	border-radius: 30px; 
+	text-align: center;
+	background: linear-gradient(to top, transparent , #100);
+	box-shadow: 1px 1px 20px 10px #fff;
+
+}
+
+#TITDESIGN:active{
+	background: white;
+}
+
+
+/*Primer ejemplo media queries*/
+.contenedor-flex-queries{
+	background-color: #a4cdff;
+	box-shadow: 0 0 10px 0 #0005;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: start;
+}
+
+.flex-items-queries{
+	flex-grow: 1;
+	flex-basis: 0;
+	padding: 5px;
+	border: 1px solid #000;
+}
+
+
+
+/*Mobile-first*/
+.div-responsive-design{
+	background: #c95;
+}
+
+/*Mobile-first*/
+/*ejemplo usando media querys*/
+.div-responsive-design{
+	background: #c95;
+}
+
+/*media print*/
+@media print {
+	.div-responsive-design{
+		font-size: 40px;
+		color: #023e8a;
+	}
+}
+
+/*media screen primer ejemplo*/
+@media screen and (max-width:400px){
+	.contenedor-flex-queries{
+		flex-direction: column;
+	}
+}
+
+/*media screen segundo ejemplo*/
+@media only screen and (max-width:400px){
+	.div-responsive-design{
+		background-color: #a6fff0;
+	}
+}
+
+@media screen and (min-width: 400px) and (max-width: 650px) {
+	.div-responsive-design {
+		background: lightgreen;
+		font-family: cursive;
+		padding: 30px;
+		margin: 30px;
+	}
+}
+
+@media screen and (min-width: 650px) and (max-width: 800px) {
+	.div-responsive-design {
+		background: red;
+		font-family: fantasy;
+		font-weight: bolder;
+		border: 6px solid black;
+	}
+}
+
+@media screen and (min-width: 800px) and (max-width: 1200px) {
+	.div-responsive-design {
+		background: orange;
+		margin: 30px 70px;
+	}
+}
+
+@media screen and (min-width: 1200px) {
+	.div-responsive-design {
+		background: #000;
+		color: #fff;
+	}
+}
+
+/*feature queries*/
+
+
+.ejemplo-feature-queries{
+	height: 100px;
+	width: 300px;
+	background-color: #d6d6d6;
+	padding: 10px;
+	margin: auto;
+	box-sizing:border-box;
+	box-shadow:  0 0 10px 0 #0005;
+}
+
+@supports (color: oklch(30% 0.2 30)){
+	.ejemplo-feature-queries p{
+		color: oklch(30% 0.2 30);
+	}
+}
+
+@supports not (color: oklch(30% 0.2 30)){
+	.ejemplo-feature-queries p{
+		color: blueviolet;
+	}
+}
+
+
+/*container queries*/
+.contenedor-container-queries{
+	box-shadow: 0 0 10px 0 #000a;
+	padding: 10px;
+	container-type: inline-size;
+	container-name: main;
+}
+.contenedor-container-queries p{
+	font-size: 12px;
+}
+
+@container main(max-width:500px){
+	.contenedor-container-queries p{
+		font-size: 20px;
+	}
+}
+
+
+/*Grid*/
+/*Titulo grid*/
+/*comienzo tema grid*/
+.titulo-grid{
+	color: green;
+	background: linear-gradient(to left,#000, #fff);
+	width: 300px;
+	height: 100px;
+	border-radius: 10px;
+	box-shadow:1px 1px 20px 10px lightgreen ;
+	position: relative;
+	margin: auto;
+	margin-bottom:30px; 
+	text-align: center;
+	padding: 10px;
+}
+
+/*grid-template-columns*/
+.grid-container-template-columns{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: repeat(4,150px) 1fr;
+	grid-template-rows: 150px 150px;
+	background: #888;
+}
+
+.grid-item-template-columns {
+	border:2px solid #000;
+	background: #999;
+}
+
+/*segundo ejemplo grid-template-columns*/
+.grid-container_columns {
+	display: grid;
+	grid-template-columns: 80px 200px auto 30px;
+	gap: 10px;
+	background-color: #2196F3;
+	padding: 10px;
+}
+
+.grid-container_columns>div {
+	background-color: rgba(255, 255, 255, 0.8);
+	text-align: center;
+	padding: 20px 0;
+	font-size: 30px;
+}
+
+/*grid-template-rows*/
+.grid-container_Rows {
+	display: grid;
+	grid-template-columns: auto auto auto;
+	grid-template-rows: 50px auto;
+	gap: 10px;
+	background-color: #2196F3;
+	padding: 10px;
+	height: 400px;
+}
+
+.grid-container_Rows > div {
+	background-color: rgba(255, 255, 255, 0.8);
+	text-align: center;
+	padding: 20px 0;
+	font-size: 30px;
+}
+
+
+/*grid-row-start*/
+.grid-container-row-start-end{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	grid-template-rows: 150px 150px 150px;
+	background: #888;
+}
+
+.grid-item-row-start-end {
+	border:2px solid #000;
+	background: #999;
+}
+
+.grid-item-row-start-end:first-child {
+	background: #900;
+	grid-row-start: 1;
+	grid-row-end: 3;
+}
+
+.grid-item-row-start-end:nth-child(2){
+	background-color: #a1baffaa;
+	grid-row: 1 / span 2;
+}
+
+/*grid-column-start y end */
+.grid-grid-container-column-start-end{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: 150px 150px 150px ;
+	grid-template-rows: 150px 150px 150px;
+	background: #888;
+}
+
+.grid-item-column-start-end {
+	border:2px solid #000;
+	background: #999;
+
+
+}
+.grid-item-column-start-end:first-child {
+	background: #900;
+	grid-column-start: 1;
+	grid-column-end: 3;
+	grid-row-start: 1;
+	grid-row-end: 3;
+}
+.grid-item-column-start-end:nth-child(2) 
+{
+	background: yellow;
+	grid-column: 3/5;
+	grid-row:1/3;
+}
+
+/*span */
+.grid-container-span{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: 150px 150px 150px ;
+	grid-template-rows: 150px 150px 150px;
+	background: #888;
+}
+
+.grid-item-span {
+	border:2px solid #000;
+	background: #999;
+
+
+}
+.grid-item-span:first-child {
+	background: rgb(211,111,111);
+	grid-column: 3/span 5; /*aqui*/
+	grid-row: 1/span 3;
+}
+
+/*grid gap*/
+.grid-container-gap-1{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: 5em 150px 1fr 1fr;
+	grid-template-rows: 150px 150px 150px;
+	grid-gap: 10px;
+}
+
+.grid-item-gap-1{
+	border:2px solid #000;
+	background: #888;
+}
+/*grid-gap-row*/
+.grid-gap-row{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: 5em 150px 1fr 1fr;
+	grid-template-rows: 150px 150px 150px;
+	grid-row-gap: 10px;
+	background: #888;
+}
+
+.grid-item-gap-row {
+	border:2px solid #000;
+	background: #999;
+
+}
+/*grid-gap-column*/
+.grid-gap-column-container{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: 5em 150px 1fr 1fr;
+	grid-template-rows: 150px 150px 150px;
+	grid-column-gap: 10px;
+	background: #888;
+}
+
+.grid-gap-column-item {
+	border:2px solid #000;
+	background: #999;
+}
+
+/*grid-grap shorthand*/
+.grid-container-gap-2{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: 5em 150px 1fr 1fr;
+	grid-template-rows: 150px 150px 150px;
+	gap: 20px 40px;
+	background: #888;
+}
+
+.grid-item-gap-2 {
+	border:2px solid #000;
+	background: #999;
+}
+
+/*grid auto columns y auto-rows*/
+.grid-auto-rows-columns-container{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: repeat(3,100px);
+	grid-template-rows: repeat(2,150px);
+
+	grid-auto-columns: 200px; /*solo si no hay columnas explicitamente creadas*/
+	grid-auto-rows: 200px ;
+	background: #000;
+
+}
+
+.grid-auto-rows-columns-item {
+	border:2px solid #000;
+	background: #999;
+}
+
+
+/*grid-auto-flow*/
+.grid-container-auto-flow{
+	display: grid;
+	border:3px solid #000;
+	grid-template-columns: repeat(3,80px) ;
+	grid-template-rows: repeat(3,150px);
+	grid-auto-flow: column; 
+	grid-auto-columns: 140px; /*las columnas que automaticas se crearan con este tamaño*/
+	background: #000;
+}
+.grid-item-auto-flow{
+	border:2px solid #000;
+	background: #999;
+}
+
+/*grid auto flow:dense*/
+.grid-auto-flow-dense-0-container{
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) ;
+	grid-auto-flow: row;
+	gap: 10px;
+	margin: auto;
+	border:3px solid #000;
+	background: #000;
+}
+.grid-auto-flow-dense-0-item {
+	border:2px solid #000;
+	background: #999;
+}
+.grid-auto-flow-dense-0-item:nth-child(10){
+	grid-column: span 4;
+}
+
+.grid-auto-flow-dense-0-item:nth-child(7){
+	grid-column: span 2;
+}
+
+.grid-auto-flow-dense-1-container{
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) ;
+	grid-auto-flow: dense;
+	gap: 10px;
+	margin: auto;
+	border:3px solid #000;
+	background: #000;
+}
+
+.grid-auto-flow-dense-1-item {
+	border:1px solid #000;
+	background: #999;
+}
+
+.grid-auto-flow-dense-1-item:nth-child(10){
+	grid-column: span 4;
+}
+
+.grid-auto-flow-dense-1-item:nth-child(7){
+	grid-column: span 2;
+}
+/*grid min-content*/
+.grid-container-min-content{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3, min-content); 
+	grid-template-rows: repeat(3,150px);
+	background: #333;
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	grid-auto-flow: dense;
+}
+
+.grid-item-min-content {
+	border:1px solid #000;
+	background: #999;
+}
+
+/*Minmax()*/
+.grid-container-min-max{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3, minmax(100px ,1fr));
+	grid-template-rows: repeat(3,150px);
+	background: #333;
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	grid-auto-flow: dense;
+}
+
+.grid-item-min-max {
+	border:1px solid #000;
+	background: #999;
+}
+
+/*auto-fill*/ 
+.grid-auto-fill-container{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(auto-fill, minmax(100px ,1fr));
+	grid-template-rows: repeat(3,90px);
+	background: #333;
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	grid-auto-flow: dense;
+}
+
+.grid-auto-fill-item {
+	border:1px solid #000;
+	background: #999;
+}
+
+/* AUTO FIT*/ 
+.grid-auto-fit-container{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(auto-fit, minmax(100px ,1fr));
+	grid-template-rows: repeat(3,90px);
+	background: #333;
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	grid-auto-flow: dense;
+}
+.grid-auto-fit-item{
+	border:1px solid #000;
+	background: #999;
+}
+
+/*titulo posicionamiento y alineaciacion contenido grid*/
+.titulo-alineacion-grid{
+	color: rgb(100,23,100);
+	border:1px solid rgb(0,0,255);
+	border-radius: 10px;
+	box-shadow: 1px 1px 10px 5px blue;
+	margin: auto;
+	padding: 5px;
+	margin-bottom: 10px;
+}
+
+
+/*justify-items: center;*/
+.grid-container-justify-items-center{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,minmax(120px,1fr));
+	grid-template-rows: repeat(3,200px);
+	background: #333;
+	justify-items: center;
+}
+
+.grid-item-justify-items-center{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 10px;
+}
+
+/*justify-items: start;*/
+.grid-container-justify-items-start{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,minmax(120px,1fr));
+	grid-template-rows: repeat(3,200px);
+	background: #333;
+	justify-items: flex-start;
+}
+.grid-item-justify-items-start{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+/*justify-items: end;*/
+.grid-container-justify-items-end{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,minmax(120px,1fr));
+	grid-template-rows: repeat(3,200px);
+	background: #333;
+	justify-items: flex-end;
+}	
+
+.grid-item-justify-items-end{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+/*align-items: start;*/
+.grid-container-align-items-start{
+	background: #333;
+	border:1px solid #000;
+	display: grid;
+	grid-template-columns:repeat(3,minmax(120px,1fr));
+	grid-template-rows: repeat(3,200px);
+	align-items: flex-start;
+}
+
+.grid-item-align-items-start{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+
+/*align-items: center;*/
+.grid-container-align-items-center{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,minmax(120px,1fr));
+	grid-template-rows: repeat(3,200px);
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	background: #333;
+	grid-auto-flow: dense;
+	align-items: center;
+}
+
+.grid-item-align-items-center{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+/*align-items: end;*/
+.grid-container-align-items-end{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,minmax(120px,1fr));
+	grid-template-rows: repeat(3,200px);
+	background: #333;
+	align-items: flex-end;
+}
+
+.grid-item-align-items-end{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+/*justify-content: start;*/
+.grid-container-justify-content{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,120px);
+	grid-template-rows: repeat(4,150px);
+	background: #333;
+	justify-content: start;
+}
+.grid-item-justify-content{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+.grid-item-justify-content:first-child{
+	grid-column: 1/3;
+}	
+
+
+/*align-content: start;*/
+.grid-align-content-container{
+	background: #333;
+	border:1px solid #000;
+	display: grid;
+	grid-template-columns:repeat(3,120px);
+	grid-template-rows: repeat(3,150px);
+	justify-content: flex-end;
+	align-content: center; /*lo centra en toda la grilla */
+	height: 600px;
+}
+
+.grid-align-content-item{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+/*mezcla de todos los elementos anteriores */
+/*para modificar elementos */
+.grid-alineacion-container{
+	background: #333;
+	border:1px solid #000;
+	display: grid;
+	grid-template-columns:repeat(3,120px);
+	grid-template-rows: repeat(3,150px);
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	grid-auto-flow: dense;
+	justify-content: center;
+	align-content:center;
+	align-items: center;	 /*con esto modificamos mas los items*/
+	justify-items:center; /*con esto modificamos mas los items*/
+	height: 600px;
+}
+
+.grid-alineacion-item{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+
+}
+
+
+/*Propiedades de justify-content*/
+/*SPACE-AROUND*/
+.grid-container-justify-content-space-around{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,100px);
+	grid-template-rows: repeat(3,100px);
+	background: #333;
+	justify-content: space-around;
+	height: 300px;
+}
+
+.grid-item-justify-content{
+	border:1px solid #000;
+	background: #999;
+	font-size: 30px;
+	padding: 30px;
+}
+
+/*GRID SPACE-BETWEEN */
+.grid-container-justify-content-space-between{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,100px);
+	grid-template-rows: repeat(3,100px);
+	grid-auto-rows: 1fr;
+	grid-auto-columns: 1fr;
+	background: #333;
+	justify-content: space-between;
+	height: 200px;
+}
+
+
+
+/*SPACE-EVENLY */
+.grid-container-justify-content-space-evenly{
+	display: grid;
+	border:1px solid #000;
+	grid-template-columns:repeat(3,100px);
+	grid-template-rows: repeat(3,100px);
+	background: #333;
+	justify-content: space-evenly;
+	height: 200px;
+}
+
+
+
+/*ALIGN-SELF*/
+.grid-align-self-container{
+	display: grid;
+	grid-template-columns: repeat(3,230px);
+	grid-template-rows:repeat(3,230px) ;
+	grid-auto-flow: dense;
+	align-content: center;
+	justify-content:center;
+	align-items: center;
+	justify-items:center;
+	grid-auto-columns: 1fr;
+	grid-auto-rows: 1fr;
+	height: 700px;
+	background: #333;
+}
+
+.grid-align-self-item{
+	color: red;
+	border: 1px solid black;
+	background: #666;
+	padding: 30px;
+	font-size: 30px;
+}
+
+.grid-align-self-item:first-child{
+	align-self: flex-start;  /*aqui trabajamos la direccion vertical*/
+}
+
+
+/*JUSTIFY SELF*/
+.grid-justify-self-container{
+	display: grid;
+	grid-template-columns: repeat(3,1fr) ;
+	grid-template-rows:repeat(3,1fr)  ;
+	align-content: center;
+	justify-content:center;
+	align-items: center;
+	justify-items:center;
+	height: 550px;
+	background: #333;
+}
+
+.grid-justify-self-item{
+	color: red;
+	border: 1px solid black;
+	background: #666;
+	padding: 30px;
+	font-size: 30px;
+}
+
+.grid-justify-self-item:first-child{
+	justify-self: start; /*aqui trabajamos la direccion horizontal*/
+	background-color: #8791bf;
+}
+
+
+/*JUSTIFYSELF y align-item*/
+.grid-align-justify-self-container{
+	display: grid;
+	grid-template-columns: repeat(3,1fr) ;
+	grid-template-rows:repeat(3,1fr)  ;
+	align-items: center;
+	justify-items:center;
+	height: 550px;
+	background: #333;
+}
+
+.grid-align-justify-self-item{
+	color: red;
+	border: 1px solid black;
+	background: #666;
+	padding: 30px;
+	font-size: 30px;
+}
+
+.grid-align-justify-self-item:first-child{
+	justify-self:start; /*aqui trabajamos la direccion horizontal*/
+	align-self: start;
+	background-color: #7b4b7b;
+}
+
+
+/*PLACE SELF */
+.grid-place-self-container{
+	display: grid;
+	grid-template-columns: repeat(3,1fr) ;
+	grid-template-rows:repeat(3,1fr)  ;
+	grid-auto-flow: dense;
+	align-content: center;
+	justify-content:center;
+	align-items: center;
+	justify-items:center;
+	grid-auto-columns: 1fr;
+	grid-auto-rows: 1fr;
+	height: 550px;
+	background: #333;
+}
+
+.grid-place-self-item{
+	color: red;
+	border: 1px solid black;
+	background: #666;
+	padding: 30px;
+	font-size: 30px;
+}
+
+.grid-place-self-item:first-child{
+	place-self: center start;
+	background: #222;
+}
+
+.grid-place-self-item:nth-child(6){
+	justify-self:start ;
+	align-self: center;
+	background: lightgreen;
+}
+
+.grid-place-self-item:nth-child(5){
+	justify-self:center;
+	align-self: center;
+}
+.grid-place-self-item:nth-child(8){
+	align-self:start;
+	background: lightgreen;
+}
+
+.grid-place-self-item:nth-child(4){
+	align-self: center; 
+	justify-self:end;
+	background: lightgreen;
+}
+
+.grid-place-self-item:nth-child(3){
+	justify-self:end;
+	align-self: flex-start;
+	background: #222;
+}
+
+.grid-place-self-item:nth-child(7){
+	align-self:end;
+	justify-self:start;
+	background: #222;
+}
+
+.grid-place-self-item:nth-child(2){
+	align-self:end;
+	background: lightgreen;
+	
+}
+
+.grid-place-self-item:last-child{
+	align-self:end;
+	justify-self:flex-end;
+	background: #222;
+}
+
+
+/*Grid order*/
+.grid-order-container{
+	display: grid;
+	grid-template-columns: repeat(3,1fr) ;
+	grid-template-rows:repeat(3,1fr)  ;
+	grid-auto-flow: dense;
+	align-content: center;
+	justify-content:center;
+	align-items: center;
+	justify-items:center;
+	grid-auto-columns: 1fr;
+	grid-auto-rows: 1fr;
+	height: 550px;
+	background: #333;
+}
+
+.grid-order-item{
+	color: red;
+	border: 1px solid black;
+	background: #666;
+	padding: 30px;
+	font-size: 30px;
+}
+
+.grid-order-item:nth-child(3){
+	background: lightblue;
+	order: 4;
+}
+
+.grid-order-item:first-child{
+	background: rgb(255,0,0);
+	order: 5;
+}
+
+
+/*galeria practica*/
+.grid-container-gallery{
+	display: grid;
+	grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+	grid-auto-rows: 100px; /*recuerda definir este tambien */
+	grid-gap: 10px; /*esto es para que se separen de una de la otra */
+}
+
+.grid-item-gallery {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.grid-item-gallery:first-child{
+	grid-column: 1/3   ;
+}
+
+.grid-item-gallery:nth-child(3){
+	grid-column: span 1/2;
+	grid-row: 3/4; 
+}
+
+.grid-item-gallery:nth-child(6){
+	grid-row: 3/5 ;
+	grid-column:2/4 ;
+}
+
+.grid-item-gallery:nth-child(2){
+	grid-column: 2/4 ;
+	grid-row: 2/4 ;
+	order: 4;
+}
+
+.grid-item-gallery:nth-child(19){
+	grid-column: 3/2 ;
+	grid-row: 5/7  ;
+}
+
+/*grid-template-area*/
+.grid-template-area-container-ejemplo{
+	background: #444;
+	margin: 10px ;
+	display: grid;
+	grid-template-areas: 
+	"header header header" /*una fila con 3 columnas*/
+	"aside main main"
+	"aside main main"
+	"footer footer footer";
+	grid-template-columns: repeat(auto-fill,1fr);
+	height: 90vh;
+	border: 1px solid black;
+}
+
+.grid-template-area-item-ejemplo{
+	padding: 30px;
+}
+
+.grid-header{
+	background: #f96;
+	grid-area: header;
+}
+
+.grid-main{
+	background: #96f;
+	grid-area: main;
+}
+
+.grid-aside{
+	background: #888;
+	grid-area:aside;
+}
+
+.grid-footer{
+	background: #6f9;
+	grid-area: footer;
+}
+
+#primernav li{
+	display: inline-block;
+}
+
+
+/* PODEMOS DEFINIR NOMBRE DE LAS LINEAS DE TEMPLATE  */
+.grid-container-linea{
+	display: grid;
+	grid-template-columns: 
+	[linea-izquierda] 150px   150px   150px [fin-main];
+	grid-template-rows: [first-line] 250px [second-line] 250px [third-line] 250px [first-line];
+	background: #333;
+	border: 1px solid black,
+}
+
+.grid-item-linea{
+	background: #999;
+	border: 1px solid black;
+}
+.grid-item-linea:first-child{
+	background: lightgreen;
+	grid-row: first-line / third-line;
+	grid-column: linea-izquierda / fin-main; /*es lo mismo que poner 1/4*/
+}
+/*Fin grid*/
+
+
+/*Subgrid*/
+.grid-contenedor-sub{
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	grid-template-rows: repeat(4, 1fr);
+	gap: 10px;
+	padding: 10px;
+	justify-items: stretch;
+	justify-content: space-evenly;
+	align-items: stretch;
+	align-content: space-evenly;
+	border: 2px solid #000;
+	margin: 20px;
+}
+
+.grid-item-sub{
+	background-color: #48e;
+	color: #fff;
+	font-size: 20px;
+	max-width: 100%;
+	border-radius:16px;
+	display: flex;
+	justify-content: center;
+	padding: 20px;
+}
+
+.grid-item-sub:first-child{
+	grid-area: 3/1/ span 2/span 2;
+	/* grid-row: 2 / 2 span;
+    grid-column: 2 / 2 span; */
+	display: grid;
+	grid-template-columns: subgrid;
+	grid-template-rows: subgrid;
+	gap: 10px;
+	background-color: transparent;
+	padding: 0;
+}
+
+.subgrid-item{
+	background-color: #e66;
+	padding: 20px;
+	border-radius: 18px;
+	text-align: center;
+	width: 250px;
+}
+
+.subgrid-item:first-child{
+	order: 2;
+	background-color: #caff7c;
+}
+/*Fin subgrid*/
+
+/*propiedades multicolumna css*/
+.newspaper {
+	column-count: 3;
+	column-gap: 40px;
+	column-rule: 5px solid rgb(128, 99, 255);
+	margin: 10px 0;
+}
+
+/*Fin propiedades multicolumna css*/
+
+/*Animaciones*/
+#TITANIMACIONES{
+	padding: 10px;
+	margin: 20px auto;
+	text-align: center;
+	border: 1px solid transparent;
+	box-shadow: 1px 1px 20px 5px #c5e8ff ;
+	text-shadow: 1px 1px 10px #c6c6c6;
+	background:linear-gradient(to bottom, transparent, #111 );
+	color: #fff;
+}
+
+/*primer ejemplo*/
+.animation-sample-container{
+	background: #668 ;
+	padding: 20px 5px;
+}
+
+.animation-sample-box{
+	margin: 20px;
+	width: 90px;
+	height: 90px;
+	background:  red; 
+	animation-name: desplazamiento-sample;
+	animation-duration: 2s;
+	position: relative;
+}	
+
+@keyframes desplazamiento-sample {
+	from {
+		left: 0%;
+	}
+	to {
+		left: 90%;
+	}
+}
+
+/*animation-duration*/
+.animation-duration-container{
+	background: slateblue ;
+	padding: 20px 5px;
+}
+
+.animation-duration-item{
+	margin: 20px;
+	width: 90px;
+	height: 90px;
+	background: lightgreen; 
+	animation-name: mover-duration;
+	animation-duration: 3s;
+	position: relative;
+}	
+
+@keyframes mover-duration {
+	0% {
+		left: 0;
+		background: lightblue;
+	}
+	50%{
+		left: 50%;
+		background:red;
+	}
+	100% {
+		left: 90%;
+		background: green;
+	}
+}
+
+
+/*animation-iteration-count*/
+.animation-iteration-count-container{
+	background: orange ;
+	padding: 20px 5px;
+}
+
+/*caja*/
+.animation-iteration-count-item{
+	margin: 20px;
+	width: 90px;
+	height: 90px;
+	background: lightgray; 
+	animation-name: repeticion-count;
+	animation-duration: 2s;
+	animation-iteration-count:3;
+	position: relative;
+}
+
+/*animaciones */
+@keyframes repeticion-count {
+	0% {
+		left: 0;
+		background: lightblue;
+	}
+	50%{
+		left: 50%;
+		background:red;
+	}
+	100% {
+		left: 90%;
+		background: green;
+	}
+}
+
+
+/*animation direction*/
+
+/*alternate*/
+.animation-direction-alternate-container{
+	background: #123;
+	padding: 10px 20px;
+}
+.animation-direction-alternate-item{
+	width: 70px;
+	height: 70px;
+	margin: 10px;
+	background: lightgray;
+	position: relative;
+	animation-name: alterna-animation;
+	animation-duration: 3s;
+	animation-direction:alternate;
+	animation-iteration-count: 2;
+}
+@keyframes alterna-animation{
+	0%{
+		left: 0;
+		background: #d09eff;
+	}
+	50%{
+		left: 50%;
+		background: #aaffff;
+	}
+	100%{
+		left: 90%;
+		background: #7354ff;
+	}
+}
+
+
+/*propiedad reverse*/
+.animation-direction-reverse-container{
+	background: violet;
+	padding: 10px 20px;
+
+}
+
+.animation-direction-reverse-item{
+	width: 70px;
+	height: 70px;
+	margin: 10px;
+	background: lightyellow;
+	position: relative;
+	animation-name: reverse-animation;
+	animation-duration: 3s;
+	animation-direction:reverse;
+	animation-iteration-count: 2;
+}
+
+@keyframes reverse-animation{
+	0%{
+		left: 0;
+		background: rgb(118, 255, 136);
+	}
+	50%{
+		left: 50%;
+		background: rgb(95, 59, 255);
+	}
+	100%{
+		left: 90%;
+		background: #3b48ff;
+	}
+}
+
+
+
+/* alternate-reverse*/
+.animation-direction-alternate-reverse-container{
+	background: blueviolet;
+	padding: 10px 20px;
+}
+
+.animation-direction-alternate-reverse-item{
+	width: 70px;
+	height: 70px;
+	margin: 10px;
+	background: lightgray;
+	position: relative;
+	animation-name: alternate-reverse-animation;
+	animation-duration: 3s;
+	animation-direction: alternate-reverse;
+	animation-iteration-count: 2;
+}
+
+@keyframes alternate-reverse-animation{
+	0%{
+		left: 0;
+		background: black;
+	}
+	50%{
+		left: 50%;
+		background: #0077ff;
+	}
+	100%{
+		left: 90%;
+		background: white;
+	}
+}
+
+/*animation-fill-mode*/
+/*forwards;*/
+.animation-fill-mode-forwards-container{
+	background: #888;
+	padding: 10px 20px;
+}
+.animation-fill-mode-forwards-item{
+	width: 70px;
+	height: 70px;
+	margin: 10px;
+	background: lightgray;
+	position: relative;
+	animation-name: forward-animation;
+	animation-duration: 3s;
+	animation-iteration-count: 2;
+	animation-fill-mode: forwards;
+}
+@keyframes forward-animation{
+	0%{
+		left: 0;
+		background: greenyellow;
+	}
+	50%{
+		left: 50%;
+		background: blueviolet;
+	}
+	100%{
+		left: 90%;
+		background: tomato;
+	}
+}
+
+
+/*backwards;*/
+.animation-fill-mode-backwards-container{
+	background: #888;
+	padding: 10px 20px;
+
+}
+.animation-fill-mode-backwards-item{
+	width: 70px;
+	height: 70px;
+	margin: 10px;
+	background: lightgray;
+	position: relative;
+	animation-name: backwards-animation;
+	animation-duration: 3s;
+	animation-iteration-count: 2;
+	animation-fill-mode:backwards;
+}
+
+@keyframes backwards-animation{
+	0%{
+		left: 0;
+		background: yellow;
+	}
+	50%{
+		left: 50%;
+		background: green;
+	}
+	100%{
+		left: 90%;
+		background: tomato;
+	}
+}
+
+
+/*fill-mode:both;*/
+.animation-fill-mode-both-container{
+	background: #888;
+	padding: 10px 20px;
+}
+
+.animation-fill-mode-both-item{
+	width: 70px;
+	height: 70px;
+	margin: 10px;
+	background: lightgray;
+	position: relative;
+	animation-name: both-animation;
+	animation-duration: 3s;
+	animation-direction:alternate;
+	animation-iteration-count:3;
+	animation-fill-mode:both;
+	animation-delay: 5s ;
+}
+
+@keyframes both-animation{
+	0%{
+		left: 0;
+		background: #000;
+	}
+	50%{
+		left: 50%;
+		background: #9b5;
+	}
+	100%{
+		left: 90%;
+		background: #8b1;
+	}
+}
+
+
+/*Animation timing function*/
+.animation-timing-function-container{
+	background-color: #adadad;
+	padding: 10px 5px;
+	width: 90%;
+	box-shadow: 0 0 10px 0 #000a;
+}
+
+@keyframes animar-timing-function{
+	from{
+		left: 0;
+	}
+	to{
+		left: 70%;
+	}
+}
+
+/*ease*/
+.animation-timing-function-ease-item{
+	position: relative;
+	left: 0;
+	background-color: #000;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	animation-name: animar-timing-function;
+	animation-duration: 2s;
+	animation-timing-function: ease;
+}
+
+/*linear*/
+.animation-timing-function-linear-item{
+	position: relative;
+	left: 0;
+	background-color: #000;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	animation-name: animar-timing-function;
+	animation-duration: 2s;
+	animation-timing-function: linear;
+}
+
+/*ease-in*/
+.animation-timing-function-ease-in-item{
+	position: relative;
+	left: 0;
+	background-color: #000;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	animation-name: animar-timing-function;
+	animation-duration: 2s;
+	animation-timing-function: ease-in;
+}
+
+/*ease-out*/
+.animation-timing-function-ease-in-item{
+	position: relative;
+	left: 0;
+	background-color: #000;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	animation-name: animar-timing-function;
+	animation-duration: 2s;
+	animation-timing-function: ease-out;
+}
+
+/*ease-out*/
+.animation-timing-function-ease-out-item{
+	position: relative;
+	left: 0;
+	background-color: #000;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	animation-name: animar-timing-function;
+	animation-duration: 2s;
+	animation-timing-function: ease-out;
+}
+
+/*ease-in-out*/
+.animation-timing-function-ease-in-out-item{
+	position: relative;
+	left: 0;
+	background-color: #000;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	animation-name: animar-timing-function;
+	animation-duration: 2s;
+	animation-timing-function: ease-in-out;
+}
+
+
+/*cubic bezier*/
+.animation-cubic-bezier-container{
+	padding: 10px 20px;
+	background:#fef;
+}
+.animation-cubic-bezier-item{
+	width: 80px;
+	height: 80px;
+	margin: 10px;
+	background: lightgray;
+	left: 0;
+	position: relative;
+	animation-name: curvabesier;
+	animation-direction: alternate;
+	animation-duration: 4s;
+	animation-fill-mode: forwards; 
+	animation-iteration-count:infinite;
+	animation-timing-function: cubic-bezier(1,.39,0,.97);
+}
+
+@keyframes curvabesier{
+0%{
+	left: 0;
+	background: lightgreen;
+}
+40% {
+	left: 50%;
+	background:green;
+}
+80% {
+	left: 80%;
+	background: black;
+	}
+}
+
+/*animation-play-state*/
+.animation-play-state-container{
+	background-color: #fff;
+	border-radius: 20px;
+	border: 1px solid #000;
+}
+
+.animation-play-state-item{
+	background-color: #48e;
+	height: 100px;
+	width: 100px;
+	margin: 10px;
+	border-radius: 15px;
+	width: 10%;
+	animation-name: animation-play-state;
+	animation-duration: 2s;
+	animation-fill-mode: forwards;
+	animation-iteration-count: 2;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+}
+
+.animation-play-state-item:active{
+	animation-play-state: paused;
+}
+
+@keyframes animation-play-state{
+	from{
+		width: 10%;
+	}	
+	to{
+		width: 90%;
+		background-color: #f90;
+	}
+}
+
+/*Fin animaciones*/

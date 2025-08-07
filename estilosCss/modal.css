@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;   
+    box-sizing: border-box;
+    width: 100vw;
+    height: 100vh;
+}
+
+.modal{
+    position: absolute;
+    background-color: #0009;
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.modal__content{
+    position: relative;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.modal__title{
+    margin-top: 10px;
+}
+
+.modal__close-button{
+    background-color: #000;
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: #fff;
+    padding:  4px 12px;
+}

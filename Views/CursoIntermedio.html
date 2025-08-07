@@ -1,0 +1,2730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso intermedio CSS</title>
+    <link rel="stylesheet" href="/estilosCss/style.css">
+    <link rel="stylesheet" href="/estilosCss/cursoIntermedio.css">
+</head>
+
+<body>
+    <div class="titulo-general-intermedio-avanzado">
+        <h1>Curso intermedio CSS:</h1>
+    </div>
+    <!--selectores-->
+    <div class="contenedor-selectores">
+        <h2>Lista de selectores: </h2>
+        <ol class="estilos-Listas" style="list-style-type:circle;margin-left:21px; ">
+            <li><b>universal (*):</b> Coincide con elementos de cualquier tipo.</li>
+            <li><b>selector de tipo(h1,button,p,span,etc):</b>selecciona elementos por nombre de nodo o
+                etiqueta.</li>
+            <li><b>clases(.nombre):</b> Buscan un elemento basado en el contenido de su atributo <code
+                    >class</code></li>
+            <li><b>id(#nombre):</b> Buscan un elemento basado en el contenido del atributo <code
+                    >ID</code>. </li>
+            <li><b>atributo:</b> coincide con los elementos en función de la presencia o el valor de un atributo
+                determinado.</li>
+            <li><b>descendientes(h2 p, .miclase h2, etc):</b> Combina dos selectores tales que el selector
+                combinado incluye sólo los elementos que coinciden con el segundo selector para los que hay un
+                elemento ancestro que coincide con el primer selector.</li>
+            <li><b>elemento.clase</b> permiten seleccionar elementos HTML que pertenecen a una clase específica.
+            </li>
+        </ol>
+        <hr>
+    </div>
+
+
+    <!--Selector de atributo-->
+    <div class="selector-atributo">
+        <!--Elementos en lineas y bloque -->
+        <h2>Selector de atributo</h2>
+        <p>Coincide con los elementos en función de la presencia o el valor de un atributo determinado. </p>
+        <p>El selector <b>[attribute]</b> selecciona los elementos que tienen el atributo attr.</p>
+        <h3>Atributos:</h3>
+        <p>El selector <b>[attribute ="value"]</b> Selecciona los elementos cuyo atributo attr tenga exactamente el valor value.</p>
+        <div class="ejemplo-selector-atributo">
+            <img src="/imagenes/lion.jpg" alt="lion">
+        </div>
+        <h3>[attr$=value]</h3>
+        <p>Selecciona los elementos cuyo atributo attr cuyo valor tiene el sufijo (seguido) de value(termina con).</p>
+        <div class="ejemplo-selector-atributo-especifico">
+            <img src="/imagenes/ele.png" alt="lion">
+        </div>
+
+        <h3>[attr^=value]</h3>
+        <p>Selecciona los elementos cuyo atributo attr tenga un valor prefijado por value(empieza con).</p>
+        <div class="ejemplo-selector-atributo-especifico-inicio">
+            <img src="/imagenes/buck.jpg" alt="lion">
+        </div>
+
+
+        <a class="estilos-link" href="https://developer.mozilla.org/es/docs/Web/CSS/Attribute_selectors"
+            target="_blank"> Para mas información consulte aqui </a> <!--esto es un elemento en linea-->
+        <hr />
+    </div>
+
+    <div class="selectores-descendientes">
+        <h2>Selectores descendientes: </h2>
+        <p>Un elemento HTML es descendiente de otro cuando se encuentra contenido dentro de las etiquetas de apertura y cierre del otro elemento. En otras palabras el elemento descendiente se encuentra anidado dentro de otro elemento.</p>
+        <p>El <b>combinador descendiente</b> combina dos selectores tales que el selector combinado incluye sólo los elementos que coinciden con el segundo selector para los que hay un elemento ancestro que coincide con el primer selector. </p>
+
+        <div class="ejemplo-selector-descendiente">
+            <div>
+                <img src="/imagenes/caballo.jpg" alt="caballo">
+            </div>
+        </div>
+    </div>
+
+    <!--Selectores de hijos-->
+    <div class="contenedor-selectores-hijos">
+        <h2>Selectores de hijos</h2>
+        <p>El combinador <code> > </code> separa a dos selectores y busca solo a los elementos que coindicen con el segundo selector y que son hijos directos del primero.</p>
+
+        <div class="ejemplo-selector-atributo-hijo">
+            <div>
+                <div>
+                    <img src="/imagenes/buck.jpg" alt="ciervo">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Selectores de hermanos adyacentes-->
+    <div class="contenedor-selectores-adyacentes">
+        <h2>Selectores de hermanos adyacentes</h2>
+        <p>Se hace referencia a este selector como selector adyacente o selector del próximo hermano. Sólo seleccionará un elemento especificado que esté inmediatamente después de otro elemento especificado. Es decir un elemento que este al lado del otro.</p>
+        <div class="ejemplo-selector-atributo-hermanoadyacente">
+                <div class="carta-1">
+                    <div>Carta 1</div>
+                </div>
+
+                <div class="carta-2">
+                    <div>Carta 2</div>
+                </div>
+
+                <div class="carta-3">
+                    <div>Carta 3</div>
+                </div>
+        </div>
+    </div>
+
+    <!--Selectores de hermanos generales-->
+    <div class="contenedor-selectores-generales">
+        <h2>Selectores de hermanos generales</h2>
+        <p>El combinador <code> ~ </code> separa dos selectores y selecciona el segundo elemento sólo si está precedido por el primero y ambos comparten un padre común.</p>
+        <div class="ejemplo-selector-atributo-hermano-general">
+                <div class="carta-1-general">
+                    <div>Carta 1</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+
+                <div class="carta-2-general">
+                    <div>Carta 2</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+
+                <div class="carta-3-general">
+                    <div>Carta 3</div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                </div>
+        </div>
+    </div>
+
+    <!--Combinaciones-->
+    <div class="contenedor-combinadores">
+        <h2>Combinaciones selectores</h2>
+        <h3>Seleccionar varios elementos: </h3>
+        <p>El selector de lista CSS <code>( ,)</code> se utiliza para seleccionar todos los elementos coincidentes. Separe el nombre de cada elemento con una coma.</p>
+        <div class="ejemplo-seleccionar-v-elementos">
+            <div class="carta-1-coma">
+                <div>Carta 1</div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>
+        
+            <div class="carta-2-coma">
+                <div>Carta 2</div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>
+        </div>
+
+        <h3>Seleccionar por medio de clases</h3>
+        <p>Puede apuntar solo a esos elementos de un tipo especifico que tienen una cierta clase</p>
+        <p>Modifica los parrafos con clase content</p>
+        <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/css-rule_target_elements_class.jpeg" alt="">
+        <p>Coincide con los elementos en función de la presencia o el valor de un atributo determinado.</p>
+        <input type="text" placeholder="Texto" class="edit-input">
+        <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/Form_input[type=text].jpeg" alt="">
+        <p class="parrafo1">Primer Parrafo(elemento p) con clase parrafo1 </p>
+        <b class="parrafo1">Segundo texto(elemento b) con clase parrafo1</b>
+        <img class="imagenes-tuto" src="/imagenes/claseconElemento.PNG" alt="imagen selector" style="height: 200px;">
+    </div>
+
+
+    <!--ejemplos de combinadores y selectores-->
+    <div class="contenedor-ejemplos-combinadores">
+        <hr>
+        <h2>Ejemplo usando selectores</h2>
+        <b class="second">Clase compartida</b>
+        <p class="second">Clase compartida</p>
+        <p id="hola">Utilizando ID(selector unico) </p>
+        <h3>Selector especifico o de atributo => input[type="input"]</h3>
+        <h3 flor="frances">ESTO SERA UN ATRIBUTO o cualquiera que quiera con esta estructura en css
+            [flor="frances"] </h3>
+        <h2>Selector de descendecia h3 b small</h2>
+        <h3>Cambiar elementos<b> <small>Especificos</small> </b> </h3>
+        <h2>Selector de descendencia p b</h2>
+        <p> La bonificacion <b>BONIFICACION</b> o no puede serlo nose</p>
+
+        <hr>
+        <h2>Mas sobre selectores </h2>
+        <p>Aqui veremos mas sobre selectores <a target="_blank" href="/Views/selectores.html">Ingresa</a></p>
+        <p><a class="estilos-link" target="_blank" href="https://developer.mozilla.org/es/docs/Web/CSS/Child_combinator">Documentación.</a></p>
+    </div>
+
+    <!--contenedor de inherit y propiedades relacionadas-->
+    <div class="contenedor-herencia">
+        <hr>
+        <h2>inherit</h2>
+        <p>Es un valor permitido en todas las propiedades CSS. Hace que el elemento al cual se aplica tome el valor calculado(inherit o initial) de la propiedad de su elemento padre.</p>
+        <p>Si usamos esta propiedad nosotros podemos heredar el color del elemento anterior al actual:</p>
+        <h2>initial</h2>
+        <p>Es un valor permitido en todas las propiedades CSS(por defecto). Fuerza la utilización del valor inicial de la propiedad para el elemento al cual se aplica.</p>
+        <h2>unset</h2>
+        <p>Restablece una propiedad a su valor heredado si hereda naturalmente de su padre, y a su valor inicial en caso contrario.</p>
+        <h2>revert</h2>
+        <p>Revierte el valor en cascada de la propiedad de su valor actual al valor que tendría si el origen del estilo actual no hubiera realizado cambios en el elemento actual.</p>
+        <div class="ejemplo-propiedad-inherit">
+            <div class="carta-1-inherit">
+                <h1>Carta</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>
+        </div>
+    </div>
+
+    <!--Especificación-->
+    <div class="contendor-especifidad">
+        <hr>
+        <div>
+            <h2 class="titulito" id="ALTO">ESPECIFIDAD</h2>
+            <p>La especificidad es la manera mediante la cual los navegadores deciden qué valores de una propiedadCSS son más relevantes para un elemento y, por lo tanto, serán aplicados. </p>
+            <p>Cuando se emplea <code>!important</code> en una declaración de estilo, estadeclaración sobrescribe a cualquier otra. </p>
+            <img src="/IMAGENES_SOLOLEARN_CSS/CSS_RULE-ESPECIFICIDAD_2.jpeg">
+            <img src="/IMAGENES_SOLOLEARN_CSS/CSS_RULE-ESPECIFICIDAD.jpeg">
+            <p>El elemento que se va a estilizar será el ultimo ya que se CSS es una hoja de estilos en cascada. Entre mas especifico seamos en nuestra hoja de estilo, ese estilo es el que se va a seleccionar para aplicar en un elemento. Como por ejemplo, el <b>ID</b> es más especifico que una <b>clase</b>.</p>
+            <h3>Ejemplo</h3>
+            <p class="ESPECIFIDAD">CAMBIAMOS DE COLOR TRES VECES EL ULTIMO CUENTA YA QUE ES CASCADA</p>
+        </div>
+    </div>
+
+    <div class="contenedor-lista-pseudoclases">
+        <hr>
+        <!--Lista  de pseudoclases-->
+        <h2>Lista de Pseudoclases</h2>
+        <p>Es una palabra clave que se añade a los selectores y que especifica un estado especial del elemento seleccionado. Por ejemplo, <code >:hover</code> aplicará un estilo cuando el usuario haga hover sobre el elemento especificado por el selector.</p>
+        <ul class="estilos-Listas">
+            <li><mark>:active</mark>: Selecciona el enlace activo</li>
+            <li><mark>:checked</mark>Coincide con cualquier elemento <code >input</code> or <code >option</code> que es verificado</li>
+            <li><mark>:focus</mark>: Selecciona el elemento que se enfoca. Más utilizado para elementos de formulariocomo input</li>
+            <li><mark>:hover</mark>: Es activado cuando el usuario pasa el mouse por encima</li>
+            <li><mark>:link</mark>: Selecciona cualquier enlace no visitado</li>
+            <li><mark>:visited</mark>: Selecciona todos los enlaces visitados</li>
+            <li><mark>:first-child</mark>Selecciona el elemento que es el primer hijo de su padre (entre un grupo elementos hermanos)</li>
+            <li><mark>:last-child</mark>Selecciona cualquier elemento que sea el último hijo de su padre</li>
+            <li><mark>nth-child(2)</mark>Selecciona cualquier elemento que sea el segundo hijo de su padre, podemosseleccionar el hijo escribiendo el parametro dentro del parentesis</li>
+            <li><mark>:nth-last-child(2)</mark>Selecciona cualquier elemento que sea el segundo hijo de su padre,contando desde el final</li>
+            <li><mark>p:nth-last-of-type(2)</mark> Selecciona cualquier elemento <code >p</code> que sea el segundo elemento de su padre, contando desde el final</li>
+            <li><mark>p:nth-of-type(2)</mark> Selecciona cualquier elemento <code >p</code> que sea el segundo elemento <code >p</code> de su padre</li>
+            <li><mark>p:only-of-type</mark> Selecciona cualquier elemento <code >p</code> que sea el único hijo de su padre</li>
+            <li><mark>p:only-child</mark> Selecciona cualquier elemento <code >p</code> que sea el único hijo de su padre</li>
+            <li><mark>:default</mark> Selecciona elementos de formulario que son predeterminados en un grupo de elementos relacionados</li>
+            <li><mark>:disabled</mark> Selecciona cualquier elemento que esté deshabilitado. Más utilizado para elementos de formulario</li>
+            <li><mark>:empty</mark>Selecciona cualquier elemento que no tenga hijos (incluidos nodos de texto) </li>
+            <li><mark>:enabled</mark>Selecciona cualquier elemento habilitado. Más utilizado para elementos deformulario</li>
+            <li><mark>:first</mark> Representa la primera página de un documento impreso (utilizado con la regla @Page)</li>
+            <li><mark>:first-of-type</mark> Selecciona el primer elemento de su tipo entre un grupo de elementoshermanos</li>
+            <li><mark>:fullscreen</mark>Selecciona cualquier elemento que esté actualmente en modo de pantalla completa</li>
+            <li><mark>:indeterminate</mark>Selecciona cualquier elemento de formulario que esté en un estadoindeterminado </li>
+            <li><mark>:in-range</mark> Seleccione cualquier elemento <code>input</code> con un valor dentro del límitede rango especificado</li>
+            <li><mark>:invalid </mark>Selecciona elementos de formulario no válidos</li>
+            <li><mark>p:lang()</mark> Selecciona cualquier elemento <code >p</code> con un atributoLang igual a "It" (italiano)</li>
+            <li><mark>p:last-of-type</mark> Selecciona cualquier elemento <code >p</code>que sea elúltimo elemento <code >p</code> de su padre</li>
+            <li><mark>:left</mark>Representa todas las páginas de la izquierda de un documento impreso (utilizado con laregla @Page)</li>
+            <li><mark>:not(p)</mark>Selecciona cualquier elemento que no sea un elemento <code >p</code></li>
+            <li><mark>:dir()</mark> Selecciona cualquier elemento con la dirección de texto especificada</li>
+            <li><mark>:optional</mark> Selecciona cualquier elemento <code >input</code>,sin unatributo "required"</li>
+            <li><mark>:out-of-range</mark>Selecciona cualquier elemento <code >input</code>con unvalor fuera del límite de rango especificado</li>
+            <li><mark>:read-only</mark> Selecciona elemento input con el atributo "Readonly" especificado</li>
+            <li><mark>:read-write</mark>Selecciona elementos <code >input</code> editables</li>
+            <li><mark>:required</mark>: Selecciona elementos <code >input</code> con elatributo "required" especificado</li>
+            <li><mark>:right</mark> Representa todas las páginas de la derecha de un documento impreso(utilizado con laregla @Page)</li>
+            <li><mark>:scope (en-US) </mark>Selecciona elementos que son un punto de referencia o alcance.</li>
+            <li><mark>:target</mark>Selecciona el elemento de destino activo actual</li>
+            <li><mark>:valid</mark>Selecciona todos los elementos <code >input</code> con un valor "valid"</li>
+        </ul>
+        <hr>
+    </div>
+
+    <div class="contenedor-pseudoclases">
+        <h1>Pseudoclases</h1>
+
+        <div class="contenedor-pseudoclase-hover">
+            <h2>Hover: </h2>
+            <p>Generalmente se activa cuando el usuario se desplaza sobre un elemento con el cursor (puntero del mouse).</p>
+            <div class="contenedor-pseudoclase oculto">
+                <h5>Mostrar contenido</h5>
+                <p>Se muestra el parrafo</p>
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-active">
+            <h2>:Active</h2>
+            <p>Representa un elemento (como un botón) que el usuario está activando. Cuando se usa un mouse, la "activación" generalmente comienza cuando el usuario presiona el botón primario del mouse y termina cuando se suelta.</p>
+            <div class="caja-active-1">
+                Buenas noches
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-first-child">
+            <h2>First child: </h2>
+            <p>Representa el primer elemento entre un grupo de elementos hermanos.</p>
+            <div class="contenedor-pseudoclase primero">
+                <p>Primer Parrafo</p>
+                <p>Segundo parrafo</p>
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-last-child">
+            <h2>Last-child: </h2>
+            <p>Representa el último elemento entre un grupo de elementos hermanos.</p>
+            <div class="contenedor-last-child-1">
+                <p>Primer elemento</p>
+                <p>Elemento de en medio</p>
+                <p>ultimo elemento</p>
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-nth-child">
+            <h2>nth-child()</h2>
+            <p>Coincide con uno o más elementos en función de su posición entre un grupo de hermanos.</p>
+            <div class="contenedor-nth-child-1">
+                <p>Primer elemento</p>
+                <p>Elemento de en medio</p>
+                <p>ultimo elemento</p>
+            </div>
+            <h2>Valores de palabras clave</h2>
+            <h3>odd</h3>
+            <p>Representa elementos cuya posición numérica en una serie de hermanos es impar: 1, 3, 5, etc.</p>
+            <ul class="lista-seleccion-1">
+                <li>elemento 1</li>
+                <li>elemento 2</li>
+                <li>elemento 3</li>
+                <li>elemento 4</li>
+                <li>elemento 5</li>
+                <li>elemento 5</li>
+                <li>elemento 6</li>
+                <li>elemento 7</li>
+                <li>elemento 8</li>
+            </ul>
+
+            <h3>even</h3>
+            <p>Representa elementos cuya posición numérica en una serie de hermanos es par: 2, 4, 6, etc.</p>
+            <ul class="lista-seleccion-2">
+                <li>elemento 1</li>
+                <li>elemento 2</li>
+                <li>elemento 3</li>
+                <li>elemento 4</li>
+                <li>elemento 5</li>
+                <li>elemento 5</li>
+                <li>elemento 6</li>
+                <li>elemento 7</li>
+                <li>elemento 8</li>
+            </ul>
+            <h3>Notación funcional</h3>
+            <p>Lo utilizamos para saltarnos varios elementos: </p>
+            <ul class="lista-seleccion-3">
+                <li>elemento 1</li>
+                <li>elemento 2</li>
+                <li>elemento 3</li>
+                <li>elemento 4</li>
+                <li>elemento 5</li>
+                <li>elemento 5</li>
+                <li>elemento 6</li>
+                <li>elemento 7</li>
+                <li>elemento 8</li>
+            </ul>
+            <h2>nth-of-type</h2>
+            <p>selecciona uno o más elementos de un tipo dado, en función de su posición entre un grupo de hermanos.</p>
+            <ul class="lista-seleccion-4">
+                <li>elemento 1</li>
+                <b>elemento b</b>
+                <li>elemento 2</li>
+                <li>elemento 3</li>
+                <li>elemento 4</li>
+                <li>elemento 5</li>
+                <li>elemento 5</li>
+                <li>elemento 6</li>
+                <li>elemento 7</li>
+                <li>elemento 8</li> 
+            </ul>
+            <h2>not()</h2>
+            <p>representa elementos que no coinciden con una lista de selectores. Como evita que se seleccionen elementos específicos, se lo conoce como la pseudoclase de negación.</p>
+            <ul class="lista-seleccion-5">
+                <li>elemento 1</li>
+                <li>elemento 2</li>
+                <li>elemento 3</li>
+                <li>elemento 4</li>
+                <li>elemento 5</li>
+                <li class="excluido">elemento 5</li>
+                <li>elemento 6</li>
+                <li>elemento 7</li>
+                <li>elemento 8</li> 
+            </ul>
+            <h2>empty</h2>
+            <p>Representa cualquier elemento que no tenga hijos. Los hijos pueden ser nodos de elemento o texto (incluido el espacio en blanco).</p>
+            <div class="vacio"></div>    
+        </div>
+
+        <!--psuedoclase checked-->
+        <div class="contenedor-pseudoclase-checked">
+            <h2>:checked</h2>
+            <p>Coincide con cualquier elemento <code>input</code> o <code>option</code> que esté marcado.</p>
+            <form class="form-ejemplo">
+                <label for="">Acepta terminos y condiciones</label>
+                <input type="checkbox">
+            </form>
+        </div>
+        
+        <!--pseudoclasae link-->
+        <div class="contenedor-pseudolink">
+            <h2>:Visited</h2>
+            <p>Representa enlaces que el usuario ya ha visitado. </p>
+            <a class="link link-1" href="https://www.youtube.com" target="blank">div de prueba visitado</a>
+            <h2>:Link</h2>
+            <p>Representa un elemento que aún no se ha visitado.</p>
+            <a class="link link-2" href="//https.steam.com" target="blank">div de prueba</a>
+        </div>
+        <hr>
+
+        <!-- FOCUS -->
+        <div>
+            <h2>:Focus</h2>
+            <p>El estilo se aplica cuando el usuario esta interactuando con el input</p>
+            <div>
+                <input class="pseudofocus" type="text" name="">
+            </div>
+        </div>
+
+        <!-- LANG -->
+        <div>
+            <h2>:Lang</h2>
+            <p>es usado para cambiar la funcion, en que lenguaje lo quiere, tiene que tener la misma funcion </p>
+            <div class="content-form__input--lang">
+                <b lang="en">hello how are you</b>
+                <b>hola como estas</b>
+            </div>
+        </div>
+
+        <!--valid e invalid-->
+        <div>   
+            <h2>valid</h2>
+            <p>representa cualquier elemento <code>input</code> u otro elemento <code>form</code> cuyo contenido se valide satisfactoriamente.</p>
+            <h2>invalid</h2>
+            <p>representa cualquier elemento <code>input</code> u otro elemento <code>form</code> cuyos contenidos no se puedan validar</p>
+            <div class="ejemplo-invalid-valid">
+                <form>
+                    <label for="correo">Correo electronico</label>
+                    <input type="email" placeholder="correo.ejemplo@gmail.com">
+                </form>
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-is">
+            <h2>is()</h2>
+            <p> toma una lista de selectores como argumento y selecciona cualquier elemento que pueda ser seleccionado por uno de los selectores en esa lista.</p>
+            <p>Esta pseudoclase cambia la especifidad</p>
+            <div class="ejemplo-pseudo-is">
+                <p class="elemento-1">Primer elemento</p>
+                <p>elemento</p>
+                <p class="elemento-2">Segundo elemento</p>
+                <p>elemento</p>
+                <p class="elemento-3">Tercer elememto</p>
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-where">
+            <h2>where</h2>
+            <p>Toma una lista de selectores como argumento y selecciona cualquier elemento que pueda ser seleccionado por uno de los selectores de esa lista.</p>
+            <div class="ejemplo-where-pseudo">
+                <p class="element-1">Primer elemento</p>
+                <p>elemento</p>
+                <p class="element-2">Segundo elemento</p>
+                <p>elemento</p>
+                <p class="element-3">Tercer elemento</p>
+            </div>
+        </div>
+
+        <div class="contenedor-pseudoclase-has">
+            <h2>has</h2>
+            <p>Representa un elemento si cualquiera de los selectores, en relación con el <code>:scope</code> del elemento dado, que se pasa como parámetro, coincide con al menos un elemento. </p>
+            <div class="ejemplo-has-pseudo">
+                <p class="has-element-1">Primer elemento</p>
+                <p>elemento</p>
+                <p class="has-element-2">Segundo elemento</p>
+                <p>elemento</p>
+                <p class="has-element-3">Tercer elemento</p>
+            </div>
+            <h3>Combinaciones con selectores: </h3>
+            <p>Si hay un div que le continua al ul, modificamos este ul: </p>
+            <div class="combinaciones-has">
+                <ul>
+                    <li>elemento-1</li>
+                    <li>elemento-2</li>
+                    <li>elemento-3</li>
+                </ul>
+                <div></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!--pseudoelementos-->
+    <div class="contenedor-pseudoelementos">
+        <hr>
+        <div class="contenedor-lista-pseudoelementos">
+            <h2>Lista de pseudoelementos</h2>
+            <p>Los pseudo-elementos les permiten añadir estilos a una parte concreta a un elemento. Se representan con ::</p>
+            <ul class="estilos-Listas">
+                <li><mark>::after</mark> Inserta algo después del contenido del elemento especificado</li>
+                <li><mark>::before</mark>Inserta algo antes del contenido del elemento especificado</li>
+                <li><mark>::first-letter</mark>Selecciona la primera letra de cada elemento <code>p</code></li>
+                <li><mark>::first-line</mark>Selecciona la primera línea de cada elemento <code> p </code></li>
+                <li><mark>::placeholder</mark>Estiliza el texto placeholder del los elemento input o textarea</li>
+                <li><mark>::marker:</mark> Selecciona los marcadores de los elementos de la lista </li>
+                <li><mark>::spelling-error</mark> Estiliza un texto que el navegador ha marcado como deletreado incorrectamente</li>
+            </ul>
+        </div>
+
+        <div class="contenedor-pseudoelementos-ejemplos">
+            <hr>
+            <h2>Pseudoelementos</h2>
+            <div class="pseudoelemento-firts-letter">
+                <h2>::Firts letter</h2>
+                <p>Aplica estilos a la primera letra de la primera línea un <u>elemento de bloque</u>, sólo cuando no es precedido de otro contenido (como imágenes o tablas).</p>
+                <div class="contenedor-pseudoelemento first-letter">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro inventore voluptate perferendis ipsa quas
+                        dolores quis, quasi, ad reprehenderit ut, eos atque repellat accusamus accusantium obcaecati animi?
+                        Similique, consequuntur dolorum? </p>
+                </div>
+            </div>
+
+            <div class="pseudoelemento-first-line">
+                <h2>::Firts line</h2>
+                <p> aplica estilos a la primera línea de un <u>elemento de bloque</u> . Nótese que la longitud de la primera línea depende de muchos factores, incluyendo el ancho del elemento, el ancho del documento y el tamaño de fuente del texto.</p>
+                <div class="contenedor-pseudoelemento first-line">
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro inventore voluptate perferendis ipsa quas dolores quis, quasi, ad reprehenderit ut, eos atque repellat accusamus accusantium obcaecati animi? Similique, consequuntur dolorum? </p>
+                </div>
+            </div>
+            <div class="pseudoelemento-selection">
+                <h2>::selection</h2>
+                <p> aplica estilos a la parte de un documento que ha sido resaltada por el usuario (como hacer clic y arrastrar el ratón sobre el texto). </p>
+                <div class="contenedor-pseudoelemento">
+                    <p>Selecciona el texto </p>
+                </div>
+            </div>
+
+            <div class="pseudoelemento-placeholder">
+                <h2>::Placeholder</h2>
+                <p>representa el texto provisional en un elemento <code>input</code>  o un elemento <code>textarea</code>.</p>
+                <form class="placeholder-form">
+                    <input type="text" placeholder="Inserte nombre">
+                </form>
+            </div>
+
+            <div class="pseudoelemento-marker">
+                <h2>::marker</h2>
+                <p>selecciona la caja de marcadores de un elemento de la lista, que normalmente contiene una viñeta o un número.</p>
+                <ul class="ejemplo-pseudo-marker">
+                    <li>Producto 1</li>
+                    <li>Producto 2</li>
+                    <li>Producto 3</li>
+                    <li>Producto 4</li>
+                    <li>Producto 5</li>
+                </ul>
+            </div>
+
+            <div class="psuedoelementos-before-after">
+                <h2>Before and after</h2>
+                <h3>after</h3>
+                <p>Crear uno pseudo-elemento que es el último hijo del elemento seleccionado. Es comunmente usado para añadir
+                    contenido cosmético a un elemento con la propiedad content</p>
+                <h3>before</h3>
+                <p>crear uno pseudoelemento que es el primer hijo del elemento seleccionado. Es usado normalmente para añadir
+                    contenido estético a un elemento, usando la propiedad content</p>
+                <div class="contenedor-pseudo-before-after">
+                    <b class="elemento-b-f"> a </b>
+                </div>
+
+                <div class="contenedor-pseudo-before-after-1">
+                    <div class="circle-1">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--metodologia bem-->
+    <div class="contenedor-metodologia-bem">
+        <hr>
+        <h2>Metodologia BEM</h2>
+        <p>La metodología BEM (Block, Element, Modifier) es un enfoque para nombrar clases en CSS que promueve la organización, reutilización y mantenibilidad del código. </p>
+        
+        <div class="contenedor-ejemplo-metodologia-bem">
+            <ul class="lista">
+                <li class="lista__item item--danino">Sal</li>
+                <li class="lista__item">Papa</li>
+                <li class="lista__item">Harina</li>
+                <li class="lista__item item--importante">Agua</li>
+                <li class="lista__item">Leche</li>
+            </ul>
+
+            <ul class="lista listas--vieja">
+                <li class="lista__item item--danino">Sal</li>
+                <li class="lista__item">Papa</li>
+                <li class="lista__item">Harina</li>
+                <li class="lista__item item--importante">Agua</li>
+                <li class="lista__item">Leche</li>
+            </ul>
+
+            <ul class="lista">
+                <li class="lista__item item--danino">Sal</li>
+                <li class="lista__item item-neutral">Papa</li>
+                <li class="lista__item">Harina</li>
+                <li class="lista__item item--importante">Agua</li>
+                <li class="lista__item">Leche</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DISPLAY -->
+    <div class="contenedor-display">
+        <hr>
+        <div>
+            <h2>Display</h2>
+            <p>Esta propiedad especifica si un elemento es tratado como block or inline element y el diseño usado por sus hijos, como flow layout(Diseño de Flujo), grid(Cuadricula) o flex(Flexible).</p>
+            <h3>Valores de display: </h3>
+            <ul class="estilos-Listas">
+                <li><code>BLOCK :</code> Se comporta como un elemento en bloque ocupando todo el ancho de la página. si  quieres puedes hacer que el elemento sea en línea con la propiedad inline.</li>
+                <li><code>IN LINE :</code> No me deja dimensiones como alto o ancho y todo elemento que le coloquemos esta propiedad se ajustará respecto su contenido. Para colocarle dimensiones debemos convertir el elemento en bloque. </li>
+                <li><code>IN LINE-BLOCK:</code> Todo elemento en bloque se comporta como un elemento en línea y modifica las dimensiones del En cambio si a un elemento en línea se le aplicará esta propiedad, al elemento se podría modificar las dimensiones pero se sigue comportando como un elemento en línea elemento.</li>
+                <li><code>FLEX</code> </li>
+                <li><code>VISIBLE:</code> Es la propiedad que trae por defecto por ende si tenemos un contenedor más pequeño que el contenido, el contenido se va a desbordar. </li>
+                <li><code>AUTO:</code> detecta si el contenido sobrepasa el tamaño de la caja coloca un scroll. </li>
+                <li><code>SCROLL: </code> Coloca un escroll en la caja contenedora tanto horizontal como vertical.</li>
+                <li><code>HIDDEN:</code> oculto, oculta todo el contenido que se esta desbordando. </li>
+                <li><code>FLOW:</code> El elemento expone su contenido utilizando el diseño de flujo (diseño en bloque y en línea).</li>
+                <li><code>GRID</code></li>
+                <li><code>IN LINE FLEX</code></li>
+                <li><code>IN LINE GRID</code></li>
+                <li><code>IN LINE TABLE</code></li>
+                <li><code>LIST ITEM</code></li>
+            </ul>
+            
+            <h3 style="font-size: 21px; color: slateblue">En <mark>bloque</mark> modifican todo el contenido </h3>
+            <h3 style="font-size: 21px; color: slateblue">EN <mark>linea</mark> solo ocupan la proporcion delcontenido</h3>
+            <h3 style="font-size: 21px; color: slateblue">In <mark> line block</mark> modificamos las dimensiones de la caja , se comporta en linea pero podemos modificar tu tamaño</h3>
+            <h3 style="font-size: 21px; color: slateblue"><mark>Table cell</mark> se comporta en celdas</h3>
+        </div>
+    
+        <hr>
+        <h1 style="color: green;font-size: 21px">IN LINE</h1>
+        <p><code>In line</code> utiliza solamente el espacio necesario. <b>No podemos establecer margin, padding, height y width.</b> </p>
+        <div>
+            <div class="caja-inline"></div>
+            <div class="caja-inline"></div>
+            <div class="caja-inline"></div>
+        </div>
+        <p><code>In line-block</code> utiliza solamente el espacio necesario, pero podemos modificar el tamaño, padding o margin del elemento. <b>Podemos establecer margin, padding, height y width.</b> </p>
+        <div>
+            <div class="caja-inline-block"></div>
+            <div class="caja-inline-block"></div>
+            <div class="caja-inline-block"></div>
+        </div>
+                <h3> segundo ejemplo inline-block</h3>
+        <div>
+			<div class="contenedor-inline-block"> Lorem ipsum dolor sit amet <span>consectetur adipisicing elit. Fuga
+					optio</span> dolorem labore doloremque iure necessitatibus placeat repellat excepturi eos omnis
+				molestiae neque nesciunt ipsam sed, officiis et dignissimos fugit! Ea? Lorem ipsum dolor, sit amet
+				consectetur adipisicing elit. Quasi libero ipsum debitis natus, quod expedita velit ut ducimus unde
+				eveniet beatae deleniti? Placeat error repellendus consectetur dolore, odit totam porro! Lorem ipsum
+				dolor sit amet consectetur adipisicing elit. Dicta, consequatur quidem corporis incidunt ad totam
+				repudiandae maxime quos repellat, in atque. Eum expedita odio quas corporis natus magni dolorum quo.
+			</div>
+			<p>Menu de navegacion con inline-block => <a href="/Views/menuInlineBlock.html" target="_blank" class="estilos-link">Menu con inline-block</a></p>
+        </div>
+        <p><code>block</code>genera un cuadro de elemento de bloque.<b> Podemos establecer margin, padding, height y width.</b></p>
+        <div>
+            <div class="blocks"></div>
+            <div class="blocks"></div>
+            <div class="blocks"></div>
+        </div>
+        <hr />
+
+		<h3>Mas sobre Display</h3>
+		<p>Sabemos que existen elementos en bloque que ocupan todo el ancho de una pagina </p>
+		<p>Los elementos html no van a cambiarde propiedad block, con la propiedad display solo cambia el modo en que se
+			proyectan estos elementos</p>
+		<p><strong>display:none =></strong> el elemento desaparecera de la pantalla al igual que el espacio que esta
+			ocupando </p>
+		<p><strong>Visibility: hidden =></strong> oculta el elemento pero no quita el espacio que esta ocupando, los
+			elementos hijos tambien dejan de verse</p>
+		<p><a href="/Views/display.html" class="estilos-link" target="_blank">Mas sobre display</a></p>
+		<hr />
+    </div>
+
+            <!-- PROPIEDAD POSITION-->
+            <div class="contenedor-position">
+                <h2>Propiedad Position </h2>
+                <p>Esta propiedad especifica cómo un elemento es posicionado en el documento. Las propiedades top, right, bottom, y left determinan la ubicación final de los elementos posicionados.</p>
+                <p>El Sistema de Coordenadas de Página se utiliza en el diseño web para localizar y describir con
+                    precisión la posición de los elementos en una página. El punto de referencia (o origen) es la
+                    esquina superior izquierda.</p>
+                <ol class="estilos-Listas">
+                    <li>El eje x va de izquierda a derecha</li>
+                    <li>El eje y (o vertical) va de arriba a abajo</li>
+                </ol>
+                <h2>Lista de valores:</h2>
+                <ul class="estilos-Listas">
+                    <li>Static</li>
+                    <li>Relative</li>
+                    <li>Absolute</li>
+                    <li>Fixed</li>
+                    <li>Sticky</li>
+                </ul>
+                <hr />
+                <div class="posicionamiento-static">
+                    <h2>Static</h2>
+                    <p>El elemento es posicionado de acuerdo al flujo normal del documento. Las propiedades top, right, bottom, left, and z-index no tienen efecto.</p>
+                    <div>
+                        <div class="caja-static">Div con static</div>
+                    </div>
+                </div>
+
+                <div class="contenedor-position-relative">
+                    <h2>Relative </h2>
+                    <p>El elemento es posicionado de acuerdo al flujo normal del documento, y luego es desplazado con relación a sí mismo, con base en los valores de top, right, bottom, and left. El desplazamiento no afecta la posición de ningún otro elemento; por lo que, el espacio que se le da al elemento en el esquema de la página es el mismo como si la posición fuera static.</p>
+                    <img src="/IMAGENES_SOLOLEARN_CSS/position_relative-concepto_graphic.jpeg" class="imagenes-tuto" />
+                    <p>Relative hace que la posición estática del elemento sea la nueva referencia</p>
+                    <h3>Ejemplos: </h3>
+                    <p>Centrar elemento de tipo div => <a target="_blank" href="/Views/centrardiv.html">ejemplo centrar div</a></p>
+                    <div class="ejemplo-position-relative">
+                        <div class="caja-relative">
+                            Elemento relative
+                        </div>
+                        <div class="caja-relative-2">
+                            Elemento relative
+                        </div>
+                    </div>
+                    <p>Para mover un elemento utilzamos right y botton o left y top.</p>
+                </div>
+
+
+                <!--z-index-->
+                <div class="contenedor-z-indez">
+                    <h2>Z-INDEX</h2>
+                    <h3 style="font-size: 21px;"><mark>En el z index </mark> es la forma como colocamos un elemento encima de otro, en el eje z, el que tenga un valor mayor se coloca por delante de la pantalla o una capa adelante</h3>
+                    <p>El z index predeterminado es 0 si otro tiene 1 se va a superponer</p>
+                    <p>El z-index de los elementos no posicionado tienen el valor de auto, siempre los elementos posicionados van a estar encima de los elementos no posicionados</p>
+                    <p>El elemento con el z-index mas alto es que se va a mostrar en pantalla y con valores negativos estos son los que se colocaran atras de todas las capas de los elementos</P>
+                    <p>Es recomendable colocar valores de 1 a 10</p>
+                    <h3>Contexto de apilamiento: </h3>
+                    <p>El contexto de apilamiento es la conceptualización tridimensional de los elementos HTML a lo largo de un eje-Z imaginario relativo al usuario que se asume está de cara al viewport o página web. Los elementos HTML ocupan este espacio por orden de prioridad basado en sus atributos.</p>
+                    <img class="imagenes-tuto" src="/imagenes/z-index.png" alt="z index">
+                    <h2>Ejemplo con z-index</h2>
+                    <div class="contenedor-ejemplo-z-index">
+                        <div class="estatico-z">Elemento no posicionado</div>
+                        <div class="relativo-z"> Elemento relativo
+                            <div class="absolute-z">
+                                Tercer elemento absolute
+                            </div>
+                        </div>
+                        <div class="relativo-z-2">
+                            Elemento posicionado 2
+                        </div>
+                    </div>
+                
+                    <h3>Segundo ejemplo con relative y z-index</h3>
+                    <div class="caja-1-relative">
+                        <h3>CAJA 1</h3>
+                    </div>
+                    <div class="caja-2-relative">
+                        <h3>CAJA 2</h3>
+                    </div>
+                    <div class="caja-3-relative">
+                        <h3>CAJA 3</h3>
+                    </div>
+                    <div class="caja-4-relative">
+                        <h3>CAJA 4</h3>
+                    </div>
+                    <hr>
+                    <h3>Ejemplo contenedor padre e hijo</h3>
+                    <div class="contenedor">
+                        <div class="Hijo"></div>
+                    </div>
+                </div>
+                
+
+                <!-- position:absolute -->
+                <div>
+                    <h2>Position absolute</h2>
+                    <p>El elemento es removido del flujo normal del documento, sin crearse espacio alguno para el elemento en el esquema de la página. Es posicionado relativo a su ancestro posicionado más cercano, si lo hay; de lo contrario, se ubica relativo al bloque contenedor inicial.</p>
+                    <p>Para posicionar con precisión los elementos hijos en relación con la posición del padre, establece el
+                        padre a position: relative. Esto hace que la esquina superior izquierda del cuadro padre sea el
+                        nuevo punto de referencia (origen).</p>
+                    <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative-posicionamiento-hijos.jpeg">
+                    <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative-posicionamiento-hijos_2.jpeg">
+                    <p>Relative y absolute se utilizan en combinación para posicionar elementos hijos en relación a sus
+                        padres. Si el padre no tiene una posición establecida, la referencia será el antepasado más cercano
+                        con la propiedad establecida en relative.</p>
+                    <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/position_relative_y_absolute-posicionamiento-hijos.jpeg">
+                    <p>En la ultima afirmación si solo tomamos un hijo y el padre no esta posicionado tomara las medidas con respecto al origen </p>
+                    <p>Si los elementos con position:absolute no tienen un contenedor padre este va a tomar como referencia el document body</p>
+        
+                    <div class="position-absolute-ejemplo">
+                        elemento sin padre
+                    </div>
+                    <div class="position-absolute-ejemplo-padre">
+                        <div class="position-absolute-ejemplo-hijo">
+                            elemento con padre
+                        </div>
+                    </div>
+
+                    <h2>Ejemplo absolute y z-index</h2>
+                    <div class="contenedores-position-absolute">
+                        <div class="Box1-absolute">
+                            <h2>Box1</h2>
+                        </div>
+                        <div class="Box2-absolute">
+                            <h2>Box2</h2>
+                        </div>
+                        <div class="Box3-absolute">
+                            <h2>Box3</h2>
+                        </div>
+                    </div>
+                    <hr>
+                    <h2>Ejemplo con absolute y relative</h2>
+                    <div>
+                        <div class="contenedor-absolute-relative">
+                            <div class="Boxes1-absolute-relative">
+                                <h3>Box1</h3>
+                            </div>
+                            <div class="Boxes2-absolute-relative">
+                                <h3>Box2</h3>
+                            </div>
+                            <div class="Boxes3-absolute-relative">
+                                <h3>Box3</h3>
+                            </div>
+                            <div class="Boxes4-absolute-relative">
+                                <h3>Box4</h3>
+                            </div>
+                            <div class="Boxes5-absolute-relative">
+                                <h3>Box5</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <h2>Ejemplo ventana modal</h2>
+                    <a class="estilos-link" href="/Views/ventanaModal.html" target="_blank" rel="noopener noreferrer">Ir a ejemplo</a>
+                </div>
+
+                <!--fixed-->
+                <div>
+                    <h2>Posición Fixed: </h2>
+                    <p>El elemento es removido del flujo normal del documento, sin crearse espacio alguno para el elemento en el esquema de la página. Es posicionado con relación al bloque contenedor inicial establecido por el viewport. </p>
+                    <div class="caja-fixed">
+                        <p>Position:fixed.</p>
+                    </div>
+                </div>
+
+                <!--sticky-->
+                <div class="contenedor-position-sticky">
+                    <h2>Positión sticky: </h2>
+                    <p>El elemento es posicionado de acuerdo al flujo normal del documento, y luego es desplazado con relación a su ancestro que se desplace más cercano y su bloque contenedor</p>
+                    <h3>Ejemplo: </h3>
+                    <p>Se va a mover la caja hija a lo largo del contenedor padre.</p>
+                    <div class="box-sticky">
+                        <h4>Position: sticky</h4>
+                    </div>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing, elit. Pariatur qui, corporis doloribus autem placeat quaerat ex nostrum maiores enim et quam quisquam ipsa sit saepe ab, quasi! Corporis eveniet, quae.</p>
+                    </div>
+            
+                    <h3>Segundo ejemplos de sticky</h3>
+                    <p>Necesitamos de minimo top o left para que funcione, y funciona de forma relativa es decir que ocupa
+                        espacio en pantalla en cuanto sale de nuestra pantalla sale de manera fija </p>
+                    <p>Para el navegador de safiro para que funcione necistamos de position:-webkit-sticky</p>
+                    <div class="div-sticky">
+                        sticky position
+                    </div>
+                    <div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste enim magnam eius quaerat natus excepturi accusamus, provident doloribus. Ea, ut. Facilis minima ad voluptate. Iure quam adipisci exercitationem nesciunt cupiditate.</p>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloribus distinctio accusantium obcaecati neque numquam fugit voluptatibus cumque corporis aut earum facere vitae aliquam in, optio illo quidem, aperiam quas voluptatum.</p>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Earum quasi, impedit officiis quibusdam nisi officia voluptates dolorem exercitationem facere assumenda labore quisquam ducimus aliquid inventore repellat perferendis a distinctio sint!</p>
+                    </div>
+                </div>
+
+
+            </div>
+            
+            <!--float-->
+            <div class="contenedor-float">
+                <hr>
+                <h2> Propiedades de float </h2>
+                <div class="contenedor-ejemplo-float">
+                    <div class="primario-float">
+                        <h2>Float-left</h2>
+                        <p> Lorem, ipsum dolor, sit amet consectetur adipisicing elit. Eveniet place </p>
+                    </div>
+                    <div class="secundario-float">
+                        <h2>Float-right </h2>
+                        <p> Lorem ipsum dolor sit amet consectetur adipisicing elti.</p>
+                    </div>
+                </div>
+                <div class="ejemplo-img-float">
+                    <div class="img-right-float">
+                        <img src="/imagenes/image.jpg" alt="imagen"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro labore neque tempora itaque non libero, consectetur placeat sit, error ullam molestias ratione suscipit mollitia deserunt tempore fuga, maiores cumque veritatis Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod et quam incidunt assumenda magnam adipisci sit numquam eaque commodi nisi placeat praesentium, eveniet earum laborum architecto distinctio, repudiandae voluptatibus voluptatem. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Facilis cum non quam quos aperiam molestias rem quis dignissimos autem voluptate neque asperiores quod expedita, aspernatur, officiis ratione id deserunt mollitia.
+                    </div>
+                </div>
+            </div>
+
+            <!--Transition-->
+            <div>
+                <hr>
+				<h3 class="titulo-transition">Propiedad transition</h3>
+				<p> Permite definir la transición entre dos estados de un elemento. Hay diferentes estados que pueden ser definidos utilizando pseudo-clases como :hover o :active o aplicado dinámicamente usando JavaScript.</p>
+                <h3>Lista de propiedades de transition:</h3>
+				<ul class="estilos-Listas">
+					<li><code>transition-property:</code> property/ ies -all - none</li>
+					<li><code>transition-duration:</code> duration/s </li>
+					<li><code>transition-delay/s</code>: duration/s</li>
+					<li><code>transition-timing-function:</code> linear /ease-in / ease-out / step-start/ step-end / steps(int,start/end) / initial / inherit; </li>
+				</ul>
+				<h2>transition-property:</h2>
+                <p>Se usa para definir los nombres de las propiedades CSS en las que el efecto de la transición debe aplicarse.</p>
+                <h3>valores: </h3>
+                <p><code>all </code> todas las propiedades que puedan tener una transición animada la tendrán.</p>
+                <h2>Transition-duration: </h2>
+                <p>Establece el tiempo que debe tardar una animación de transición en completarse. Por defecto, el valor es de 0s, esto quiere decir que no se producirá ninguna animación.</p>
+
+				<div class="container-transition">
+					<div class="caja-transition"></div>
+				</div>
+				<h2> transition-delay </h2>
+				<p>Especifica la cantidad de tiempo a esperar entre un cambio pedido hacia una propiedad y el comienzo de un efecto de transicion.</p>
+				<hr>
+				<div class="container-transition-1">
+					<div class="caja-transition-1"></div>
+				</div>
+
+				<h2>Transition-timing-function</h2>
+				<p>Establece cómo se calculan los valores intermedios para las propiedades CSS que se ven afectadas por un efecto de transición</p>
+                <p>Esto, en esencia, le permite establecer una curva de aceleración para que la velocidad de la transición pueda variar a lo largo de su duración.</p>
+
+                <h3>Valores: </h3>
+				<p><code>ease</code> El valor predeterminado, aumenta en velocidad hacia la mitad de la transición y disminuye al final.</p>
+                <p><code>linear</code> transiciones a una velocidad uniforme.</p>
+                <p><code>ease-in</code> comienza lentamente, aumentando la velocidad de transición hasta completarse.</p>
+                <p><code>ease-out</code> Comienza a transitar rápidamente y disminuye su velocidad a medida que continúa la transición.</p>
+                <p><code>ease-in-out</code> comienza a transitar lentamente, se acelera y luego vuelve a desacelerar. </p>
+                <p><code>cubic-bezier(p1, p2, p3, p4)</code> Una curva de Bézier cúbica definida por el autor, donde los valores p1 y p3 deben estar en el rango de 0 a 1.</p>
+
+				<div class="container-transition-2">
+					<div class="caja-transition-2"></div>
+					<div class="caja-transition-2"></div>
+					<div class="caja-transition-2"></div>
+					<div class="caja-transition-2"></div>
+					<div class="caja-transition-2"></div>
+				</div>
+
+                <h2>function steps()</h2>
+                <p>se utiliza para crear una función de sincronización escalonada para animaciones o transiciones.</p>
+                <p>Estos steps tambien pueden ser llamados fps</p>
+                <div class="container-transition-steps">
+                    <div class="item-transition-steps"></div>
+                </div>
+
+				<div>
+					<h2>Shorthand de transition </h2>
+					<p>La propiedad transition es una propiedad abreviada de transition-property, transition-duration, transition-timing-function, y transition-delay</p>
+					<div class="elementoTransition">
+						texto con multiples valores
+					</div>
+				</div>
+
+                <div>
+                    <h2>prefers-reduced-motion</h2>
+                    <p>se utiliza para detectar si un usuario ha activado una configuración en su dispositivo para minimizar el movimiento innecesario. Esta configuración indica al navegador del dispositivo que el usuario prefiere una interfaz que elimine, reduzca o reemplace las animaciones basadas en movimiento.</p>
+                </div>
+			</div>
+
+            <!--Overflow-->
+            <div class="contenedor-overflow">
+                <hr />
+                <h2>OVERFLOW</h2>
+                <p>Especifica: si recorta el contenido, dibuja barras de desplazamiento o muestra el contenido excedente en un elemento a nivel de bloque.</p>
+                <p>El contenido se sale del contenedor que lo esta ocupando, por eso necesitamos de un scroll en y o x</p>
+                <p>La propiedad por defecto es <b>overflow:visible</b> ya que podemos ver el desbordamiento del contenido </p>
+                <p><code>overflow: hidden;</code> El contenido es recortado y no se muestran barras de posición. </p>
+                <div class="caja-overflow over-hidden">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum eum vitae aliquid obcaecati dolor eveniet
+                        delectus corporis, tenetur mollitia exercitationem pariatur rem sed modi quaerat fugit reprehenderit ratione
+                        voluptatum velit!</p>
+                </div>
+                <p><code>overflow: clip; </code>recorta el contenido que sobrepasa los límites de un elemento, ocultándolo sin
+                    mostrar barras de desplazamiento.</p>
+                <div class="caja-overflow over-clip">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum eum vitae aliquid obcaecati dolor eveniet
+                        delectus corporis, tenetur mollitia exercitationem pariatur rem sed modi quaerat fugit reprehenderit ratione
+                        voluptatum velit!</p>
+                </div>
+                <p><code>overflow: scroll;</code> El contenido es recortado y el navegador web usa las barras de desplazamiento, se
+                    haya recortado contenido o no. Esto previene cualquier problema con las barras de desplazamiento apareciendo o
+                    desapareciendo en un entorno dinámico.</p>
+                <div class="caja-overflow over-scroll">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum eum vitae aliquid obcaecati dolor eveniet
+                        delectus corporis, tenetur mollitia exercitationem pariatur rem sed modi quaerat fugit reprehenderit ratione
+                        voluptatum velit!</p>
+                </div>
+                <p><code>overflow: auto;</code> Depende del agente de usuario. Navegadores de escritorio como Firefox proveen barras
+                    de desplazamiento si hay contenido excedente.</p>
+                <div class="caja-overflow over-auto">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum eum vitae aliquid obcaecati dolor eveniet
+                        delectus corporis, tenetur mollitia exercitationem pariatur rem sed modi quaerat fugit reprehenderit ratione
+                        voluptatum velit!</p>
+                </div>
+                <p><code>overflow-x: auto;</code> agrega un scroll en eje x si es necesario</p>
+                <div class="caja-overflow over-x-auto">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum eum vitae aliquid obcaecati dolor eveniet
+                        delectus corporis, tenetur mollitia exercitationem pariatur rem sed modi quaerat fugit reprehenderit ratione
+                        voluptatum velit!</p>
+                </div>
+                <p><code>overflow-y: auto;</code> agrega un scroll en eje y si es necesario</p>
+                <div class="caja-overflow over-y-auto">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo ullam cupiditate laboriosam, rem atque hic
+                        aperiam, praesentium velit assumenda quae ipsum odit nisi repellendus eveniet delectus laborum, beatae
+                        aspernatur dolore.</p>
+                </div>
+                <p><a class="estilos-link" target="_blank" href="/Views/Oveflow.html">Ejemplo de overflow en css</a></p>
+                <div class="overflow-properties">
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Incidunt, repudiandae tenetur illum quisquam non
+                        atque consectetur recusandae qui esse, eum assumenda tempora maxime reprehenderit earum omnis delectus
+                        architecto fugit ipsa. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis eos vitae, odio
+                        neque possimus eligendi ut, molestias dolore porro dolorum consequatur non laborum accusantium hic minima
+                        repellendus omnis temporibus deleniti!</p>
+                </div>
+                <div class="imgscroll">
+                    <img src="/imagenes/image.jpg" alt="imagen">
+                    <br>
+                </div>
+            </div>
+            
+            <!--control de flujo de texto-->
+            <div class="contenedor-control-flujo-texto">
+                <hr>
+                <h1>Control de flujo del texto:</h1>
+                <div>
+                    <h2>Propiedad direction</h2>
+                    <p>se utiliza para indicar en que dirección fluye el texto: rtl para hebreo o árabe y ltr para otros tipos de escritura.</p>
+                    <ul class="estilos-Listas">
+                        <li>ltr(left to right)</li>
+                        <li>rtl(right tto left)</li>
+                    </ul>
+                    <div class="container-direction"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto ipsam officia magni molestias impedit nostrum officiis, ex laudantium eos laborum voluptatum sed excepturi voluptas voluptates. Laudantium obcaecati, pariatur quaerat accusamus kevin. </div>
+                </div>
+
+                <div>
+                    <h2>Propiedad letter-spacing</h2>
+                    <p>Define el espaciado horizontal entre caracteres de texto. Este valor se añade al espaciado natural entre caracteres al renderizar el texto. </p>
+                    <div class="container-space">HOLA COMO ESTAS</div>
+                </div>
+
+                <div>
+                    <h2>Line Height: </h2>
+                    <p>Establece la altura de un cuadro de línea en los modos de escritura horizontal . En los modos de escritura vertical, establece el ancho del cuadro de línea. Se usa comúnmente para establecer la distancia entre líneas de texto.</p>
+                    <div class="line-height-ejemplo">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima placeat labore incidunt nobis vel</p>
+                    </div>
+                </div>
+            
+                <hr>
+                <div>
+                    <h2>White-Space</h2>
+                    <p>Especifica cómo se manejan los espacios en blanco dentro de un elemento. </p>
+                    <h3>Valores: </h3>
+                    <p><code>nowrap</code> no permite que el texto salte lineas.</p>
+                    <p><code>pre</code> Se conservan las secuencias de espacios en blanco. Las líneas solo se dividen en caracteres de nueva línea en el código fuente</p>
+                    <p><code>pre-wrap</code> Se conservan las secuencias de espacios en blanco. Las líneas solo se dividen en caracteres de nueva línea en el código fuente</p>
+                    <div class="ejemplo-white-space">
+                        <p>Se conservan las secuencias de espacios en blanco. Las líneas se dividen en caracteres de nueva línea</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>text-overflow</h2>
+                    <p>define cómo se indica a los usuarios el contenido de desbordamiento oculto. Puede recortarse, mostrar puntos suspensivos ( ) o mostrar una cadena personalizada.</p>
+
+                    <h3>Text-overflow: clip</h3>
+                    <div class="ejemplo-text-overflow">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. ut quidem. Vitae, modi! amet consectetur adipisicing elit. ut quidem. Vitae, modi amet consectetur adipisicing elit. ut quidem. Vitae, modi
+                    </div>
+                    <h3>Text-overflow: ellipse</h3>
+                    <p class="ejemplo-text-oveflow-ellipsis">This is some long text that will not fit in the box.some long text that will not fit in the box</p>
+
+                </div>
+                <div>
+                    <h2>word-break </h2>
+                    <p>Especifica cómo deben dividirse las palabras al llegar al final de una línea.</p>
+                    <h3>Valores </h3>
+                    <p><code>break-all</code> Para evitar el desbordamiento, se deben insertar saltos de palabra entre dos caracteres</p>
+                    <div class="ejemplo-word-break word-break-all">
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facilis iusto ex animi! Quam minima illo unde excepturi possimus</p>
+                    </div>
+                    <p><code>keep-all</code> No se deben usar saltos de línea para texto en chino, japonés o coreano (CJK).</p>
+                    <div class="ejemplo-word-break word-keep-all">
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facilis iusto ex animi! Quam minima illo unde excepturi possimus</p>
+                    </div>
+                    <p><code>auto-phrase</code> Tiene el mismo efecto que, <code>word-break: normal</code>excepto que se realiza un análisis específico del idioma para mejorar las divisiones de palabras al no colocarlas en medio de frases naturales.</p>
+                    <div class="ejemplo-word-break word-auto-phrase">
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facilis iusto ex animi! Quam minima illo unde excepturi possimus</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>text-wrap </h2>
+                    <p>Controla cómo se ajusta el texto dentro de un elemento.</p>
+                    <h3>Valores </h3>
+                    <p><code>wrap</code> El texto se ajusta entre líneas según los caracteres apropiados (por ejemplo, espacios, en idiomas como el inglés que usan separadores de espacio) para minimizar el desbordamiento.</p>
+                    <div class="ejemplo-text-wrap text-wrap-1">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                    <p><code>nowrap</code>El texto no se ajusta entre líneas. Desbordará el elemento que lo contiene en lugar de dividirse en una nueva línea.</p>
+                    <div class="ejemplo-text-wrap text-nowrap">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                    <p><code>balance</code> El texto se ajusta de forma que equilibra el número de caracteres en cada línea, mejorando la calidad del diseño y la legibilidad. </p>
+                    <div class="ejemplo-text-wrap text-balance">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                    <p><code>pretty</code> El resultado es el mismo que wrap, excepto que el agente de usuario usará un algoritmo más lento que prioriza un mejor diseño sobre la velocidad.</p>
+                    <div class="ejemplo-text-wrap text-pretty">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                    <p><code>stable</code> Tiene el mismo comportamiento que wrap, excepto que cuando el usuario está editando el contenido</p>
+                    <div class="ejemplo-text-wrap text-stable">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>overflow-wrap</h2>
+                    <p>se aplica al texto y establece si el navegador debe insertar saltos de línea dentro de una cadena que de otro modo sería irrompible para evitar que el texto desborde su cuadro de línea.</p>
+                    <h3>Valores: </h3>
+                    <p><code>anywhere</code> para evitar el desbordamiento, una cadena de caracteres que de otro modo sería indivisible, como una palabra larga o una URL, puede dividirse en cualquier punto si no existen puntos de corte aceptables en la línea. </p>
+                    <div class="ejemplo-overflow-text overflow-anywhere">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                    <p><code>break-word</code> Lo mismo que el anywherevalor, con palabras normalmente irrompibles que se pueden dividir en puntos arbitrarios si no hay otros puntos de corte aceptables en la línea</p>
+                    <div class="ejemplo-overflow-text overflow-break-word">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium officiis corporis</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>word-wrap</h2>
+                    <p>La propiedad CSS word-wrap permite que las palabras largas se puedan dividir y ajustar a la siguiente
+                        línea.</p>
+                    <p>Si una palabra es muy larga para ajustarse dentro del contenido esta se expande afuera</p>
+
+                    <p class="test_word_wrap">
+                        This paragraph contains a very long word: thisisaveryveryveryveryveryverylongword. The long word will
+                        break and wrap to the next line.
+                    </p>
+                </div>
+
+                <div>
+                    <h2>CSS Writing Mode</h2>
+                    <p>La propiedad writing-mode de CSS especifica si las líneas de texto se disponen horizontal o verticalmente.</p>
+                    <p class="writing-modeProper">
+                        Some text with a span element with a vertical-rl writing-mode.
+                    </p>
+                </div>
+
+            </div>
+
+            <div>
+                <div>
+                    <hr>
+                    <h2>Object-fit:</h2>
+                    <p> se utiliza para especificar cómo se debe redimensionar un <code>img</code>  o <code>video</code> para que se ajuste a su contenedor.</p>
+                    <h2>Lista de valores: </h2>
+                    <p><code>fill:</code> El contenido reemplazado se ajusta para llenar el cuadro de contenido del elemento. </p>
+                    <div class="imagen-object-fit object-fit-fill">
+                        <img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
+                    </div>
+                    <p><code>contain:</code>La imagen mantiene su relación de aspecto, pero se redimensiona para que se ajuste dentro de la dimensión dada</p>
+                    <div class="imagen-object-fit object-fit-contain">
+                        <img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
+                    </div>
+                    <p><code>cover:</code> El contenido reemplazado se escala para mantener su relación de aspecto y encajar en el cuadro de contenido del elemento.</p>
+                    <div class="imagen-object-fit object-fit-cover">
+                        <img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
+                    </div>
+
+                    <p><code>none:</code>El contenido reemplazado no cambia de tamaño.</p>
+                    <div class="imagen-object-fit object-fit-none">
+                        <img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
+                    </div>
+                    <p><code>scale down :</code> El contenido tiene el tamaño que si se especificaran noneo contain, lo que daría como resultado un tamaño de objeto concreto más pequeño.</p>
+                    <div class="imagen-object-fit object-fit-scale-down">
+                        <img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
+                    </div>
+                </div>
+                <hr>
+            
+                <!-- VALOR OBJECT POSITION -->
+                <div>
+                    <h2>Propiedad object position: </h2>
+                    <p>Especifica la alineación del contenido del elemento reemplazado seleccionado dentro del cuadro del elemento.</p>
+                    <div class="object-position-1">
+                        <img src="https://previews.123rf.com/images/aprillrain/aprillrain2212/aprillrain221200612/196177803-imagen-de-caricatura-de-un-astronauta-sentado-en-una-luna-ilustración-de-alta-calidad.jpg">
+                    </div>
+                </div>
+            </div>
+
+            <!--propiedad outline-->
+            <div>
+                <hr>
+                <h2>Outline</h2>
+                <p>Un contorno(outline) es una línea que se dibuja alrededor de los elementos, FUERA de los bordes, para hacer que el elemento "se destaque".</p>
+                <p>outline es una forma reducida para establecer una o más de las propiedades individuales de contorno <code>outline-style</code>, <code>outline-width</code> y <code>outline-color</code> en una sola declaración.</p>
+                <h3>Lista de valores: </h3>
+                <p><code>outline-offset</code> Es usada para establecer el espacio entre un contorno outline y el límite o borde de un elemento.</p>
+                <p><code>outline-style</code> Es usada para establecer el estilo del contorno de un elemento.</p>
+                <p><code>outline-width</code> Es usada para establecer el grosor del contorno de un elemento.</p>
+                <p><code>outline-color</code> Establece el color del contorno de un elemento.</p>
+                <div class="outline_borde">Outline</div>
+            </div>
+
+            <!--emmet-->
+            <div>   
+                <hr>
+                <h2>emmet en html</h2>
+                <p>Emmet es una extensión integrada en Visual Studio Code que permite escribir código HTML y CSS de manera más rápida y eficiente mediante abreviaturas.</p>
+                <h3>Atajos de tecla: </h3>
+                <p><code>ul>li</code> nos permite crear un elemento dentro de otro, en el ejemplo creamos un li dentro de un ul</p>
+                <p><code>li*4</code> nos permite colocar la cantidad de elementos a crear, en el ejemplo anterior creamos 4 li(list items)</p>
+                <p><code>ul>li*4>a</code> podemos crear una combinación de todas las anteriores.</p>
+                <p><code>ul>(li>a) * 4</code> crea una lista con 4 list items con un <code>a</code></p>
+                <p><code>ul>(li>a.link) * 4</code> crea una lista en donde todos los <code>a</code> tienen la clase link, lo mismo podemos hacer con los ID</p>
+                <p><code>ul(li>a.link{Enlace}) * 4</code>agrega contenido al enlace, gracias a las llaves <code>{}</code></p>
+                <p><code>ul(li>a.link{Enlace $})</code> agrega contenido al enlace y lo enumera como resultado de colocar el signo <code>$</code> que es un autoincrementable</p>
+
+                <h3>Snippet </h3>
+                <p>Los fragmentos de código son plantillas que facilitan la introducción de patrones de código repetitivos, como bucles o declaraciones condicionales.</p>
+                <p>Podemos utilizarlo con el emmet: </p>
+                <h3>ejemplo</h3>
+                <p><code>header.header>nav.header-nav>ul.header-ul>(li.list-item>a.link{Enlace $})*4</code> ser resume en : fullheader</p>
+                
+                <h2>Emmet en CSS</h2>
+                <h3>medidas</h3>
+                <p><code>m10</code> nos permite crear una propiedad que tenga un margin de 10px</p>
+                <p><code>m10p</code> nos permite crear una propiedad que tenga un margin de 10%</p>
+                <p><code>m10e</code> nos permite crear una propiedad que tenga un margin de 10em</p>
+                <p><code>m10p10p</code> nos permite crear una propiedad que tenga un <code>margin: 10% 10%</code></p>
+                <h3>colores</h3>
+                <p><code>c#1</code> establece la propiedad <code>color: #111</code></p>
+                <p><code>bgc#123</code> establece la propiedad <code>background-color: #123;</code></p>
+
+                <div class="ejemplo-emet">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic, consectetur libero
+                </div>
+            </div>
+
+            <!--Flexbox-->
+            <div class="contenedor-contenido-flex">
+                <hr>
+                    <h1>FlexBox(cajas flexibles) </h1>
+                    <p>El Módulo de Caja Flexible, comúnmente llamado flexbox, fue diseñado como un modelo unidimensional de layout, y como un método que pueda ayudar a distribuir el espacio entre los ítems de una interfaz y mejorar las capacidades de alineación. </p>
+                    <img src="/IMAGENES_SOLOLEARN_CSS/flexbox_flex-direction-model.jpeg" class="imagenes-tuto">
+                    <div class="ejemplo-flex-1">
+                        <h3>CON FLEX</h3>
+                        <div class="contenedor-ejemplo-flex-1">
+                            <div class="flex-item">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa nostrum, perspiciatis. Rem cum
+                                necessitatibus aliquam, quis dolorem dolor consequuntur exercitationem nam veniam, est aliquid
+                                enim amet facere harum fugit illum.
+                                a? Dignissimos magni voluptas, tempora voluptatum!libero deserunt omnis nisi a? Dignissimos
+                                magni voluptas, tempora voluptatum!a?
+                            </div>
+                            <div class="flex-item">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis totam maiores,
+                                exercitationem quod eos ullam iusto, veritatis optio quisquam quam libero deserunt omnis nisi a?
+                                Dignissimos magni voluptas, tempora voluptatum!
+                            </div>
+                        </div>
+                        <h3>SIN FLEX PERO EN BLOQUE</h3>
+                        <div class="contenedor-ejemplo-flex-2">
+                            <div class="flex-item1">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa nostrum, perspiciatis. Rem cum
+                                necessitatibus aliquam, quis dolorem dolor consequuntur exercitationem nam veniam, est aliquid
+                                enim amet facere harum fugit illum.libero deserunt omnis nisi
+                            </div>
+                            <div class="flex-item1">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis totam maiores,
+                                exercitationem quod eos ullam iusto, veritatis optio quisquam quam
+                            </div>
+                        </div>
+                    </div>
+
+                    <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/flexbox_diseño.jpeg">
+                    <img src="/imagenes/flex.PNG">
+                    <div class="contenedorFlexible">
+                        <div>1</div>
+                        <div>2</div>
+                        <div>3</div>
+                    </div>
+                    <h2>Ejes de flexbox: </h2>
+                    <p>Cuando trabajamos con flexbox necesitamos pensar en términos de dos ejes — el eje principal y el eje cruzado. El eje principal está definido por la propiedad flex-direction, y el eje cruzado es perpendicular a este.</p>
+                    <p>Las propiedades se colocan en el contenedor padre y los items serán los afectados. </p>
+
+                    <h2>Lista de propiedades</h2>
+                    <ol class="estilos-Listas">
+                        <li><code>flex-direction</code></li>
+                        <li><code>flex-wrap</code></li>
+                        <li><code>flex-flow</code></li>
+                        <li><code>justify-content</code></li>
+                        <li><code>align-items</code></li>
+                        <li><code>align-content</code></li>
+                    </ol>
+
+
+                    <div>
+                    <h2>Flex-direction </h2>
+                        <p>Especifica cómo colocar los objetos flexibles en el contenedor flexible definiendo el eje principal y la dirección (normal o al revés).</p>
+                        <h3>Lista de valores </h3>   
+                        <p> <code>flex-direction:row </code> El eje principal del contenedor flexible está definido para ser el mismo que la dirección del texto. Los puntos principales de inicio y final son los mismos que la dirección del contenido.</p>
+                        <div class="flex-box-direction contenedor-flex-direction flex-direction-row">
+                            <div class="flex-box-direction-item">1</div>
+                            <div class="flex-box-direction-item">2</div>
+                            <div class="flex-box-direction-item">3</div>
+                            <div class="flex-box-direction-item">4</div>
+                            <div class="flex-box-direction-item">5</div>
+                            <div class="flex-box-direction-item">6</div>
+                        </div>
+                        <p> <code>flex-direction: row-reverse</code> Se comporta igual que rowpero los puntos principales de inicio y final son intercambiados.</p>
+                        <div class="flex-box-direction contenedor-flex-direction flex-direction-row-reverse">
+                            <div class="flex-box-direction-item">1</div>
+                            <div class="flex-box-direction-item">2</div>
+                            <div class="flex-box-direction-item">3</div>
+                            <div class="flex-box-direction-item">4</div>
+                            <div class="flex-box-direction-item">5</div>
+                            <div class="flex-box-direction-item">6</div>
+                        </div>
+
+                        <p> <code>flex-direction: column </code>El eje principal del contenedor flexible es el mismo que el eje del bloque.</p>
+                        <div class="flex-box-direction contenedor-flex-direction flex-direction-column">
+                            <div class="flex-box-direction-item">1</div>
+                            <div class="flex-box-direction-item">2</div>
+                            <div class="flex-box-direction-item">3</div>
+                            <div class="flex-box-direction-item">4</div>
+                            <div class="flex-box-direction-item">5</div>
+                            <div class="flex-box-direction-item">6</div>
+                        </div>
+                        <p> <code>flex-direction: column-reverse </code> cambia direccion de ejes abajo paraSe comporta igual que columna pero los puntos principales de inicio y final son intercambiados.</p>
+                        <div class="flex-box-direction contenedor-flex-direction flex-direction-column-reverse">
+                            <div class="flex-box-direction-item">1</div>
+                            <div class="flex-box-direction-item">2</div>
+                            <div class="flex-box-direction-item">3</div>
+                            <div class="flex-box-direction-item">4</div>
+                            <div class="flex-box-direction-item">5</div>
+                            <div class="flex-box-direction-item">6</div>
+                        </div>
+                    </div>                    
+                
+                <div>
+                    <h2>Flex-wrap</h2>
+                    <p>Especifica si los elementos "hijos" son obligados a permanecer en una misma línea o pueden fluir en varias líneas. Si la cobertura (wrap) está permitida, esta propiedad también te permite controlar la dirección en la cual serán apilados los elementos.</p>
+                    <img src="IMAGENES_SOLOLEARN_CSS/flexbox_wrap-nowrap.jpeg" class="imagenes-tut" alt="">
+                    <div class="ejemplo-contenedor-flex-wrap-1">
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-wrap-1">
+                            Caja flexible
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>flex-flow </h2>
+                    <p>Es una propiedad atajo para las propiedades individuales flex-direction y flex-wrap.</p>
+                    <p><code>min-width:</code> es utlizado para colocar el minimo del width</p>
+                    <p><code>min-heigh: </code>es utlizado para colocar el minimo del heigh</p>
+
+                    <div class="contenedor-flex-flow">
+                        <div class="item-flex-flow">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-flow">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-flow">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-flow">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-flow">
+                            Caja flexible
+                        </div>
+                        <div class="item-flex-flow">
+                            Caja flexible
+                        </div>
+                    </div>
+                </div>
+            
+                <!--justify content-->
+                <div>
+                <hr>
+                    <h2>Justify-Content</h2>
+                    <p>Define cómo el navegador distribuye el espacio entre y alrededor de los elementos de contenido a lo largo del eje principal(main-axis) de un contenedor flexible</p>
+                    <h3>Lista de valores</h3>
+                    <p><code>center</code>Los items se empaquetan alineados unos con otros hacia el centro del contenedor de alineación a lo largo del eje principal(main axis).</p>
+                    <div class="contenedor-justify-content-flex justify-content-center">
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                    </div>
+
+                    <p><code>space-around</code> Los elementos se distribuyen uniformemente dentro de la alineación del contenedor a lo largo del eje  principal. El espacio entre cada par de elementos adyacentes es el mismo. El espacio vacío antes del  primero y después del último elemento equivale a la mitad del espacio entre cada par de elementos  adyacentes. Si solo hay un elemento, se centrará.</p>
+                    <div class="contenedor-justify-content-flex justify-content-space-around">
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                    </div>
+
+                    <p><code>space-between</code> Los elementos se distribuyen uniformemente dentro de la alineación del contenedor a lo largo del eje principal. El espacio entre cada par de elementos adyacentes es el mismo. El primer elemento está al ras con el borde del eje principal, y el último elemento está al ras con el borde del final del eje principal</p>
+                    <div class="contenedor-justify-content-flex justify-content-space-between">
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                        <div class="item-flex-alineacion"></div>
+                    </div>
+                    <p><code>Space-evenly</code>Los elementos tendrán el mismo espacio a su alrededor o entre ellos.</p>
+                    <div class="flex-parent">
+                        <div class="flex-item">
+                            Caja flexible
+                        </div>
+                        <div class="flex-item">
+                            Caja flexible
+                        </div>
+                        <div class="flex-item">
+                            Caja flexible
+                        </div>
+                        <div class="flex-item">
+                            Caja flexible
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <hr>
+                    <h2>Align items</h2>
+                    <p> establece el valor align-self en todos los hijos directos como grupo. En flexbox, controla la alineación de los elementos en el eje transversal(cross-axis). Se utiliza a menudo cuando tenemos una linea en el eje cruzado</p>
+                    <h3>Valores</h3>
+                    <p><code>stretch</code>Si los elementos son más pequeños que el contenedor de alineación, los elementos de tamaño automático se ampliarán por igual para llenar el contenedor, respetando los límites de anchura y altura de los elementos.</p>
+                    <div class="contenedor-align-items-flex align-items-stretch">
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                    </div>
+
+                    <p><code>flex-start</code>alinea los elementos flexibles en el inicio del cross axis del contenedor flexible.</p>
+                    <div class="contenedor-align-items-flex align-items-flex-start">
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                    </div>
+                    <p><code>flex-end</code>alinea los elementos flexibles en el final del cross axis del contenedor flexible.</p>
+                    <div class="contenedor-align-items-flex align-items-flex-end">
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                    </div>
+                    <p><code>center</code>alinea los elementos flexibles en el centro del cross axis del contenedor flexible.</p>
+                    <div class="contenedor-align-items-flex align-items-flex-center">
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                        <div class="flex-item-align-items">Caja flexible</div>
+                    </div>
+                    <p><code>baseline</code>Todos los elementos flexibles se alinean de forma que las líneas base de sus contenedores flexibles se alineen. Se alinea con el texto que lo contiene</p>
+                    <div class="contenedor-align-items-flex align-items-flex-baseline">
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                        <div class="flex-item-align-items"> Caja flexible</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>Align content</h2>
+                    <p>Establece la distribución del espacio entre los elementos de contenido en el eje cruzado(cross axis) de la fila del contenedor. Se utiliza a menudo cuando tenemos varias lineas en el eje cruzado</p>
+                    <h3>Lista de valores: </h3>
+                    <p><code>flex-start</code> establece la distribución del espacio entre y alrededor de los elementos de contenido a lo largo del eje transversal de un flexbox .Las líneas se empaquetan hacia el inicio del contenedor flexible</p>
+                    <div class="contenedor-align-content-flex align-content-flex-start">
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                    </div>
+                    <p><code>flex-end</code> Los elementos se empaquetan alineados contra el borde del contenedor de alineación, según el lado transversal(cross-axis) del contenedor flexible.</p>
+                    <div class="contenedor-align-content-flex align-content-flex-end">
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                    </div>
+                    <p><code>center</code>Los items se empaquetan alineados unos con otros en el centro del contenedor de alineación a lo largo del eje transversal(cross axis).</p>
+                    <div class="contenedor-align-content-flex align-content-flex-center">
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                        <div class="flex-item-align-content">Caja flexible</div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h2> Baseline y wrap reverse</h2>
+                    <p>Se alinea de una manera que queremos y mas unidas, wrap con baseline hace que envie hacia arriba y quede  bien ordenado</p>
+                    <p> <code>baseline:</code> hace que los elementos se vallan para arriba de una manera arreglada con wrap-inverse, esta propiedad sola se aplica para acomodar el alto de los elemento aumentando su tamaño dependiendo de las otra </p>
+                    <div class="contenedor-flex-baseline-wrap">
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                        <div class="item-flex-baseline-wrap">Caja flexible</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h1 style="text-shadow: 1px 1px 10px #fef">Propiedades de los items:</h1>
+                    <h2>Align-self</h2>
+                    <p>alinea los elementos flexibles de la línea flexible actual, reemplazando el valor de align-items</p>
+                    
+                    <!-- propiedades items-->
+                    <div class="contenendor-flex-align-self">
+                        <div class="align-self-item">Caja flexible</div>
+                        <div class="align-self-item">Caja flexible</div>
+                        <div class="align-self-item">Caja flexible</div>
+                        <div class="align-self-item">Caja flexible</div>
+                    </div>
+                    <h2>Comportamiento con margin</h2>
+                    <div class="contenedor-self-align-flex-margin">
+                        <div class="item-self-align-margin">Caja flexibll</div>
+                    </div>
+                </div>
+                
+                <!--order-->
+                <div>
+                    <h2>Propiedad order</h2>
+                    <p>Establece el orden de presentación de un elemento en un contenedor flexible</p>
+                    <div class="contenedor-flex-order">
+                        <div class="order-item">primero</div>
+                        <div class="order-item">segundo</div>
+                        <div class="order-item">tercero</div>
+                    </div>
+                </div>
+
+            
+                <div>
+                    <h2>Flex-grow:</h2>
+                    <p>Especifica el factor de crecimiento de un elemento flexible (que tiene asignado display:flex), en su dirección principal. </p>
+                    <p> El factor de crecimiento especifica qué cantidad del espacio restante dentro del contenedor flexible, debería ocupar el item en cuestión.</p>
+                    <p><mark>Nosotros determinamos con <code>flex-grow</code> cuanto sera el espacio disponible.</mark></p>
+                    <div class="contenedor-flex-grow">
+                        <div class="flex-grow-item">Caja Flexible</div>
+                        <div class="flex-grow-item">Caja Flexible</div>
+                        <div class="flex-grow-item">Caja Flexible</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2>flex shrink</h2>
+                    <p>Especifica cómo el elemento se encogerá en relación con el resto de los elementos flexibles dentro del mismo contenedor.</p>
+                    <p>En otras palabras se utiliza para adaptar tu diseño a pantallas mas pequeñas.El valor determina cuanto se reducira un elemento flexible en relación con el resto de los elementos cuando no hay suficiente espacio en el contenedor flexible. Un valor mas alto significa que el elemento se reducira más.</p>
+                    <p><mark>Con flex-shrink escogemos que elemento es el que se va a escoger más</mark></p>
+                        <div class="contenedor-flex-shrink">
+                            <div class="flex-shrink-items">Caja Flexible</div>
+                            <div class="flex-shrink-items">Caja Flexible</div>
+                            <div class="flex-shrink-items">Caja Flexible</div>
+                        </div>
+                </div>
+                
+                <div>
+                    <h2>flex-basis</h2>
+                    <p>Especifica el tamaño inicial de un elemento flexible con respecto a su dirección principal.</p>
+                    <div class="flex-basis-contenedor">
+                        <div class="flex-basis-items">primero</div>
+                        <div class="flex-basis-items">segundo</div>
+                        <div class="flex-basis-items">tercero</div>
+                    </div>
+                </div>
+
+
+                <div>
+                    <h2>Propiedad flex: </h2>
+                    <p> es una propiedad resumida que indica la capacidad de un elemento flexible para alterar sus dimensiones y llenar el espacio disponible. Los elementos flexibles pueden ser estirados para utilizar el espacio disponible proporcional a su factor de crecimiento flexible o su factor de contracción flexible para evitar desbordamiento.</p>
+                    <h3>Valores por defecto</h3>
+                    <div class="contenedor-flex">
+                        <div class="flex-item">caja flexible</div>
+                        <div class="flex-item">caja flexible</div>
+                        <div class="flex-item">caja flexible</div>
+                    </div>
+                    <h3>Valores modificados de flex y gap</h3>
+                    <p>Cuando se aplica a un contenedor flexbox, <code>gap</code> define el espacio entre los elementos flexibles (items) dentro de ese contenedor.</p>
+                    <div class="contenedor-flex-modificado">
+                        <div class="flex-item-modificado">caja flexible</div>
+                        <div class="flex-item-modificado">caja flexible</div>
+                        <div class="flex-item-modificado">caja flexible</div>
+                    </div>
+                </div>  
+
+                <!--practiva con formulario-flex-->
+                <div>
+                    <h2>Practica flexbox con formulario</h2>
+                    <p><code>Nota</code> flex: 1 es una abreviatura para flex-grow: 1; flex-shrink: 1; flex-basis: 0;</p>
+                    <div class="flex-container">
+
+                        <form class="formulario">
+                            <div class="formulario-section">
+                                <input type="text" class="formulario__input" placeholder="Escriba su Email">
+                            </div>
+                            <div class="formulario-section">
+                                <input type="email" class="formulario__input" placeholder="Escriba el Asunto ">
+                            </div>
+                            <div class="formulario-section">
+                                <textarea class="formulario__input" placeholder="Escriba su mensaje para kevin"></textarea>
+                            </div>
+                            <div class="formulario-section">
+                                <input type="submit" class="form__input">
+                            </div>
+                        </form>
+
+                        <div class="formulario-img">
+                            <div class="img-container">
+                                <div>
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/512px-Gmail_icon_%282020%29.svg.png">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="Segundo-Ejemplo-Flexbox">
+                        <h2>Segundo ejemplo Flexbox</h2>
+                        <p><a class="estilos-link" href="/Views/ejemploFlex.html" target="_blank">Ingresa aqui para ver el ejemplo</a></p>
+                    </div>
+                </div>
+
+
+                <!--Layout-->
+                <div>
+                    <hr>
+                    <h2>Layout design</h2>
+                    <p>Un sitio web a menudo se divide en encabezados, menús, contenido y pie de página:</p>
+                    <img src="/IMAGENES_SOLOLEARN_CSS/LAYOUT_PAGE.PNG">
+                    <h3>Ejemplo de layout</h3>
+                    <a class="estilos-link" target="_blank" href="/Views/ejemploLayout.html">Laayout con flexbox.</a>
+                    <h3>Imagenes flexibles</h3>
+                    <img src="/imagenes/lion.jpg" class="imagen-flexible" alt="imagen flexible">
+                    <h3>Video flexible</h3>
+                    <div class="contenedor-video-mp4">
+                        <video controls autoplay muted src="/Videos/tiger.mp4"></video>
+                    </div>
+                </div>
+
+                <!-- RESPONSIVE DESIGN -->
+                <div>
+                    <hr>
+                    <h2>Responsive Design First mobile</h2>
+                    <p>El diseño web "First Mobile" (también conocido como "Mobile First") es un enfoque en el diseño y
+                        desarrollo web que prioriza la experiencia de usuario en dispositivos móviles antes que en pantallas de
+                        escritorio</p>
+                    <p>meta viewport se adapta a la resolucion de dispositivo</p>
+                    <div>
+                    </div>
+                    <div class="caja-one">
+                        <h3>Primer titulo xd</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. In, fugiat, ut. Cumque fuga illum iure
+                            ipsam, assumenda autem rem maiores omnis labore dolor, quos, error vitae exercitationem incidunt
+                            reiciendis deleniti?</p>
+                    </div>
+                    <div class="caja-two">
+                        <h3>SEGUNDO TITULAZO</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Odit commodi porro perspiciatis consequatur
+                            nisi, est, accusamus consectetur asperiores, animi eum ex eos illum aliquid eveniet aperiam fugiat
+                            architecto earum qui.</p>
+                    </div>
+                    <h2 id="TITDESIGN">@MEDIA</h2>
+                    <p>La regla  @media asocia un grupo de declaraciones anidadas, en un bloque CSS delimitado por llaves, con una condición definida por un media query</p>
+                    <h2>Media queries</h2>
+                    <p>Las Media queries le permiten aplicar estilos CSS según el tipo general de un dispositivo (como impresión o pantalla) u otras características como la resolución de la pantalla o el ancho del viewport del navegador</p>
+                    <h3>Propiedades de media query</h3>
+                    <img src="/IMAGENES_SOLOLEARN_CSS/mediaQueryscreen.PNG" alt="imagen de las propiedades de mediaquery">
+                    <h2>Sintaxis media query</h2>
+                    <img src="/IMAGENES_SOLOLEARN_CSS/sintaxisMediaQuwry.PNG" alt="">
+                    <p>El tipo de medio es opcional (si se omite, se establecerá en all). Sin embargo, si utiliza <code>not</code> o <code>only</code>, también debe especificar un tipo de medio. </p>
+                    <h3>Significado de las palabras clave not , only, y and :</h3>
+                    <p><code>not</code>  Invierte el significado de una consulta de medios completa.</p>
+                    <p><code>only</code>impide que los navegadores antiguos que no admiten consultas de medios apliquen los estilos especificados.</p>
+                    <p><code>and</code> combina un tipo de medio y una o más características de medios.</p>
+                    <h3>mediatypes(tipos de medio)</h3>
+                    <p><code>all</code>: Aplicable a todos los dispositivos.</p>
+                    <p><code>print</code>: Destinado a material paginado y documentos visibles en una pantalla en modo de vista previa para impresión</p>
+                    <p><code>screen</code>: Destinado a principalmente a pantallas de computadora a color.</p>
+
+                    <h3>media feature(values): </h3>
+                    <p><code>orientation</code> Orientation of the viewport. Landscape or portrait</p>
+                    <p><code>max-height</code> Maximum height of the viewport</p>
+                    <p><code>min-height</code> 	Minimum height of the viewport</p>
+                    <p><code>height</code>Height of the viewport (including scrollbar)</p>
+                    <p><code>max-width</code> Maximum width of the viewport</p>
+                    <p><code>min-width</code> Minimum width of the viewport</p>
+                    <p><code>width</code> Width of the viewport (including scrollbar)</p>
+                    <h3>Ejemplo 1</h3>
+                    <div class="contenedor-flex-queries">
+                        <div class="flex-items-queries">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima dicta totam ab velit eaque ea magni. Temporibus quisquam esse quidem adipisci alias ducimus. Quo facere magni aperiam vero error dicta.</div>
+                        <div class="flex-items-queries">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut ad voluptas eveniet dolorem repudiandae, exercitationem molestias quia a earum natus beatae provident est et tempora, quos repellendus?dff.</div>
+                        <div class="flex-items-queries">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus maiores animi rem tenetur dolores culpa laudantium molestias, molestiae dolor. Dolor nostrum et in sapiente molestiae neque accu.</div>
+                        <div class="flex-items-queries">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus maiores animi rem tenetur dolores culpa laudantium molestias, molestiae dolor. Dolor nostrum et in sapiente molestiae neque accu.</div>
+                    </div>
+
+                    <h3>Ejemplo 2</h3>
+                    <a class="estilos-link" href="/Views/designresponsive2.html" target="blank">Media query</a>
+                    <h2>Practica usando media querys</h2>
+                    <p>Ejemplo practico con flex</p>
+                    <a class="estilos-link" href="/Views/paginadesignresponsive.html" target="blank">Media flex</a>
+                    <p>Ejemplo utilizando grid</p>
+                    <a class="estilos-link" href="/Views/paginadesignresponsivegrid.html" target="blank">Media grid</a>
+                </div>
+
+                <!--Diseño del santo grial-->
+                <div>
+                    <h2>Diseño del santo grial</h2>
+                    <p>En este diseño clásico del santo grial, hay un encabezado, un pie de página, una barra lateral izquierda, una barra lateral derecha y contenido principal. </p>
+                    <a class="estilos-link" target="_blank" href="/Views/diseñoSantoGrial.html">Diseño del santo grial</a>
+                </div>
+
+                <!--mobile first, desktop first y content-first-->
+                <div>
+                    <h3>Mobile first</h3>
+                    <p>Es una forma de mejora progresiva , es un enfoque de desarrollo y diseño web que se enfoca en la priorización del diseño y el desarrollo para dispositivos móviles por encima del diseño y desarrollo para pantallas de escritorio.</p>
+                    <h3>Desktop-first</h3>
+                    <p>Se refiere a un enfoque donde el diseño y desarrollo de un sitio web se prioriza para las pantallas de escritorio (ordenadores y laptops) antes que para dispositivos móviles</p>
+                    <h3>Content-first</h3>
+                    <p> es un enfoque de diseño y desarrollo que prioriza la creación y definición del contenido antes que el diseño visual o la estructura de la página. </p>
+                </div>
+
+                <!--feature queries-->
+                <div>
+                    <hr>
+                    <h2>Feature queries</h2>
+                    <p>Son reglas de grupo condicionales que comprueban si el agente de usuario admite una o más características CSS, como propiedades CSS y valores de propiedad.</p>
+                    <p>Las consultas de características se crean utilizando la regla at de CSS <code>@supports(o la supports()función</code> dentro de @importlas reglas at).</p>
+                    <p>Las condiciones se pueden combinar mediante conjunciones <code>(and)</code>, disyunciones <code>(or)</code> y/o negaciones <code>(not)</code>.</p>
+                    <div class="ejemplo-feature-queries">
+                        <p>Texto con el color compatible deoklch</p>
+                    </div>
+                </div>
+
+                <!--container queries-->
+                <div>
+                    <hr>
+                    <h2>Container Queries</h2>
+                    <p>proporciona una nueva forma para aislar secciones de una página e indicarle al navegador que estas secciones son independientes del resto de la página en términos de estilos y disposición (layout).</p>
+                    <h2>container-type</h2>
+                    <p>Se utiliza para definir el tipo de contexto de contenedor utilizado en una consulta de contenedor.</p>
+                    <h3>Valores: </h3>
+                    <p><code>size</code>:  La consulta toma como referencia las dimensiones de bloque y en línea del contenedor. Aplica contención de disposición, estilo y tamaño al contenedor.</p>
+                    <p><code>inline-size</code>: La consulta se basa únicamente en la dimensión en línea del contenedor. Aplica contención de disposición, estilo y tamaño en línea al contenedor. </p>
+                    <p><code>normal: </code> El elemento no es un query container para consultas de tamaño, pero se sigue comportando como un query container para consultas de estilos de contenedor (container style queries).</p>
+
+                    <p>Una vez que el <code>containment context</code> es creado, puedes utilizar la regla at <code>@container</code> para escribir una container query.</p>
+                    <h2>container-name</h2>
+                    <p>Especifica una lista de nombres de contenedores de consulta utilizados por la regla at @container en un container query . </p>
+                    <p>Puedes darle un nombre a un containment context utilizando la propiedad container-name</p>
+                    <div class="contenedor-container-queries">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid ipsum consequuntur ut harum eius in, voluptatibus, pariatur voluptatem, numquam laboriosam ducimus consectetur itaque commodi similique vitae voluptates maiores aliquam alias?
+                        </p>
+                    </div>
+                </div>
+
+                <!--grid-->
+                <div>
+                    <hr>
+                    <h2 class="titulo-grid">GRID</h2>
+                    <p>El módulo de diseño de cuadrícula CSS ofrece un sistema de diseño basado en cuadrícula, con filas y columnas, lo que facilita el diseño de páginas web sin tener que utilizar flotantes y posicionamiento.
+                        <mark> display </mark>
+                    </p>
+                    <img src="/imagenes/gridcolumna.png" class="imagenes-tuto">
+
+                    <h2>Conceptos basico: </h2>
+                    <ul class="estilos-Listas" style="list-style-type: circle;">
+                        <li><mark>grid container: </mark> Creamos un contenedor de cuadrícula declarando <code> display: grid</code>en un elemento. Al hacerlo, todos los elementos hijos directos de ese elemento se convierten en <code>grid items</code>.</li>
+                        <li><mark>grid cell:</mark> es la unidad más pequeña que puede tener. Es el espacio entre cuatro líneas de cuadrícula que se intersecan y, conceptualmente, es similar a una celda de tabla.</li>
+                        <li><mark> grid tracks</mark> Definimos filas y columnas en nuestro grid con las propiedades grid-template-rows y grid-template-columns. Éstas definen los grid tracks.</li>
+                        <li><mark> grid area:</mark>Los elementos pueden abarcar una o más celdas, tanto por fila como por columna, lo que crea un área de cuadrícula . Las áreas de cuadrícula deben ser rectangulares</li>
+                        <li> <mark>grid line </mark> (column line y row line): Las líneas de la cuadrícula (grid lines) son referencias numéricas o nombres que definen los límites de las filas y columnas de la cuadrícula. </li>
+                    </ul>
+                    <h3>La unidad fr</h3>
+                    <p>Las pistas se pueden definir usando cualquier unidad de longitud. La unidad <code>fr</code> representa una fracción del espacio disponible en el contenedor de la cuadrícula. </p>
+                    <h3>repeat()</h3>
+                    <p>Representa un fragmento repetido de la lista de pistas, lo que permite escribir una gran cantidad de columnas que exhiben un patrón recurrente en una forma más compacta.</p>
+                    <p>En otras palabras nos permite repetir un patron.</p>
+                    <h3>minmax(min,max)</h3>
+                    <p>Es una notación funcional que define un rango de tamaño mayor o igual a min y menor o igual a max </p>
+                    <h3>auto</h3>
+                    <p><code>auto</code> como valor para las propiedades grid-template-columns, grid-template-rows, grid-auto-columns y grid-auto-rows se utiliza para permitir que el navegador determine automáticamente el tamaño de las pistas (columnas o filas) de la cuadrícula.</p>
+                    <h2>grid-template-columns</h2>
+                    <p>Define los nombres de las líneas y las funciones de dimensionamiento de las grid-columns. Es decir define la cantidad de columnas que va a tener una cuadricula</p>
+                    <div>
+                        <div class="grid-container-template-columns">
+                            <div class="grid-item-template-columns">1</div>
+                            <div class="grid-item-template-columns">2</div>
+                            <div class="grid-item-template-columns">3</div>
+                            <div class="grid-item-template-columns">4</div>
+                            <div class="grid-item-template-columns">5</div>
+                            <div class="grid-item-template-columns">6</div>
+                            <div class="grid-item-template-columns">7</div>
+                        </div>
+                    </div>
+                    <h3>Segundo ejemplo</h3>
+                    <div class="grid-container_columns">
+                        <div class="item1Columns">1</div>
+                        <div class="item2Columns">2</div>
+                        <div class="item3Columns">3</div>
+                        <div class="item4Columns">4</div>
+                        <div class="item5Columns">5</div>
+                        <div class="item6Columns">6</div>
+                        <div class="item7Columns">7</div>
+                        <div class="item8Columns">8</div>
+                    </div>
+
+                    <div>
+                        <h2>La propiedad grid-template-rows</h2>
+                        <p>Especifica el número (y la altura) de las filas en un diseño de cuadrícula.</p>
+                        <p>Los valores son una lista separada por el espacio, donde cada valor especifica la altura de la fila  respectiva.</p>
+                    </div>
+                    <div class="grid-container_Rows">
+                        <div>1: Número</div>
+                        <div>2: Número</div>
+                        <div>3</div>
+                        <div>4</div>
+                        <div>5</div>
+                        <div>6</div>
+                    </div>
+
+                    
+                    <h2>grid-row-start</h2>
+                    <p>Especifica la posición de inicio de un elemento de la cuadrícula dentro de la fila de la cuadrícula añadiendo con una línea</p>
+                    <h2>grid-row-end</h2>
+                    <p>Especifica la posición final de un elemento de la cuadrícula dentro de la fila de la cuadrícula añadiendo con una línea</p>
+                    <h2>grid-row</h2>
+                    <p>Especifica el tamaño y la ubicación de un elemento de cuadrícula en un diseño de cuadrícula y es una propiedad abreviada para las propiedades anteriores.</p>
+                        <div class="grid-container-row-start-end">
+                            <div class="grid-item-row-start-end">1</div>
+                            <div class="grid-item-row-start-end">2</div>
+                            <div class="grid-item-row-start-end">3</div>
+                            <div class="grid-item-row-start-end">4</div>
+                            <div class="grid-item-row-start-end">5</div>
+                            <div class="grid-item-row-start-end">6</div>
+                            <div class="grid-item-row-start-end">7</div>
+                            <div class="grid-item-row-start-end">8</div>
+                            <div class="grid-item-row-start-end">9</div>
+                            <div class="grid-item-row-start-end">10</div>
+                            <div class="grid-item-row-start-end">11</div>
+                            <div class="grid-item-row-start-end">12</div>
+                            <div class="grid-item-row-start-end">13</div>
+                        </div>
+                    <h2>grid-column-start</h2>
+                    <p>Especifica la posición inicial de un elemento de la cuadrícula dentro de la columna de la cuadrícula, añadiendo una línea</p>
+                    <h2>grid-column-end</h2>
+                    <p>Especifica la posición final de un elemento de la cuadrícula dentro de la columna de la cuadrícula añadiendo una línea</p>
+                    <h2>grid-column</h2>
+                    <p>Especifica el tamaño y la ubicación de un elemento de cuadrícula en un diseño de cuadrícula y es una propiedad abreviada para las propiedades anteriores.</p>
+                    <div class="grid-grid-container-column-start-end">
+                        <div class="grid-item-column-start-end">1</div>
+                        <div class="grid-item-column-start-end">2</div>
+                        <div class="grid-item-column-start-end">3</div>
+                        <div class="grid-item-column-start-end">4</div>
+                        <div class="grid-item-column-start-end">5</div>
+                        <div class="grid-item-column-start-end">6</div>
+                        <div class="grid-item-column-start-end">7</div>
+                        <div class="grid-item-column-start-end">8</div>
+                        <div class="grid-item-column-start-end">9</div>
+                        <div class="grid-item-column-start-end">10</div>
+                        <div class="grid-item-column-start-end">11</div>
+                        <div class="grid-item-column-start-end">12</div>
+                        <div class="grid-item-column-start-end">13</div>
+                    </div>
+                    <h2>span</h2>
+                    <p>Si está colocando elementos en su cuadricula padre con <code>grid-column o grid-row</code> , puede utilizar la palabra clave span para evitar especificar líneas finales cuando los elementos deben abarcar más de una columna o fila</p>
+                    <div class="grid-container-span">
+                        <div class="grid-item-span">1</div>
+                        <div class="grid-item-span">2</div>
+                        <div class="grid-item-span">3</div>
+                        <div class="grid-item-span">4</div>
+                        <div class="grid-item-span">5</div>
+                        <div class="grid-item-span">6</div>
+                        <div class="grid-item-span">7</div>
+                        <div class="grid-item-span">8</div>
+                        <div class="grid-item-span">9</div>
+                        <div class="grid-item-span">10</div>
+                        <div class="grid-item-span">11</div>
+                        <div class="grid-item-span">12</div>
+                        <div class="grid-item-span">13</div>
+                    </div>
+
+
+                    <img class="imagenes-tuto" src="/IMAGENES_SOLOLEARN_CSS/grid_line.PNG" alt="Grid line">
+                    <p>Las líneas entre columnas se denominan <b>line-column.</b></p>
+                    <p>Las líneas entre filas se denominan <b>line-row.</b></p>
+
+                    <h2>grid-gap</h2>
+                    <p>Es el espacio que hay entre las columnas</p>
+                    <div class="grid-container-gap-1">
+                        <div class="grid-item-gap-1">1</div>
+                        <div class="grid-item-gap-1">2</div>
+                        <div class="grid-item-gap-1">3</div>
+                        <div class="grid-item-gap-1">4</div>
+                        <div class="grid-item-gap-1">5</div>
+                        <div class="grid-item-gap-1">6</div>
+                        <div class="grid-item-gap-1">7</div>
+                        <div class="grid-item-gap-1">8</div>
+                        <div class="grid-item-gap-1">9</div>
+                        <div class="grid-item-gap-1">8</div>
+                        <div class="grid-item-gap-1">9</div>
+                        <div class="grid-item-gap-1">9</div>
+                    </div>
+                    <h2>grid-row-gap</h2>
+                    <p> establece el espacio entre filas</p>
+                    <div class="grid-gap-row">
+                        <div class="grid-item-gap-row">1</div>
+                        <div class="grid-item-gap-row">2</div>
+                        <div class="grid-item-gap-row">3</div>
+                        <div class="grid-item-gap-row">4</div>
+                        <div class="grid-item-gap-row">5</div>
+                        <div class="grid-item-gap-row">6</div>
+                        <div class="grid-item-gap-row">7</div>
+                        <div class="grid-item-gap-row">8</div>
+                        <div class="grid-item-gap-row">9</div>
+                        <div class="grid-item-gap-row">8</div>
+                        <div class="grid-item-gap-row">9</div>
+                        <div class="grid-item-gap-row">9</div>
+                    </div>
+                    <h2>grid-column-gap</h2>
+                    <p>Establece el espacio entre columnas</p>
+                    <div class="grid-gap-column-container">
+                        <div class="grid-gap-column-item">1</div>
+                        <div class="grid-gap-column-item">2</div>
+                        <div class="grid-gap-column-item">3</div>
+                        <div class="grid-gap-column-item">4</div>
+                        <div class="grid-gap-column-item">5</div>
+                        <div class="grid-gap-column-item">6</div>
+                        <div class="grid-gap-column-item">7</div>
+                        <div class="grid-gap-column-item">8</div>
+                        <div class="grid-gap-column-item">9</div>
+                        <div class="grid-gap-column-item">8</div>
+                        <div class="grid-gap-column-item">9</div>
+                        <div class="grid-gap-column-item">9</div>
+                    </div>
+                    <h2>grid-gap shorthand</h2>
+                    <p>Es un shorthand para las propiedades de row-gap y el column gap</p>
+                    <div class="grid-container-gap-2">
+                        <div class="grid-item-gap-2">1</div>
+                        <div class="grid-item-gap-2">2</div>
+                        <div class="grid-item-gap-2">3</div>
+                        <div class="grid-item-gap-2">4</div>
+                        <div class="grid-item-gap-2">5</div>
+                        <div class="grid-item-gap-2">6</div>
+                        <div class="grid-item-gap-2">7</div>
+                        <div class="grid-item-gap-2">8</div>
+                        <div class="grid-item-gap-2">9</div>
+                        <div class="grid-item-gap-2">8</div>
+                        <div class="grid-item-gap-2">9</div>
+                        <div class="grid-item-gap-2">9</div>
+                    </div>
+                    <h2>Grid implicito</h2>
+                    <p>La cuadrícula implícita se refiere a las filas o columnas que se crean automáticamente cuando el contenido de la cuadrícula excede la cantidad de pistas definidas explícitamente en grid-template-columns o grid-template-rows.</p>
+                    <h3>Grid-auto-rows</h3>
+                    <p>Especifíca el tamaño de una nueva fila creada de forma implícita.</p>
+                    <p>El grid se comporta como filas por defecto si no se define ningun valor y su margin no colapsará.</p>
+                    <h3>Grid-auto-columns</h3>
+                    <p>Establece un tamaño para las columnas en un contenedor de cuadrícula.Esta propiedad afecta únicamente a las columnas cuyo tamaño no está establecido.</p>
+                    <div class="grid-auto-rows-columns-container">
+                        <div class="grid-auto-rows-columns-item">1</div>
+                        <div class="grid-auto-rows-columns-item">2</div>
+                        <div class="grid-auto-rows-columns-item">3</div>
+                        <div class="grid-auto-rows-columns-item">4</div>
+                        <div class="grid-auto-rows-columns-item">5</div>
+                        <div class="grid-auto-rows-columns-item">6</div>
+                        <div class="grid-auto-rows-columns-item">7</div>
+                        <div class="grid-auto-rows-columns-item">8</div>
+                        <div class="grid-auto-rows-columns-item">9</div>
+                        <div class="grid-auto-rows-columns-item">10</div>
+                    </div>
+                    <h2>grid-auto-flow</h2>
+                    <p>Controla cómo se insertan los elementos colocados automáticamente en la cuadrícula, ya sea por columna o por fila.</p>
+                    <p>Los elementos que se creen automaticamente seran columnas o filas</p>
+                    <div>
+                        <div class="grid-container-auto-flow">
+                            <div class="grid-item-auto-flow">1</div>
+                            <div class="grid-item-auto-flow">2</div>
+                            <div class="grid-item-auto-flow">3</div>
+                            <div class="grid-item-auto-flow">4</div>
+                            <div class="grid-item-auto-flow">5</div>
+                            <div class="grid-item-auto-flow">6</div>
+                            <div class="grid-item-auto-flow">7</div>
+                            <div class="grid-item-auto-flow">8</div>
+                            <div class="grid-item-auto-flow">9</div>
+                            <div class="grid-item-auto-flow">10</div>
+                            <div class="grid-item-auto-flow">11</div>
+                            <div class="grid-item-auto-flow">12</div>
+                            <div class="grid-item-auto-flow">13</div>
+                            <div class="grid-item-auto-flow">14</div>
+                            <div class="grid-item-auto-flow">15</div>
+                            <div class="grid-item-auto-flow">16</div>
+                            <div class="grid-item-auto-flow">17</div>
+                            <div class="grid-item-auto-flow">18</div>
+                            <div class="grid-item-auto-flow">19</div>
+                            <div class="grid-item-auto-flow">20</div>
+                            <div class="grid-item-auto-flow">21</div>
+                        </div>
+                    </div>
+
+
+                    <h2>grid-auto-flow: dense</h2>
+                    <p>La cuadricula podria tener espacios faltantes: </p>
+                    <div>
+                        <div class="grid-auto-flow-dense-0-container">
+                            <div class="grid-auto-flow-dense-0-item">1</div>
+                            <div class="grid-auto-flow-dense-0-item">2</div>
+                            <div class="grid-auto-flow-dense-0-item">3</div>
+                            <div class="grid-auto-flow-dense-0-item">4</div>
+                            <div class="grid-auto-flow-dense-0-item">5</div>
+                            <div class="grid-auto-flow-dense-0-item">6</div>
+                            <div class="grid-auto-flow-dense-0-item">7</div>
+                            <div class="grid-auto-flow-dense-0-item">8</div>
+                            <div class="grid-auto-flow-dense-0-item">9</div>
+                            <div class="grid-auto-flow-dense-0-item">10</div>
+                            <div class="grid-auto-flow-dense-0-item">11</div>
+                            <div class="grid-auto-flow-dense-0-item">12</div>
+                            <div class="grid-auto-flow-dense-0-item">13</div>
+                            <div class="grid-auto-flow-dense-0-item">14</div>
+                            <div class="grid-auto-flow-dense-0-item">15</div>
+                            <div class="grid-auto-flow-dense-0-item">16</div>
+                            <div class="grid-auto-flow-dense-0-item">17</div>
+                            <div class="grid-auto-flow-dense-0-item">18</div>
+                            <div class="grid-auto-flow-dense-0-item">19</div>
+                            <div class="grid-auto-flow-dense-0-item">20</div>
+                            <div class="grid-auto-flow-dense-0-item">21</div>
+                        </div>
+                    </div>
+                    <p><code>grid-auto-flow: dense</code>coloca grid-items para rellenar los huecos de la cuadrícula</p>
+                    <div>
+                        <div class="grid-auto-flow-dense-1-container">
+                            <div class="grid-auto-flow-dense-1-item">1</div>
+                            <div class="grid-auto-flow-dense-1-item">2</div>
+                            <div class="grid-auto-flow-dense-1-item">3</div>
+                            <div class="grid-auto-flow-dense-1-item">4</div>
+                            <div class="grid-auto-flow-dense-1-item">5</div>
+                            <div class="grid-auto-flow-dense-1-item">6</div>
+                            <div class="grid-auto-flow-dense-1-item">7</div>
+                            <div class="grid-auto-flow-dense-1-item">8</div>
+                            <div class="grid-auto-flow-dense-1-item">9</div>
+                            <div class="grid-auto-flow-dense-1-item">10</div>
+                            <div class="grid-auto-flow-dense-1-item">11</div>
+                            <div class="grid-auto-flow-dense-1-item">12</div>
+                            <div class="grid-auto-flow-dense-1-item">13</div>
+                            <div class="grid-auto-flow-dense-1-item">11</div>
+                            <div class="grid-auto-flow-dense-1-item">12</div>
+                            <div class="grid-auto-flow-dense-1-item">13</div>
+                            <div class="grid-auto-flow-dense-1-item">11</div>
+                            <div class="grid-auto-flow-dense-1-item">12</div>
+                            <div class="grid-auto-flow-dense-1-item">13</div>
+                            <div class="grid-auto-flow-dense-1-item">13</div>
+                            <div class="grid-auto-flow-dense-1-item">13</div>
+                        </div>
+                    </div>
+
+                    <h2>Palabras clave</h2>
+                        <h2>min-content</h2>
+                        <p>Es el tamaño más pequeño que puede adoptar una caja sin desbordar su contenido.</p>
+                        <div>
+                            <div class="grid-container-min-content">
+                                <div class="grid-item-min-content">1</div>
+                                <div class="grid-item-min-content">2</div>
+                                <div class="grid-item-min-content">Lorem ipsum dolor sit amet consectetur, adipisicing elit. </div>
+                                <div class="grid-item-min-content">4</div>
+                                <div class="grid-item-min-content">5</div>
+                                <div class="grid-item-min-content">6</div>
+                                <div class="grid-item-min-content">7</div>
+                                <div class="grid-item-min-content">8</div>
+                                <div class="grid-item-min-content">9</div>
+                            </div>
+                        </div>
+                        <h2>Minmax()</h2>
+                        <p>Define un rango de tamaño mayor o igual a un valor mínimo y menor o igual a un valor máximo.</p>
+                        <div>
+                            <div class="grid-container-min-max">
+                                <div class="grid-item-min-max">1</div>
+                                <div class="grid-item-min-max">2</div>
+                                <div class="grid-item-min-max">Lorem ipsum dolor sit amet consectetur, adipisicing elit. </div>
+                                <div class="grid-item-min-max">4</div>
+                                <div class="grid-item-min-max">5</div>
+                                <div class="grid-item-min-max">6</div>
+                                <div class="grid-item-min-max">7</div>
+                                <div class="grid-item-min-max">8</div>
+                                <div class="grid-item-min-max">9</div>
+                            </div>
+                        </div>
+
+                        <h2>auto-fill</h2>
+                        <p>Rellena la fila con tantas columnas como quepan. Por lo tanto, crea columnas implícitas cada vez que cabe una nueva columna, ya que intenta rellenar la fila con tantas columnas como sea posible. </p>
+                        <div>
+                            <div class="grid-auto-fill-container">
+                                <div class="grid-auto-fill-item">1</div>
+                                <div class="grid-auto-fill-item">2</div>
+                                <div class="grid-auto-fill-item">Lorem ipsum dolor sit amet consectetur, adipisicing elit. </div>
+                                <div class="grid-auto-fill-item">4</div>
+                            </div>
+                        </div>
+                        <hr>
+                        <h2>auto-fit</h2>
+                        <p>Ajusta las columnas actualmente disponibles al espacio expandiéndose para que ocupen todo el espacio disponible.</p>
+                        <br>
+                        <div>
+                            <div class="grid-auto-fit-container">
+                                <div class="grid-auto-fit-item">1</div>
+                                <div class="grid-auto-fit-item">2</div>
+                                <div class="grid-auto-fit-item">Lorem ipsum dolor sit amet consectetur, adipisicing elit. </div>
+                                <div class="grid-auto-fit-item">4</div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <hr>
+                            <h2 class="titulo-alineacion-grid">Alineación y control de flujo: </h2>
+                            <h2>justify-items </h2>
+                            <p>se establece en el contenedor de la cuadrícula para dar a los elementos hijos(elementos de la cuadrícula) una alineación en la dirección en línea.</p>
+                            <h3>valores</h3>
+                            <p><code>justify-items: center</code> Alinea los grid-items en el centro de la celda de la cuadricula a nivel vertical.</p>
+                            <div>
+                                <div class="grid-container-justify-items-center">
+                                    <div class="grid-item-justify-items-center">1</div>
+                                    <div class="grid-item-justify-items-center">2</div>
+                                    <div class="grid-item-justify-items-center">3</div>
+                                    <div class="grid-item-justify-items-center">4</div>
+                                    <div class="grid-item-justify-items-center">5</div>
+                                    <div class="grid-item-justify-items-center">6</div>
+                                    <div class="grid-item-justify-items-center">7</div>
+                                    <div class="grid-item-justify-items-center">8</div>
+                                    <div class="grid-item-justify-items-center">9</div>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <p><code>justify-items: start</code>Alinea los grid-items en el comienzo de la celda de la cuadricula a nivel vertical.</p>
+                            <div>
+                                <div class="grid-container-justify-items-start">
+                                    <div class="grid-item-justify-items-start">1</div>
+                                    <div class="grid-item-justify-items-start">2</div>
+                                    <div class="grid-item-justify-items-start">3</div>
+                                    <div class="grid-item-justify-items-start">4</div>
+                                    <div class="grid-item-justify-items-start">5</div>
+                                    <div class="grid-item-justify-items-start">6</div>
+                                    <div class="grid-item-justify-items-start">7</div>
+                                    <div class="grid-item-justify-items-start">8</div>
+                                    <div class="grid-item-justify-items-start">9</div>
+                                </div>
+                            </div>
+
+                            <p><code>justify-items: end</code> Alinea los grid-items en el final de la celda de la cuadricula a nivel vertical.</p>
+                            <div>
+                                <div class="grid-container-justify-items-end">
+                                    <div class="grid-item-justify-items-end">1</div>
+                                    <div class="grid-item-justify-items-end">2</div>
+                                    <div class="grid-item-justify-items-end">3</div>
+                                    <div class="grid-item-justify-items-end">4</div>
+                                    <div class="grid-item-justify-items-end">5</div>
+                                    <div class="grid-item-justify-items-end">6</div>
+                                    <div class="grid-item-justify-items-end">7</div>
+                                    <div class="grid-item-justify-items-end">8</div>
+                                    <div class="grid-item-justify-items-end">9</div>
+                                </div>
+                            </div>
+
+
+                            <h2>Align-items</h2>
+                            <p>Especifica la alineación predeterminada para los elementos dentro de un contenedor de cuadrícula </p>
+                            <p> <code>align-items: start </code>Alinea los grid-items en el comienzo de la celda de la cuadricula a nivel horizontal. </p>
+
+                            <div>
+                                <div class="grid-container-align-items-start">
+                                    <div class="grid-item-align-items-start">1</div>
+                                    <div class="grid-item-align-items-start">2</div>
+                                    <div class="grid-item-align-items-start">3</div>
+                                    <div class="grid-item-align-items-start">4</div>
+                                    <div class="grid-item-align-items-start">5</div>
+                                    <div class="grid-item-align-items-start">6</div>
+                                    <div class="grid-item-align-items-start">7</div>
+                                    <div class="grid-item-align-items-start">8</div>
+                                    <div class="grid-item-align-items-start">9</div>
+                                </div>
+                            </div>
+
+                            <p> <code>align-items: center</code> Alinea los grid-items en el centro de la celda de la cuadricula a nivel horizontal. </p>
+                            <div>
+                                <div class="grid-container-align-items-center">
+                                    <div class="grid-item-align-items-center">1</div>
+                                    <div class="grid-item-align-items-center">2</div>
+                                    <div class="grid-item-align-items-center">3</div>
+                                    <div class="grid-item-align-items-center">4</div>
+                                    <div class="grid-item-align-items-center">5</div>
+                                    <div class="grid-item-align-items-center">6</div>
+                                    <div class="grid-item-align-items-center">7</div>
+                                    <div class="grid-item-align-items-center">8</div>
+                                    <div class="grid-item-align-items-center">9</div>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <p> <code>align-items: end</code> Alinea los grid-items al final de la celda de la cuadricula a nivel horizontal. </p>
+                            <div>
+                                <div class="grid-container-align-items-end">
+                                    <div class="grid-item-align-items-end">1</div>
+                                    <div class="grid-item-align-items-end">2</div>
+                                    <div class="grid-item-align-items-end">3</div>
+                                    <div class="grid-item-align-items-end">4</div>
+                                    <div class="grid-item-align-items-end">5</div>
+                                    <div class="grid-item-align-items-end">6</div>
+                                    <div class="grid-item-align-items-end">7</div>
+                                    <div class="grid-item-align-items-end">8</div>
+                                    <div class="grid-item-align-items-end">9</div>
+                                </div>
+                            </div>
+
+                            <h2>Justify content</h2>
+                            <p> Se utiliza para alinear todos los elementos de la cuadrícula cuando no utilizan todo el espacio disponible en el eje principal (horizontalmente).</p>
+                            <div>
+                                <div class="grid-container-justify-content">
+                                    <div class="grid-item-justify-content">1</div>
+                                    <div class="grid-item-justify-content">2</div>
+                                    <div class="grid-item-justify-content">3</div>
+                                    <div class="grid-item-justify-content">4</div>
+                                    <div class="grid-item-justify-content">5</div>
+                                    <div class="grid-item-justify-content">6</div>
+                                    <div class="grid-item-justify-content">7</div>
+                                    <div class="grid-item-justify-content">8</div>
+                                    <div class="grid-item-justify-content">9</div>
+                                </div>
+                            </div>
+
+                            <hr>
+                            <h2>Align-content</h2>
+                            <p>Se utiliza para alinear los elementos de la cuadrícula cuando no utilizan todo el espacio disponible en el eje transversal (verticalmente).</p>
+                            <div>
+                                <div class="grid-align-content-container">
+                                    <div class="grid-align-content-item">1</div>
+                                    <div class="grid-align-content-item">2</div>
+                                    <div class="grid-align-content-item">3</div>
+                                    <div class="grid-align-content-item">4</div>
+                                    <div class="grid-align-content-item">5</div>
+                                    <div class="grid-align-content-item">6</div>
+                                    <div class="grid-align-content-item">7</div>
+                                    <div class="grid-align-content-item">8</div>
+                                    <div class="grid-align-content-item">9</div>
+                                </div>
+                            </div>
+
+                            <h2>Ejemplo usando todas las propiedades</h2>
+                            <div>
+                                <div class="grid-alineacion-container">
+                                    <div class="grid-alineacion-item">1</div>
+                                    <div class="grid-alineacion-item">2</div>
+                                    <div class="grid-alineacion-item">3</div>
+                                    <div class="grid-alineacion-item">4</div>
+                                    <div class="grid-alineacion-item">5</div>
+                                    <div class="grid-alineacion-item">6</div>
+                                    <div class="grid-alineacion-item">7</div>
+                                    <div class="grid-alineacion-item">8</div>
+                                    <div class="grid-alineacion-item">9</div>
+                                </div>
+                            </div>
+
+                            <h2>Valores de justify-content</h2>
+                            <p><code>space-around</code> hace que los elementos se distribuyan uniformemente dentro de la alineación del contenedor a lo largo del eje principal. El espacio entre cada par de elementos adyacentes es el mismo. El espacio vacío antes del primero y después del último elemento equivale a la mitad del espacio entre cada par de elementos adyacentes.</p>
+                            <div>
+                                <div class="grid-container-justify-content-space-around">
+                                    <div class="grid-item-justify-content">1</div>
+                                    <div class="grid-item-justify-content">2</div>
+                                    <div class="grid-item-justify-content">3</div>
+                                </div>
+                            </div>
+                            <p><code>space-between</code> justifica elementos a lo largo del eje principal del contenedor de modo que haya la misma cantidad de espacio entre cada elemento.</p>
+                            <div>
+                                <div class="grid-container-justify-content-space-between">
+                                    <div class="grid-item-justify-content">1</div>
+                                    <div class="grid-item-justify-content">2</div>
+                                    <div class="grid-item-justify-content">3</div>
+                                </div>
+                            </div>
+
+                            <p><code>space-enevely</code> hace que los elementos tengan el mismo espacio a su alrededor o entre ellos.</p>
+                            <div>
+                                <div class="grid-container-justify-content-space-evenly">
+                                    <div class="grid-item-justify-content">1</div>
+                                    <div class="grid-item-justify-content">2</div>
+                                    <div class="grid-item-justify-content">3</div>
+                                </div>
+                            </div>
+
+                            <h2>Propiedades aplicadas a grid-items:</h2>
+                            <h2>Align-self</h2>
+                            <p>Especifica la alineación en la dirección del bloque(verticalmente) para el elemento seleccionado dentro de un flexbox o contenedor de cuadrícula.</p>
+                            <div>
+                                <div class="grid-align-self-container">
+                                    <div class="grid-align-self-item">1</div>
+                                    <div class="grid-align-self-item">2</div>
+                                    <div class="grid-align-self-item">3</div>
+                                    <div class="grid-align-self-item">4</div>
+                                    <div class="grid-align-self-item">5</div>
+                                    <div class="grid-align-self-item">6</div>
+                                    <div class="grid-align-self-item">7</div>
+                                    <div class="grid-align-self-item">8</div>
+                                    <div class="grid-align-self-item">9</div>
+                                </div>
+                            </div>
+
+                            <h2>Justify-self</h2>
+                            <p>Alinea un elemento de la cuadrícula dentro de su celda de la cuadrícula en la dirección en línea(horizontalmente).</p>
+                            <div>
+                                <div class="grid-justify-self-container">
+                                    <div class="grid-justify-self-item">1</div>
+                                    <div class="grid-justify-self-item">2</div>
+                                    <div class="grid-justify-self-item">3</div>
+                                    <div class="grid-justify-self-item">4</div>
+                                    <div class="grid-justify-self-item">5</div>
+                                    <div class="grid-justify-self-item">6</div>
+                                    <div class="grid-justify-self-item">7</div>
+                                    <div class="grid-justify-self-item">8</div>
+                                    <div class="grid-justify-self-item">9</div>
+                                </div>
+                            </div>
+
+                            <h2>Ejemplo align-self y justify-self</h2>
+                            <div>
+                                <div class="grid-align-justify-self-container">
+                                    <div class="grid-align-justify-self-item">1</div>
+                                    <div class="grid-align-justify-self-item">2</div>
+                                    <div class="grid-align-justify-self-item">3</div>
+                                    <div class="grid-align-justify-self-item">4</div>
+                                    <div class="grid-align-justify-self-item">5</div>
+                                    <div class="grid-align-justify-self-item">6</div>
+                                    <div class="grid-align-justify-self-item">7</div>
+                                    <div class="grid-align-justify-self-item">8</div>
+                                    <div class="grid-align-justify-self-item">9</div>
+                                </div>
+                            </div>
+
+                            <h2>PLACE-SELF</h2>
+                            <p>Se utiliza para alinear elementos individuales de la cuadrícula y es una propiedad abreviada de la propiedades anteriores.</p>
+                            <div>
+                                <div class="grid-place-self-container">
+                                    <div class="grid-place-self-item">1</div>
+                                    <div class="grid-place-self-item">2</div>
+                                    <div class="grid-place-self-item">3</div>
+                                    <div class="grid-place-self-item">4</div>
+                                    <div class="grid-place-self-item">5</div>
+                                    <div class="grid-place-self-item">6</div>
+                                    <div class="grid-place-self-item">7</div>
+                                    <div class="grid-place-self-item">8</div>
+                                    <div class="grid-place-self-item">9</div>
+                                </div>
+                            </div>
+
+                            <h2>ORDER</h2>
+                            <p>Establece el orden de presentación de un elemento en un contenedor flexible o de cuadrícula. </p>
+                            <div>
+                                <div class="grid-order-container">
+                                    <div class="grid-order-item">1</div>
+                                    <div class="grid-order-item">2</div>
+                                    <div class="grid-order-item">3</div>
+                                    <div class="grid-order-item">4</div>
+                                    <div class="grid-order-item">5</div>
+                                    <div class="grid-order-item">6</div>
+                                    <div class="grid-order-item">7</div>
+                                    <div class="grid-order-item">8</div>
+                                    <div class="grid-order-item">9</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr>
+                        <h2>PRACTICA:GALERIA </h2>
+                        <a class="estilos-link" href="/Views/gallery.html" target="blank">Click para ir a galeria.</a>
+                        <hr>
+                        <h2>GRID-AREA</h2>
+                        <p>Un área de cuadrícula es una o más celdas que conforman un área rectangular en la cuadrícula.</p>
+
+                        <h2 style="margin:10px auto; ">GRID-TEMPLATE-AREA</h2>
+                        <p>Especifica áreas de cuadrícula con nombre, estableciendo las celdas en la cuadrícula y asignándoles nombres.</p>
+
+                        <div class="grid-template-area-container-ejemplo">
+                            <div class="grid-template-area-item-ejemplo grid-header">
+                                <ul id="primernav">
+                                    <li><a href="#">Enlace</a></li>
+                                    <li><a href="#">Enlace</a></li>
+                                    <li><a href="#">Enlace</a></li>
+                                    <li><a href="#">Enlace</a></li>
+                                </ul>
+                            </div> <!--encabezado-->
+                            <div class="gridarea1-item grid-main">
+                                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ab id doloremque at voluptates aliquam
+                                provident porro, facilis enim aperiam sed perspiciatis voluptatem rem qui velit commodi. Quam
+                                facilis, architecto hic?
+                            </div> <!--principal-->
+                            <div class="gridarea1-item grid-aside">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis, ipsam possimus cupiditate
+                                odit quia quam amet laboriosam eum dolor similique, sunt itaque quisquam accusantium, doloremque
+                                ab doloribus nobis provident. Praesentium?
+                            </div> <!--barra del lado-->
+                            <div class="gridarea1-item grid-footer">Footer</div> <!-- pie de pagina-->
+                        </div>
+
+                    <div>
+                        <h2>Definir nombre a columnas y filas</h2>
+                        <div class="grid-container-linea">
+                            <div class="grid-item-linea">1</div>
+                            <div class="grid-item-linea">2</div>
+                            <div class="grid-item-linea">3</div>
+                            <div class="grid-item-linea">4</div>
+                            <div class="grid-item-linea">5</div>
+                            <div class="grid-item-linea">6</div>
+                            <div class="grid-item-linea">7</div>
+                            <div class="grid-item-linea">8</div>
+                            <div class="grid-item-linea">9</div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2>Subgrid(subcuadricula)</h2>
+                        <p>El módulo de diseño de cuadrícula CSS incluye un subgridvalor para grid-template-columnsy grid-template-rows.</p>
+                        <div class="grid-contenedor-sub">
+                            <div class="grid-item-sub">
+                                <div class="subgrid-item">sub 1</div>
+                                <div class="subgrid-item">sub 2</div>
+                                <div class="subgrid-item">sub 3</div>
+                                <div class="subgrid-item">sub 4</div>
+                            </div>
+                            <div class="grid-item-sub">2</div>
+                            <div class="grid-item-sub">3</div>
+                            <div class="grid-item-sub">4</div>
+                            <div class="grid-item-sub">5</div>
+                            <div class="grid-item-sub">6</div>
+                            <div class="grid-item-sub">7</div>
+                            <div class="grid-item-sub">8</div>
+                            <div class="grid-item-sub">9</div>
+                            <div class="grid-item-sub">10</div>
+                            <div class="grid-item-sub">11</div>
+                            <div class="grid-item-sub">12</div>
+                            <div class="grid-item-sub">13</div>
+                        </div>
+                    </div>
+
+                    <!--propiedades de grid-->
+                    <div>
+                        <hr>
+                        <h2>Diseño multicolumna css</h2>
+                        <p>El diseño multicolumna CSS permite definir fácilmente múltiples columnas de texto, tal como en los periódicos:</p>
+                        <p><code>column-count</code> especifica el número de columnas en que se debe dividir un elemento.</p>
+                        <p><code>column-gap</code> especifica el espacio entre las columnas.</p>
+                        <p><code>column-rule-style</code>  especifica el estilo de la regla entre columnas</p>
+                        <p><code>column-rule-width</code>  especifica el ancho de la regla entre columnas</p>
+                        <p><code>column-rule-color</code> especifica el color de la regla entre columnas.</p>
+                        <p><code>column-rule</code>  es una propiedad abreviada para configurar todas las propiedades column-rule-* anteriores.</p>
+
+                        <div class="newspaper">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet
+                            dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper
+                            suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in
+                            vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et
+                            accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait
+                            nulla facilisi. Nam liber tempor cum soluta nobis eleifend option congue nihil imperdiet doming id quod
+                            mazim placerat facer possim assum.
+                        </div>
+
+                        <div>
+                            <h2>Grid View and columns</h2>
+                            <p>Un grid View adaptable generalmente tiene 12 columnas y un ancho total del 100 %, y se contraerá y
+                                expandirá a medida que cambie el tamaño de la ventana del navegador.</p>
+                            <P>Si queremos utilizar una vista de cuadrícula responsiva con 12 columnas, para tener más control sobre la
+                                página web.
+                                Primero debemos calcular el porcentaje para una columna: 100% / 12 columnas = 8,33%.
+                                Luego creamos una clase para cada una de las 12 columnas, class="col-" y un número que define cuántas
+                                columnas debe abarcar la sección:
+                            </P>
+                            <img src="/IMAGENES_SOLOLEARN_CSS/imagen_grid_view.PNG" alt="Imagen de columnas ">
+                        </div>
+                    </div>
+                </div>
+                    <!--ANIMACIONES-->
+                    <div>
+                        <hr>
+                        <h2 id="TITANIMACIONES">ANIMACIONES </h2>
+                        <p>Permiten animar la transición entre un estilo CSS y otro. Las animaciones constan de dos componentes: un estilo que describe la animación CSS y un conjunto de fotogramas que indican su estado inicial y final, así como posibles puntos intermedios en la misma.</p>
+                        <h3>Palabras claves:</h3>
+                        <p> <code>@keyframes</code> permite a los autores controlar los pasos intermedios en una secuencia de animación CSS mediante el establecimiento de keyframes (o puntos de trayectoria) a lo largo de la secuencia de animación que debe ser alcanzado por determinados puntos durante la animación.</p>
+                        <p><code>from-to</code> Representan 0% (inicio) y 100% (completo).</p>
+                        <h3>Lista de propiedades: </h3>
+                        <ul class="estilos-Listas">
+                            <li>animation-delay</li>
+                            <li>animation-direction</li>
+                            <li>animation-duration</li>
+                            <li>animation-fill-mode</li>
+                            <li>animation-iteration-count</li>
+                            <li>animation-name</li>
+                            <li>animation-timing-function</li>
+                            <li>animation-play-state</li>
+                        </ul>
+                        <h3>ejemplo</h3>
+                        <div class="animation-sample-container">
+                            <div class="animation-sample-box"></div>
+                        </div>
+                        <h2>Animation-duration</h3>
+                        <p>Indica la cantidad de tiempo que la animación tarda en completar un ciclo (duración).</p>
+                        <div class="animation-duration-container">
+                            <div class="animation-duration-item"></div>
+                        </div>
+                        <h2>animation-iteration-count</h2>
+                        <p>Define el numero de veces que un ciclo de animación debe ser ejecutado antes de detenerse.</p>
+                        <h3>Valores</h3>
+                        <p><code>infinite</code> La animación se repetirá siempre.</p>
+                        <p><code>number</code> El número de veces que la animación debe repetir: es 1 por defecto. Los valores negativos no son validos. Puede especificar valores no enteros para ejecutar parte de un ciclo de animación </p>
+                        <div class="animation-iteration-count-container">
+                            <div class="animation-iteration-count-item"></div>
+                        </div>
+
+                        <h2>Animation-direction</h2>
+                        <p>Establece si una animación debe reproducirse hacia adelante(forward), hacia atrás(backwards), o alternar entre reproducir la secuencia hacia adelante(forward) y hacia atrás(backward).</p>
+                        <h3>Valores</h3>
+                        <p><code>normal</code> Cada vez que termina un ciclo, la animación se reinicia al estado inicial y comienza desde el principio. Este es el comportamiento por defecto.</p>
+                        <div class="animation-sample-container">
+                            <div class="animation-sample-box"></div>
+                        </div>
+                        <p><code>alternate</code> La animación, al terminar un ciclo, invierte su dirección. Es decir, los pasos de la animación se ejecutan al revés.</p>
+                        <div class="animation-direction-alternate-container">
+                            <div class="animation-direction-alternate-item"></div>
+                        </div>
+                        <p><code>reverse</code> Cada ciclo de la animación se reproduce al revés . Cada vez que comienza un ciclo de animación, ésta se posiciona en el estado final y comienza desde ahí.</p>
+                        <div class="animation-direction-reverse-container">
+                                <div class="animation-direction-reverse-item"></div>
+                        </div>
+                        <p><code>alternate-reverse</code> Es similar a alternate pero la animación se reproduce al revés.</p>
+                        <div class="animation-direction-alternate-reverse-container">
+                            <div class="animation-direction-alternate-reverse-item"></div>
+                        </div>
+                        <h2>Animation-fill-mode</h1>
+                        <p>Especifica el modo en que una animación CSS aplica sus estilos, estableciendo su persistencia y estado final tras su ejecución.</p>
+                        <h3>Valores</h3>
+                        <p><code>none</code> La animación no aplicará los estilos antes ni después de su ejecución.</p>
+                        <p><code>forwards</code> El objeto sobre el que se aplica la animación quedará con los valores y estilos que le aplique el <strong>último keyframe</strong> de la ejecución de la animación. </p>
+                        <div class="animation-fill-mode-forwards-container">
+                            <div class="animation-fill-mode-forwards-item"></div>
+                        </div>
+                        <p><code>backwards</code> La animación aplicará los valores definidos en el <strong>primer keyframe</strong> tan pronto como se aplique al objeto, y los retendrá durante el tiempo de animation-delay.</p>
+                        <div class="animation-fill-mode-backwards-container">
+                            <div class="animation-fill-mode-backwards-item"></div>
+                        </div>
+                        <p><code>both</code> La animación seguirá las reglas de las opciones forwards y backwards, extendiendo las propiedades de la animación en ambas direcciones.</p>
+                            <div class="animation-fill-mode-both-container">
+                                <div class="animation-fill-mode-both-item"></div>
+                            </div>
+                        
+                        <h2>animation-timing-function</h2>
+                        <p>Especifica cómo una animación CSS debe avanzar sobre la duración de cada ciclo. Toda animación tiene una curva de tiempo</p>
+                        <h3>Lista de valores</h3>
+                        <p><code>ease</code>  el valor predeterminado, aumenta en velocidad hacia la mitad de la animación y disminuye al final.</p>
+                        <div class="animation-timing-function-container">
+                            <div class="animation-timing-function-ease-item"></div>
+                        </div>
+                        <p><code>linear</code> , anima a una velocidad uniforme.</p>
+                        <div class="animation-timing-function-container">
+                            <div class="animation-timing-function-linear-item"></div>
+                        </div>
+                        <p><code>ease-in </code> comienza lentamente, a medida que aumenta la velocidad de la transición de la propiedad animada hasta completarse.</p>
+                        <div class="animation-timing-function-container">
+                            <div class="animation-timing-function-ease-in-item"></div>
+                        </div>
+                        <p><code>ease-out</code> comienza rápidamente, disminuyendo la velocidad la animación continúa.</p>
+                        <div class="animation-timing-function-container">
+                            <div class="animation-timing-function-ease-out-item"></div>
+                        </div>
+                        <p><code>ease-in-out</code> con las propiedades de animación en transición lenta, acelerándose y luego desacelerándose nuevamente.</p>
+                        <div class="animation-timing-function-container">
+                            <div class="animation-timing-function-ease-in-out-item"></div>
+                        </div>
+                        <p><code>cubic-bezier</code> define una curva Bézier cúbica.</p>
+                        <p>Una curva de Bézier cúbica se define por cuatro puntos: P0, P1, P2 y P3. P0 y P3 son el inicio y el final de la curva y, en CSS, estos puntos son fijos, ya que las coordenadas son proporciones. </p>
+                        <div class="animation-cubic-bezier-container">
+                            <div class="animation-cubic-bezier-item"></div>
+                        </div>
+                        <h2>animation-play-state</h2>
+                        <p>establece si una animación se está ejecutando o en pausa.</p>
+                        <div class="animation-play-state-container">
+                            <div class="animation-play-state-item"></div>
+                        </div>
+                        <h2>Proyectos de animaciones</h2>
+                        <a class="estilos-link" target="_blank" href="/Views/botones-animados.html">Botones animados</a>
+                        <a class="estilos-link" href="/Views/efecto-typewriter.html" target="_blank" >Efecto typewriter</a>
+
+                        <h2>Animaciones basadas en scroll</h2>
+                        <h3>Animation-timeline</h3>
+                        <p>Especifica la línea de tiempo que se utiliza para controlar el progreso de una animación CSS.</p>
+                        <h3>Valores</h3>
+                        <p><code>none</code> La animación no está asociada a una línea de tiempo.</p>
+                        <p><code>scroll</code> se puede usar para indicar un elemento desplazable ( scroller ) y el eje de la barra de desplazamiento, lo que proporcionará una línea de tiempo anónima para el progreso del desplazamiento y animar el elemento actual. La línea de tiempo se recorre moviendo el scroller de arriba a abajo (o de izquierda a derecha). .</p>
+                        <p><strong>scroll-timeline-name</strong> se utiliza para definir el nombre de una línea de tiempo de progreso de desplazamiento con nombre, que se recorre desplazando un elemento desplazable (scroller) entre la parte superior e inferior (o izquierda y derecha).</p>
+                        <p><strong>scroll-timeline-axis</strong>  se utiliza para especificar la dirección de la barra de desplazamiento que se utilizará para proporcionar la línea de tiempo para un named scroll progress timeline animation, que avanza desplazando un elemento desplazable (scroller) entre la parte superior e inferior (o izquierda y derecha).</p>
+                        <a target="_blank" href="/Views/animation-timeline-scroll.html" class="estilos-link">Ejemplo animation-timeline scroll </a>
+                        <p><code>view()</code> se puede usar para indicar un elemento sujeto que proporcionará una línea de tiempo de progreso de vista anónima para animar. La línea de tiempo de progreso de vista avanza según el cambio de visibilidad del elemento sujeto dentro del scroller ancestro más cercano, que se recorre en función del cambio de visibilidad de un elemento (denominado sujeto) dentro de un elemento desplazable (scroller). </p>
+                        <p><strong>view-timeline-axis</strong> se utiliza para especificar la dirección de la barra de desplazamiento que se utilizará para proporcionar la línea de tiempo para un a named view progress timeline,  que se recorre en función del cambio de visibilidad de un elemento (denominado sujeto) dentro de un elemento desplazable (scroller).</p>
+                        <p><strong>view-timeline-name</strong> Es usado para definir el nombre de un a named view progress timeline</p>
+                        <p><strong>view-timeline </strong> es un shorthand de las dos propiedades anteriores</p>
+                        <p><strong>animation-range-start</strong> se utiliza para establecer el inicio del rango de adjuntos de una animación a lo largo de su línea de tiempo, es decir, en qué punto de la línea de tiempo comenzará una animación.</p>
+                        <p><strong>animation-range-end</strong> se utiliza para establecer el final del rango de adjuntos de una animación a lo largo de su línea de tiempo, es decir, en qué punto de la línea de tiempo finalizará una animación.</p>
+                        <a target="_blank" href="/Views/animation-timeline-scroll-view.html" class="estilos-link">Ejemplo animation-timeline view</a>
+                    </div>
+                    <div>
+                        <h2>Alojamiento web(hosting)</h2>
+                        <p>Es un servicio que permite que tu sitio web sea accesible en internet. Funciona como un espacio de almacenamiento en un servidor, donde se guardan todos los archivos de tu sitio (imágenes, textos, código, etc.).</p>
+                        <p><code>proveedor</code> , es una empresa que proporciona espacio en servidores para almacenar los archivos de un sitio web y hacerlo accesible en internet.</p>
+                        <p><code>dominio</code> es una dirección única para un sitio web. Suele estar formado por el nombre del sitio web y la extensión de dominio. Un dominio memorable reforzará tu marca y ayudará a tu público a encontrar tu web.</p>
+                        <h2>Tipos de hosting</h2>
+                        <p><code>Hosting compartido</code> es el más básico y asequible; es una solución rentable para páginas web con poco tráfico. Con este hosting, tu página web comparte el espacio del servidor con otras páginas, por lo que el rendimiento puede disminuir si tienes picos de tráfico.</p>
+                        <p><code>Hosting privado virtual (VPS)</code> El hosting VPS es una opción más potente y flexible que el hosting compartido. Con este tipo de alojamiento, se dedica una parte del servidor solo para ti. Esto significa que no tendrás los mismos problemas de rendimiento que con el hosting compartido.</p>
+                        <p><code>Hosting de servidor dedicado</code> es el tipo de hosting más potente y costoso, pues te ofrece el uso exclusivo de un servidor físico. Esto significa que no tendrás que compartir recursos con ningún otro sitio web. Los servidores dedicados son una buena opción para páginas web con mucho tráfico o que requieren mayores recursos.</p>
+                        <p><code>Hosting en la nube</code>  Es un nuevo tipo de alojamiento web que utiliza varios servidores en la nube para distribuir el tráfico. Esto lo hace muy fiable y escalable.</p>
+                        <h3>Caracteristicas ideales para un hosting</h3>
+                        <ul class="estilos-Listas">
+                            <li>Soporte 24/7</li>
+                            <li>Rendimiento</li>
+                            <li>Confiabilidad y accesibilidad</li>
+                            <li>Almacenamiento solido</li>
+                            <li>Flexibilidad y escalabilidad</li>
+                            <li>Backups y facil de usar</li>
+                        </ul>
+                    </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+.crecedor{
+    height: 100vh;
+}
+
+.box{
+    height: 100px;
+    view-timeline: --caja block;
+    background-color: #48e;
+    padding: 20px;
+    animation-name: llenar-barra;
+    animation-fill-mode: both;
+    animation-timing-function: linear;
+    animation-timeline: --caja;
+    animation-range-start: cover 0%;
+    animation-range-end: contain 50%;
+}
+
+@keyframes llenar-barra{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}

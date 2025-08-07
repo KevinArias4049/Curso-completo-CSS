@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/estilosCss/style.css">
+    <link rel="stylesheet" href="/estilosCss/cursoAvanzado.css">
+    <title>Curso avanzado css</title>
+</head>
+<body>
+    <div class="titulo-general-intermedio-avanzado">
+        <h1>Curso avanzado css</h1>
+    </div>
+    <!--funciones-->
+    <div>
+        <h2>Funciones</h2>
+        <p>Las funciones CSS se pueden utilizar para calcular valores, manipular cadenas o colores, crear degradados y formas complejos, y más.</p>
+        <p>Las funciones CSS normalmente se utilizan como valores para varias propiedades CSS.</p>
+    </div>
+
+    <!--propiedad filter-->
+    <div>
+        <h2>Propiedad filter()</h2>
+        <p>aplica efectos gráficos como desenfoque o cambio de color a un elemento. Los filtros se usan comúnmente para ajustar la representación de imágenes, fondos y bordes.</p>
+        <h3>Lista de funciones(valores de filter)</h3>
+        <ul class="estilos-Listas" style="list-style-type: square;">
+            <li>none</li>
+            <li>blur(px)</li>
+            <li>brightness(0-1)</li>
+            <li>contrast(number or %)</li>
+            <li>drop-shadow(medidas)</li>
+            <li>grayscale(%)</li>
+            <li>hue-rotate(deg)</li>
+            <li>invert(%)</li>
+            <li>opacity(%)</li>
+            <li>saturate(%)</li>
+            <li>sepia( %)</li>
+            <li>url("filters.svg#filter-id")</li>
+        </ul>
+        <p><code>blur(px)</code> Aplica un efecto de desenfoque a la imagen. Un valor mayor creará más desenfoque.</p>
+        <div class="container-filter-blur">
+            <img src="/imagenes/buck.jpg">
+        </div>
+        <p><code>brightness()</code> aplica un multiplicador lineal a la imagen de entrada, haciéndola parecer más o menos brillante. Los valores son multiplicadores lineales del efecto, con 0% creando una imagen completamente negra, 100% no tiene ningún efecto y los valores superiores a 100% iluminan la imagen.</p>
+        <p>Esta propiedad va de 0-1 , 1-10, 0%-100%</p>
+        <div class="container-filter-brightness">
+            <img src="/imagenes/buck.jpg">
+        </div>
+		<p><code>contrast()</code> ajusta el contraste de la imagen de entrada. Un valor de 0% hace que la imagen sea gris, 100% no tiene ningún efecto y los valores superiores a 100% crean un contraste. Tambien puede aplicar valores con un rango de 0-10 o porcentajes.</p>
+		<div class="container-filter-contrast">
+			<img src="/imagenes/buck.jpg">
+		</div>
+		<p><code>drop-shadow()</code> aplica un efecto de sombra paralela a la imagen</p>
+        <p><code>drop-shadow(h-shadow v-shadow blur color)</code></p>
+		<div class="container-filter-shadow">
+			<img src="/imagenes/ele.png">
+		</div>
+
+        <p><code>gray-scale</code> convierte la imagen a escala de grises. Un valor de 100% es completamente en escala de grises. El valor inicial de 0% deja la entrada sin cambios. </p>
+        <p>Podemos utilizar valores de 0 a 1 o porcentajes.</p>
+		<div class="container-filter-gray">
+			<img src="/imagenes/buck.jpg">
+		</div>
+
+        <p><code>hue-rotate()</code> aplica una rotación de tono. El valor <code>angle</code> define el número de grados alrededor del círculo de color de tono en el que se ajustarán las muestras de entrada.</p>
+		<div class="container-filter-hue">
+			<img src="/imagenes/buck.jpg">
+		</div>
+
+        <p><code>invert()</code> invierte las muestras en la imagen de entrada. Un valor de 100% invierte completamente la imagen. Un valor de 0% deja la entrada sin cambios.</p>
+		<div class="container-filter-invert">
+			<img src="/imagenes/buck.jpg">
+		</div>
+
+        <p><code>opacity()</code> aplica transparencia. 0% hace que la imagen sea completamente transparente y 100% deja la imagen sin cambios.</p>
+		<div class="container-filter-opacity">
+			<img src="/imagenes/buck.jpg">
+		</div>
+
+		<p><code>saturate()</code> satura la imagen, con 0% siendo completamente insaturado, 100% dejando la imagen sin cambios, y valores de más de 100% aumentando la saturación.</p>
+        <p>Podemos utilizar valores de 0 a 1 o porcentajes.</p>
+		<div class="container-filter-saturate">
+			<img src="/imagenes/buck.jpg">
+		</div>
+
+		<p><code>sepia()</code> convierte la imagen a sepia, con un valor de 100% haciendo que la imagen sea completamente sepia y 0% sin hacer cambios.</p>
+        <p>Podemos utilizar valores de 0 a 1 o porcentajes.</p>
+		<div class="container-filter-sepia">
+			<img src="/imagenes/bogota_actual.jpeg">
+		</div>
+
+        <h3>Combinar funciones</h3>
+        <p>Puede combinar cualquier cantidad de funciones para manipular la representación. s filtros se aplican en el orden declarado.</p>
+        <div class="combinacion-filtros-contenedor">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus, fugiat saepe totam magni facere, esse cupiditate maxime dignissimos repudiandae ipsa sit quidem, nesciunt veniam dicta? Pariatur veniam facilis id architecto.</p>
+            <div>
+                <p>Mensaje nuevo</p>
+            </div>
+        </div>
+
+        <h2 id="TITPRACTICA-FILTER">Practica filter y animaciones</h2>
+		<div class="container-filter-practicaa">
+			<div class="caja-filter"></div>
+			<div class="caja-filter"></div>
+		</div>
+
+        <h2>Propiedad Backdrop-filter</h2>
+        <p>Le permite aplicar efectos gráficos como desenfoque o cambio de color al área detrás de un elemento. Debido a que se aplica a todo lo que hay detrás del elemento, para ver el efecto debe hacer que el elemento o su fondo sean al menos parcialmente transparentes.</p>
+        <div class="backdrop-filter-contenedor">
+            <div class="backdrop-filter-box">
+                <p>Bogota ciudad para soñar en grande</p>
+            </div>
+        </div>
+    </div>
+
+    <!--transform-->
+    <div>
+        <hr>
+        <div id="TITTRANSFORM"> 
+            <h2 >propiedad transform</h2>
+        </div>
+        <p>Te permite modificar el espacio de coordenadas del modelo de formato visual CSS. Usándola, los elementos pueden ser trasladados, rotados, escalados o sesgados de acuerdo a los valores establecidos.</p>
+        <h3>Lista de funciones</h3>
+
+        <ul class="estilos-Listas">
+            <li>matrix()</li>
+            <li>rotate</li>
+            <li>rotateX, rotateY, rotateZ</li>
+            <li>scale</li>
+            <li>scaleX y scaleY</li>
+            <li>skew</li>
+            <li>skewX y skewY</li>
+            <li>translate</li>
+            <li>translateX y translateY</li>
+        </ul>
+
+
+        <hr>
+        <h3>translate()</h3>
+        <p>Especifica una translación 2D dada por el vector [tx, ty]. Si ty no es específicada, se asumirá que su valor es cero. Cada translation-value puede ser un valor de longuitud o un valor de porcentaje.</p>
+        <p>transform:translate(ejex ejey)</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-translate-item"><b>translate</b></div>
+        </div>
+        <p><code>translateX()</code> translada un elemento a lo largo del eje X.</p>
+        <p><code>translateY()</code> translada un elemento a lo largo del eje Y.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item tranform-item-translate-X-Y"><b>translate (X) y (Y)</b></div>
+        </div>
+
+        <h3>scale(1-10)</h3>   
+        <p>Especifica una operación de escalado 2D descrita por [sx, sy].</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transfor-item-scale-XY"><b>SCALE()</b></div>
+        </div>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-scale-X-Y"><b>SCALE(x, y)</b></div>
+        </div>
+
+        <!--transform:scale(y)-->
+        <p ><code>scaleY()</code> Especifica una operación de escalado 2D usando el vector [1, sy].</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-scale-Y"><b>SCALE</b></div>
+        </div>
+
+        <!--transform:scale(x)-->
+        <p><code>scaleX()</code>Especifica una operación de escalado 2D usando el vector [sx, 1].</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-scale-X"><b>SCALE(x)</b></div>
+        </div>
+
+        <!--aplicacion con hover y shorhand-->
+        <h3>Combinar funciones</h3>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-scale-translate"><b>SCALE(x,y)</b></div>
+        </div>
+
+        <!--transform-skew(x)-->
+        <h3>skew(deg)</h3>
+        <p>Sesga el elemento a lo largo del eje X y Y por los ángulos especificados.</p>
+
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-skew"><b>SKEW</b></div>
+        </div>
+        <p><code>skewX(deg)</code>Sesga un elemento a lo largo del eje X por el ángulo dado.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-skewX"><b>SKEWX()</b></div>
+        </div>
+
+        <p><code>skewY(deg)</code>Sesga un elemento a lo largo del eje Y por el ángulo dado.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-skewY"><b>SKEWX()</b></div>
+        </div>
+
+        <!--transform rotate-->
+        <h3>rotate()</h3>
+        <p>Define una operación de rotación 2D de un elemento, específicando la cantidad de grados (deg) que este rotará en sentido de las manecillas del reloj </p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-rotate"><b>Rotate</b></div>
+        </div>
+
+        <p><code>rotateX(deg)</code> define una operación de rotación 3D de un elemento en el eje X.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-rotate-X"><b>RotateX(deg)</b></div>
+        </div>
+        <p><code>rotateY(deg)</code> define una operación de rotación 3D de un elemento en el eje Y.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-rotate-Y">RotateY(deg)</div>
+        </div>
+        <p><code>rotateZ(deg)</code> define una operación de rotación 3D de un elemento en el eje Z.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-rotate-Z">RotateZ(deg)</div>
+        </div>
+
+        <!--perspective-->
+        <h3>Perspective()</h3>
+        <p>Define la distancia entre el objeto y el usuario. Por lo tanto, un valor bajo generará un efecto 3D más intenso que un valor alto. Se utiliza para darle cierta perspectiva a un elemento posicionado en 3D.</p>
+        <h3>Propiedad backface-visibility</h3>
+        <p>Determina si la cara posterior de un elemento es visible de frente al usuario. La cara posterior de un elemento siempre es un fondo transparente, permitiendo, cuando es visible, que se muestre una imagen de espejo de la cara frontal.</p>
+        <div class="card-perspective-contenedor">
+            <div class="front-perspective-card">
+                <h4>Perspectiva</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quisquam accusantium numquam</p>
+            </div>
+            <div class="back-perpective-card">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+        </div>
+
+        <!--transform-click-path()-->
+        <h3>click-path()</h3>
+        <p>crea una región de recorte que establece qué parte de un elemento debe mostrarse. Las partes que están dentro de la región se muestran, mientras que las que están fuera se ocultan.</p>
+        <div class="transform-contenedor">
+            <div class="transform-item transform-item-click-path"><b>click-path</b></div>
+        </div>
+
+        <h2>Transform origin: x y</h2>
+        <p>Es una propiedad que define el punto de origen para las transformaciones aplicadas a un elemento. En otras palabras, especifica dónde se encuentra el "ancla" desde la cual se aplican rotaciones, escalados, traslaciones, etc. Por defecto, el origen de la transformación es el centro del elemento (50% 50% o center), pero se puede cambiar para que la transformación ocurra desde otro punto.</p>
+        <div class="contenedor-trans-origin">
+            <div></div>
+        </div>
+
+        <h3>translate3d(tx, ty, tz)</h3>
+        <p>Se utiliza para desplazar un elemento en el espacio tridimensional (3D). Básicamente, permite mover un elemento a lo largo de los ejes X, Y y Z, agregando profundidad a la visualización.</p>
+        <div class="contenedor-trans3d">
+            <div></div>
+        </div>
+        
+    </div>
+
+    <!--css math-->
+    <div>
+        <h2>Css Maths</h2>
+        <p>
+            Las funciones de matemáticas de CSS permiten utilizar expresiones matemáticas como valores de
+            propiedades. Aquí explicaremos las funciones <code>calc(), max() y min().</code>
+        </p>
+        <p>
+            La función <code>calc()</code> realiza un cálculo que se utilizará como valor de la propiedad. La sintaxis seriá la
+            siguiente: <b>calc(expresion)</b>
+        </p>
+        <p>Usamos calc para calcular el total del width de un contenedor</p>
+        <div class="calc-funcion-contenedor">
+            <b>Algo de texto </b>
+        </div>
+
+        <h2>Funcion max()</h2>
+        <p>La función max() utiliza el valor más grande, de una lista de valores separados por comas, como valor de
+            la propiedad.</p>
+        <p>Utilice <code>max()</code> para establecer el ancho del contenedor en el valor que sea más grande, 50% o
+            300px:</p>
+
+        <div class="max-funcion-contenedor">
+            <b>Nuevo div con max()</b>
+        </div>
+
+        <h2>funcion min()</h2>
+        <p>La función min() utiliza el valor más pequeño, de una lista de valores separados por comas, como valor de
+            la propiedad.</p>
+        <p>Usa min() para establecer el ancho del contenedor al valor más pequeño, 50% o 300px:</p>
+
+        <div class="min-funcion-contenedor">
+            <b>Div usando min()</b>
+        </div>
+
+            <h2>función clamp()</h2>
+            <p>Fija un valor intermedio dentro de un rango de valores entre un límite mínimo y un límite máximo definidos. La función acepta tres parámetros: un valor mínimo, un valor preferido y un valor máximo permitido.</p>
+            <div class="clamp-funcion-contenedor">
+                <h4>Titulo</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque tempora reiciendis nulla? Vitae amet repellendus iste velit! Alias, magni minima? Distinctio possimus ex voluptate explicabo tempore nobis natus libero asperiores.</p>
+            </div>
+    </div>
+
+    <div>
+        <h2>Variables</h2>
+        <p>La función var() se utiliza para insertar el valor de una variable CSS.
+        Las variables CSS tienen acceso al DOM, lo que significa que puedes crear variables con alcance local o global.Una buena manera de usar variables CSS es con los colores de tu diseño.</p>
+
+        <h2>Sobreescribir Variable</h2>
+        <p>Podemos sobreescribir una variable o declarar una variable nueva</p>
+        <div class="elemento-variable-sobreescribir">
+            <p>Nueva variable con variables locales</p>
+        </div>
+
+        <h2>Cómo funciona var()</h2>
+        <p>En primer lugar: las variables CSS pueden tener un alcance <code>global</code> o <code>local</code>. Se puede acceder a las <code>variables globales</code>  y utilizarlas en todo el documento, mientras que las <code>variables locales</code> solo se pueden usar dentro del selector donde se declaran.</p>
+        <h3>variable global</h3>
+        <p>Para crear una variable con alcance global, declárela dentro del :root selector. El :rootselector coincide con el elemento raíz del documento.</p>
+        <div class="elementoVariable">
+            <p>Elemento con una variable</p>
+        </div>
+
+        <h3>variable local</h3>
+        <p>Para crear una variable con alcance local, declárela dentro del selector que la va a utilizar.</p>
+        <div class="elemento-variable-local">
+            <p>Nueva variable con variables locales</p>
+        </div>
+
+        <h3>Regla CSS @property</h3>
+        <p>Se utiliza para definir propiedades CSS personalizadas directamente en la hoja de estilo sin tener que ejecutar ningún JavaScript. Verifica y restringe el tipo de datos, establece valores predeterminados y define si la propiedad puede heredar valores o no.</p>
+        <div class="propery-rule-contenedor">
+            <p>Nuevo contenido</p>
+        </div>
+
+        <div>
+            <h2>Contadores</h2>
+			<p>
+				Los contadores CSS son <code>"variables"</code> que mantiene CSS y cuyos valores se pueden incrementar mediante
+				reglas CSS (para hacer un seguimiento de cuántas veces se utilizan). Los contadores permiten ajustar
+				la apariencia del contenido en función de su ubicación en el documento. Para utilizar las variables
+				necesitamos las siguientes propiedades
+			</p>
+			<ol class="estilos-Listas">
+				<li><code>counter-reset-</code> Crea o resetea un contador</li>
+				<li><code>counter-increment</code> Incrementa un valor de un contador</li>
+				<li><code>Content</code> Inserta contenido general</li>
+				<li><code>counter</code>agrega el valor de un contador de un elemento</li>
+			</ol>
+
+			<h3>Pasos para usar un contador</h3>
+			<p>Se tiene que utilizar <code>counter-reset</code> en el contenedor</p>
+			<p>Ejemplo</p>
+			<div class="contenedorContador">
+				<strong>Contenido con contador</strong>
+				<h3>subsección</h3>
+			</div>
+        </div>
+        
+        <hr>
+        <h2>Función calc()</h2>
+        <p>Puedes realizar cálculos para determinar valores de propiedades CSS.</p>
+        <h3>suma</h3>
+        <div class="funcion-calc-suma-contenedor">
+            <h4>TITULO</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate doloribus recusandae ea repellendus provident. Qui quasi, fugiat aut repellat neque fuga suscipit fugit, commodi, doloremque aliquam facilis iusto nihil provident?</p>
+        </div>
+        <h3>resta</h3>
+        <div class="funcion-calc-resta-contenedor">
+            <h4>TITULO</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate doloribus recusandae ea repellendus provident. Qui quasi, fugiat aut repellat neque fuga suscipit fugit, commodi, doloremque aliquam facilis iusto nihil provident?</p>
+        </div>
+    </div>
+
+    <!--propiedades de scroll-->
+    <div> 
+        <hr>
+        <h1>Propiedades de scroll</h1>
+        <h2>scroll-behavior</h2>
+        <p>Especifica si se debe animar suavemente la posición de desplazamiento, en lugar de un salto directo, cuando el usuario hace clic en un enlace dentro de un cuadro desplazable.</p>
+        <h3>Valores</h3>
+        <p><code>smooth</code> La caja se desplaza suavemente, utilizando una función de tiempo definida por el agente de usuario (user-agent) sobre un período de tiempo también definido por éste.</p>
+        <h2>scrollbar-color</h2>
+        <p>Especifica el color de la pista de la barra de desplazamiento (fondo) y del pulgar (el desplazador).</p>
+        <h2>scrollbar-width</h2>
+        <p>Controla el ancho o grosor de una barra de desplazamiento.</p>
+        <div class="scroll-behavior-smooth-contenedor">
+            <a id="subir" href="#venir">Bajar</a>
+            <h3>TITULO</h3>
+            <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi eveniet vero optio quasi maxime ratione molestias quae, non facere maiores voluptatem ipsam esse praesentium explicabo dicta temporibus pariatur! Culpa, consequuntur.
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non praesentium ex nemo nulla repellendus a minus repudiandae atque veniam enim. Suscipit, explicabo eos alias nemo dignissimos tempore ab error nostrum?
+            </p>
+            <a id="venir" href="#subir">Subir</a>
+        </div>
+        <h2>Unidades dvw(dinamic viewport width) y dwh(dimamic viewport height)</h2>
+        <p>Las unidades de porcentaje de ventana gráfica dinámica (dv*) se definen en función del tamaño de la ventana gráfica dinámica: esta se dimensiona considerando dinámicamente cualquier interfaz de usuario que se expanda y retraiga dinámicamente. </p>
+        <hr>
+        <h2>propiedad initial letter</h2>
+        <p>Especifica el tamaño de la letra inicial y, opcionalmente, el número de líneas en las que debe hundirse la letra inicial (hacia abajo en el texto). Esta propiedad se aplica a :first-letter  y al primer elemento secundario de nivel en línea de un contenedor de bloques.</p>
+        <p><strong>initial-letter: normal|number|integer;</strong></p>
+        <p><code>number</code> 	establece el tamaño de la letra inicial (cuántas líneas debe abarcar la letra inicial)</p>
+        <p><code>integer</code> establece el número de líneas que debe hundir la letra inicial (en el texto)</p>
+        <div class="initial-letter-contenedor">
+            <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus modi nisi illum! Eveniet dolorum ratione molestiae maiores omnis? Illum accusantium iure nemo vitae? Rerum, similique aspernatur dignissimos cupiditate molestiae dolores.
+            </p>
+        </div>
+    </div>
+    <!--funciones-->
+    <div>
+        <h2>Función color-mix()</h2>
+        <p>os permite mezclar una cierta cantidad de dos colores determinados en un espacio de color concreto.</p>
+        <div class="color-mix-funcion-contenedor">
+        </div>
+    </div>
+
+    <div>
+        <h2>fit-content</h2>
+        <p>Es un valor que se puede utilizar con propiedades como width, height, min-width, min-height, max-width y max-height. Su comportamiento es similar a auto con la diferencia de que se ajusta al contenido, pero nunca supera el tamaño máximo del contenido.</p>
+        <div class="ejemplo-fit-content-contenedor">
+            <p>Titulo nuevo</p>
+        </div>
+    </div>
+
+    <div>
+        <h2>Propiedad mix-blend-mode</h2>
+        <p>describe cómo el contenido de un elemento debe mezclarse con el contenido del elemento que está tras él y con el fondo del elemento.</p>
+        <h3>Valores</h3>
+        <p><code>multiply</code> establece el modo de fusión en multiplicar</p>
+        <p><code>screen</code> establece el modo de fusión en screen</p>
+        <p><code>lighten</code> establece el modo de fusión para aclarar</p>
+        <p><code>darken</code> establece el modo de fusión en oscuro</p>
+        <div class="mix-blend-mode-contenedor">
+            <img src="/imagenes/manzana.png">
+        </div>
+    </div>
+
+</body>
+</html>

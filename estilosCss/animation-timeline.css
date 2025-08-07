@@ -1,0 +1,56 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: #ccc;
+    height: 200vh;
+}
+
+div{
+    box-sizing: border-box;
+}
+
+.crecedor{
+    height: 100vh; /*utilizado para crear el scroll*/
+}
+
+.container{
+    scroll-timeline-name: --containerScroll;
+    scroll-timeline-axis: block;
+    overflow-y: scroll;
+    height: 60vh;
+}
+
+
+.contenedor-barra{
+    background-color: #fff;
+    border: 2px solid #48e;
+    padding: 6px;
+    border-radius: 39px;
+    position: fixed;
+    width: 98%;
+    top: 0;
+}
+
+.barra{
+    padding: 40px;
+    background-color: #48e;
+    border-radius: 30px;
+    width: 10%;
+    animation-name: llenar-barra;
+    animation-fill-mode: both;
+    animation-timing-function: linear;
+    animation-timeline: --containerScroll; /*scroll- anima con respecto al scroll del body*/
+}
+
+
+@keyframes llenar-barra{
+    from{
+        width: 10%;
+    }
+    to{
+        width: 100%;
+    }
+}

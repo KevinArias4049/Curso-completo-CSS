@@ -1,0 +1,571 @@
+/*Filtros*/
+/*blur()*/
+.container-filter-blur img{
+	filter: blur(.9px);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*BRIGHTNESS*/
+.container-filter-brightness img{
+	filter: brightness(4);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*CONTRAST*/
+.container-filter-contrast img{
+	filter: contrast(1.7);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*DROP-SHADOW*/
+/*drop-shadow(h-shadow v-shadow blur color)*/
+.container-filter-shadow img{
+	filter: drop-shadow(20px 0px 15px #000);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+
+}
+
+/*GRAY-SCALE*/
+.container-filter-gray img{
+	filter: grayscale(1);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*HUE-COLORS*/
+.container-filter-hue img{
+	filter: hue-rotate(40deg);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+
+}
+
+/*HUE-INVERT*/
+.container-filter-invert img{
+	filter: invert(80%);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*HUE-OPACITY*/
+.container-filter-opacity img{
+	filter: opacity(.5);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*HUE-SATURATE*/
+.container-filter-saturate img{
+	filter: saturate(50%);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*SEPIA*/
+.container-filter-sepia img{
+	filter: sepia(.9);
+	width: 500px ;
+	height: 300px;
+	object-fit: cover;
+}
+
+/*combinacion-filtros-contenedor*/
+.combinacion-filtros-contenedor{
+    position: relative;
+    width: 300px;
+    height: 300px;
+    background-color: #585858;
+    filter: blur(1px) brightness(50%) contrast(120%);
+    margin: auto;
+}
+
+.combinacion-filtros-contenedor > div{
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom:0;
+    height: 70px;
+    width: 90px;
+    margin: auto;
+    text-align: center;
+    background-color: #b1ffe5;
+}
+
+/*practica filter*/
+#TITPRACTICA-FILTER{
+	border: none;
+    border-radius: 20px;
+	text-align: center;
+	margin: 10px;
+	padding : 10px 20px ;
+	transition-property: transform;
+	transition-duration: 2s;
+	background: linear-gradient(to top ,#fff,#333);
+}
+#TITPRACTICA-FILTER:active{
+	transform: scale(2) skewX(2deg);
+}
+
+.container-filter-practica{
+	filter: contrast(30);
+	background: #fff;
+}
+
+.caja-filter{
+	display: inline-block;
+	width: 150px;
+	height:150px;
+	background: #c10000;
+	margin: 40px;
+	border-radius: 50%;
+	filter: blur(5px);
+}
+
+.caja-filter:first-child{
+	animation:translate-circle 3s alternate infinite;
+}
+
+@keyframes translate-circle{ 
+	0%{
+		transform: translateX(0);
+	}
+	100%{
+		transform: translateX(200px);
+	}
+}
+
+/*bacdrop-filter*/
+.backdrop-filter-contenedor{
+    width: 450px;
+    height: 300px;
+    background-image: url("/imagenes/bogota_actual.jpeg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.backdrop-filter-box{
+    backdrop-filter: blur(2px) contrast(10);
+    background-color: #ffffff69;
+    border-radius: 10px;
+    padding: 10px;
+}
+/*Fin filtros*/
+
+
+/*Transform*/
+
+/*TRANSFORM PROPIEDAD*/
+#TITTRANSFORM{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+#TITTRANSFORM > h2{
+	color: #000;
+	background: linear-gradient(to top, #44ffcd80, #000);
+	border-radius: 20px;
+	padding: 20px;
+	box-shadow: 1px 1px 10px 5px lightgreen;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+.transform-contenedor{
+	padding: 20px 5px;
+	background: #86f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.transform-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #025;
+	height: 100px;
+	width: 100px;
+	margin: 20px;
+	color: #fff;
+    transition: transform .7s ease;
+    cursor: pointer;
+    text-align: center;
+}
+
+/*translate*/
+.transform-translate-item:hover{
+    transform: translate(30px, 10px) ;
+}
+
+/*translate X y Y*/
+.tranform-item-translate-X-Y:hover{
+	transform: translateX(50%) translateY(-10px);
+}
+
+/*scale()*/
+.transfor-item-scale-XY:hover{
+	transform:scale(2);
+}
+
+.transform-item-scale-X-Y:hover{
+	transform:scale(2, 3);
+}
+
+/*scaleY(2)*/
+.transform-item-scale-Y:hover{
+	transform:scaleY(2);
+}
+
+/*scaleX(2)*/
+.transform-item-scale-X:hover{
+	transform:scaleX(2);
+}
+
+/*Combinar funciones*/
+.transform-item-scale-translate:hover{
+	transform:scale(2,2) translate(60px, 10px);
+}
+
+/*:skew(deg)*/
+.transform-item-skew:hover{
+	transform: skew(70deg);
+}
+
+/*skewX(deg)*/
+.transform-item-skewX:hover{
+    transform: skewX(40deg);
+}
+
+/*SkewY(deg)*/
+.transform-item-skewY:hover{
+    transform: skewY(40deg);
+}
+
+/*rotate*/
+.transform-item-rotate:hover{
+    transform: rotate(90deg);
+}
+
+/*rotate x*/
+.transform-item-rotate-X:hover{
+    transform: rotateX(180deg);
+}
+
+/*rotate y*/
+.transform-item-rotate-Y:hover{
+    transform: rotateY(360deg);
+}
+
+/*rotate z*/
+.transform-item-rotate-Z{
+    animation-play-state: paused;
+}
+
+.transform-item-rotate-Z:active{
+    animation: girarElemento 1s linear infinite both;
+    animation-play-state: running;
+}
+
+@keyframes girarElemento{
+    from{
+        transform: rotateZ(0deg);
+    }
+    to{
+        transform: rotateZ(360deg);
+    }
+}
+
+/*perspective*/
+.card-perspective-contenedor{
+	height: 200px;
+	width: clamp(100px, 400px, 600px);
+	padding: 10px;
+	margin: 10px;
+	background-color: transparent;
+	position: relative;
+}
+
+.front-perspective-card{
+	width: 100%;
+	height: 100%;
+	transform: perspective(1200px) rotateY(0);
+}
+
+.back-perpective-card{
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	display: grid;
+	place-content: center;
+	transform: perspective(1200px) rotateY(180deg);
+}
+
+.front-perspective-card, .back-perpective-card{
+	backface-visibility: hidden;
+    transition: transform 1s;
+    background-color: #86ff98;
+}
+
+.card-perspective-contenedor:hover .front-perspective-card{
+	transform: perspective(1200px) rotateY(180deg);
+}
+
+.card-perspective-contenedor:hover .back-perpective-card{
+	transform: perspective(1200px) rotateY(360deg);
+}
+
+
+
+
+/*transform:click-path*/
+.transform-item-click-path:hover{
+	clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+	transform:translate(40px,23px);
+}
+
+/*Fin transform*/
+
+
+/*Contadores*/
+.contenedorContador {
+	counter-reset: section;
+}
+
+.contenedorContador strong::before {
+	counter-increment: section;
+	content: " Section " counter(section) " : ";
+}
+
+.contenedorContador h3 {
+	counter-reset: subsection;
+}
+
+.contenedorContador h3::before {
+	counter-increment: subsection;
+	content: " Subsection " counter(subsection, "") " : ";
+}
+/*Fin contadores*/
+
+
+/*CSS Math*/
+.calc-funcion-contenedor {
+	position: relative;
+	left: 50px;
+	width: calc(100% - 100px);
+	border: 1px solid black;
+	background-color: #ffcc00;
+	padding: 5px;
+}
+
+.max-funcion-contenedor{
+	background-color: #ffcc00;
+	height: 100px;
+	width: max(50%, 300px);
+}
+
+.min-funcion-contenedor{
+	background-color: #ffcc00;
+	height: 100px;
+	width: min(50%, 300px);
+}
+
+.clamp-funcion-contenedor{
+    background-color: #48e;
+    margin: 20px auto;
+    font-size: 20px;
+    padding: 0 40px;
+    width: clamp(200px, 80%, 900px);/*minimo, preferible, maximo*/
+    height: 200px;
+}
+/*Fin CSS Math*/
+
+/*variables*/
+:root {
+	--colorPrincipal: #00aaff;
+	--white: #faf0e6;
+    --colorSecundario: #907dff;
+    --alto-caja: 500px;
+}
+
+.elementoVariable {
+	background-color: var(--colorPrincipal);
+	color: #016;
+	padding: 10px;
+}
+
+.elemento-variable-local {
+	--azulClaro: #00ddff;
+	--color-Letra: #6f2276;
+	background-color: var(--azulClaro);
+	color: var(--color-Letra);
+	border: 1px solid blueviolet;
+	margin: 10px;
+	padding: 10px;
+}
+
+
+.elemento-variable-sobreescribir{
+    --colorSecundario: #9bff8b;
+    background-color: var(--colorSecundario);
+    color: #907dff;
+    margin: 10px;
+    padding: 10px;
+}
+
+.propery-rule-contenedor{
+    background-color: var(--colorFondo);
+    margin: 10px;
+    padding: 10px;
+}
+
+.propery-rule-contenedor p{
+    color: #fff;
+}
+
+@property --colorFondo {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #444;
+}
+
+/*Fin variables*/
+
+/*Funcion calc*/
+.funcion-calc-suma-contenedor{
+    margin: 10px;
+    font-size: 30px;
+    padding: 0 40px;
+    font-size: 20px;
+    border: 6px solid #000;
+    width: calc(50% + 30%);
+}
+
+.funcion-calc-resta-contenedor{
+    margin: 10px;
+    font-size: 30px;
+    padding: 0 40px;
+    font-size: calc(1em + 1vh);
+    border: 6px solid #000;
+    height: calc(var(--alto-caja) - 200px);
+    box-sizing: border-box;
+}
+
+/*Fin funcion calc*/
+
+/*propiedades de scroll*/
+.scroll-behavior-smooth-contenedor{
+    font-size: 30px;
+    padding: 0 40px;
+    border: 6px solid #000;
+    width: 50dvw;
+    height: 100dvh;
+    overflow: scroll;
+    scroll-behavior: smooth;
+    scrollbar-color: #48e #aaa;
+    scrollbar-width: thin;
+}
+
+
+/*fin propiedades de scroll*/
+
+/*inital letter*/
+.initial-letter-contenedor{
+	font-size: 20px;
+	padding: 0 20px;
+	box-shadow: 0 0 10px 0 #84ffc4;
+	margin: 10px 0;
+}
+
+.initial-letter-contenedor > p::first-letter{
+	initial-letter: 3 2;
+}
+/*fin initial letter*/
+
+/*funcion color mix*/
+.color-mix-funcion-contenedor{
+	font-size: 30px;
+	width: 150px;
+	height: 150px;
+	padding: 20px;
+	margin: auto;
+	background-color: color-mix(in srgb, #48e 100%, #fff 50%);
+}
+/*fin funcion color mix*/
+
+.ejemplo-fit-content-contenedor{
+	height: 100px;
+	width: fit-content;
+	background-color: #00aaff;
+	margin: 0 auto;
+}
+
+
+/*mix-blend-mode*/
+.mix-blend-mode-contenedor img{
+	height: 200px;
+	mix-blend-mode: screen;
+}	
+
+
+/*transform-origin*/
+.contenedor-trans-origin{
+	box-shadow: 0 0 10px 1px #000;
+	width: 100%;
+	height: 200px;
+}
+
+.contenedor-trans-origin div{
+	position: relative;
+	width: 150px;
+	margin: auto;
+	height: 150px;
+	background-color: #00aaff;
+	border: 2px solid #000;
+	transform-origin: top left;
+}
+
+.contenedor-trans-origin div:hover{
+	transform:  rotate(40deg);
+}
+
+
+/*translate3d*/
+.contenedor-trans3d{
+	box-shadow: 0 0 10px 1px #000;
+	width: 100%;
+	height: 200px;
+}
+
+.contenedor-trans3d div{
+	position: relative;
+	width: 150px;
+	margin: auto;
+	height: 150px;
+	background-color: #0044ff;
+	border: 2px solid #000;
+}
+
+.contenedor-trans3d div:hover{
+	transform: translate3d(100px, 50px, -20px);
+}

@@ -1,0 +1,207 @@
+.box{
+    background: #ededed;
+    padding: 2cm;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+}
+
+.box h1{
+    margin: 0;
+    font-size: 24px;
+}
+
+.box span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+.box-1{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+}
+
+.box-1 h1{
+    margin: 0;
+    font-size: 24px;
+}
+
+.box-1 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+
+/*Relativas*/
+/*Porcentajes*/
+.box-2{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    width: 100%;
+}
+
+.box-2 h1{
+    margin: 0;
+    font-size: 30px;
+}
+.box-2 p{
+    width: 50%;
+    font-size: 50%; /*15px*/
+}
+
+.box-2 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+/*em*/
+.box-3{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    width: 100%;
+    font-size: 20px;
+}
+
+.box-3 p{
+    width: 50%;
+    font-size: 1em; /*20px*/
+}
+
+.box-3 h1{
+    margin: 0;
+    font-size: 25px;
+}
+
+.box-3 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+
+/*em*/
+html{
+    font-size: 20px;
+}
+.box-4{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    width: 100%;
+    font-size: 20px;
+}
+
+.box-4 p{
+    width: 50%;
+    font-size: 1em; /*20px*/
+}
+
+.box-4 h1{
+    margin: 0;
+    font-size: 30px;
+}
+
+.box-4 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+
+/*rem*/
+html{
+    font-size: 20px;
+}
+.box-5{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    width: 100%;
+}
+
+.box-5 p{
+    width: 50%;
+    font-size: 1rem; /*20px*/
+}
+
+.box-5 h1{
+    margin: 0;
+    font-size: 30px;
+}
+
+.box-5 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+/*viewport*/
+.box-6{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    /* width: 100vw;  50% del ancho de la ventana */
+    margin-left: 20vw; /*20% del ancho de la ventana*/
+    margin-right: 20vw; /*20% del ancho de la ventana*/
+    font-size: 20px;
+}
+
+.box-6 p{
+    width: 50%;
+    font-size: 1em; /*20px*/
+}
+
+.box-6 h1{
+    margin: 0;
+    font-size: 30px;
+}
+
+.box-6 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
+
+/*viewmin viewmax*/
+.box-7{
+    background: #ededed;
+    padding: 1in;
+    margin: 10px 0px;
+    font-family: sans-serif;
+    border-left: 5px solid #999;
+    font-size: 20px;
+    width: 100vw;
+}
+
+.box-7 p{
+    width: 50vmax; /*50% del view mas grande*/
+    font-size: 1em; /*20px*/
+}
+
+.box-7 h1{
+    margin: 0;
+    font-size: 30px;
+}
+
+.box-7 span{
+    color: #999;
+    font-size: 16px;
+    font-weight: 100;
+}
